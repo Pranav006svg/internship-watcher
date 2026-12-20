@@ -1,6 +1,14 @@
 {
- "cursor": 1,
+ "cursor": 6,
  "facets": {
+  "Adobe": {
+   "checked": "2026-12-20",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
+  },
   "Barclays": {
    "checked": "2026-12-20",
    "facets": {
@@ -49,11 +57,28 @@
     ]
    }
   },
+  "Motorola Solutions": {
+   "checked": "2026-12-20",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
+  },
   "Nvidia": {
    "checked": "2026-12-20",
    "facets": {
     "locationHierarchy1": [
      "2fcb99c455831013ea52b82135ba3266"
+    ]
+   }
+  },
+  "PayPal": {
+   "checked": "2026-12-20",
+   "facets": {
+    "locations": [
+     "bcdc9518960a0115db738aaa2d241899",
+     "bcdc9518960a01a46ac477aa2d240c99"
     ]
    }
   },
