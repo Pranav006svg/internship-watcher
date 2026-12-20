@@ -1,6 +1,6 @@
 """Internship watcher: checks company job boards for India intern roles and reports new ones.
 
-Run by GitHub Actions every 30 minutes. Writes:
+Run by GitHub Actions on a schedule (see .github/workflows/watch.yml). Writes:
   state/seen.json    - every intern posting already reported (key -> first seen time)
   state/health.json  - which sources worked on the last run
   new_postings.md    - the issue body when something new was found (absent otherwise)
@@ -15,10 +15,20 @@ IST = timezone(timedelta(hours=5, minutes=30))
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # "intern" must not be followed by a letter: matches "Intern", "Interns", "Internship", "Intern_2027", not "Internal"/"International"
-INTERN = re.compile(r"(?<![a-z])intern(?:s|ships?)?(?![a-z])|summer analyst|\bco-?op\b|industrial trainee|student researcher|apprentice", re.I)
+INTERN = re.compile(r"(?<![a-z])intern(?:s|ships?)?(?![a-z])|summer analyst|\bco-?op\b|industrial trainee|student researcher", re.I)
 # "india" must not be followed by "n" (Indiana, Indianapolis). Country codes are mapped to "India" in the fetchers instead of matching "IN".
 INDIA = re.compile(r"\bindia(?!n)|bengal|bangal|chennai|hyderabad|\bpune\b|gurg|gurugram|noida|delhi|mumbai|kolkata|ahmedabad|kochi|coimbatore|thiruvananthapuram|trivandrum|mysore|mysuru|jaipur|chandigarh|indore|vadodara|madurai|visakhapatnam|karnataka|telangana|maharashtra|tamil nadu", re.I)
-NONTECH = re.compile(r"\bsales\b|marketing|\bhr\b|human resources|\bpeople\b|recruit|talent acquisition|legal|counsel|paralegal|patent|accounting|accountant|\bfinance\b|financial|\btax\b|audit|payroll|treasury|content writ|copywrit|social media|graphic|business development|customer support|customer service|customer success|procurement|supply chain|logistics|warehouse|\bmba\b|chartered|\bca\b|journalis|public relations|communications|brand|\bevents?\b|facilities|mechanical|civil|chemical|operations intern|strategy|compliance|\brisk\b|investment banking|\bib\b|actuar", re.I)
+# Non-tech roles, matched on the title: sales/BD, marketing, HR, legal, finance, design, operations, etc.
+NONTECH = re.compile(
+    r"\bsales\b|\bbd\b|business development|business growth|marketing|\bbrand|public relations|\bpr\b|corporate communications|"
+    r"communications intern|internal communications|content writ|copywrit|social media|journalis|\bevents?\b|producer|"
+    r"\bhr\b|human resources|\bpeople\b|recruit|talent acquisition|payroll|"
+    r"legal|counsel|paralegal|patent|compliance|"
+    r"accounting|accountant|\bfinance\b|financial|\btax\b|audit|treasury|investment banking|\bib\b|actuar|chartered|\bca\b|\bmba\b|"
+    r"graphic|product design|visual design|industrial design|ux design|ui design|ui/ux|designer|"
+    r"customer support|customer service|customer success|procurement|supply chain|logistics|warehouse|retail|"
+    r"operations intern|\bops\b|strategy|\brisk\b|facilities|\bhse\b|\behs\b|health (?:and|&) safety|"
+    r"mechanical|civil|chemical", re.I)
 PHD = re.compile(r"ph\.?\s?d|doctoral|\bms\b only|masters? only|\bm\.?tech\b|post.?grad", re.I)
 
 # Workday answers only a handful of requests per run from GitHub's servers before replying HTTP 429 (rate limited).
