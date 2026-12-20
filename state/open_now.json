@@ -631,15 +631,6 @@
  },
  {
   "company": "Hewlett Packard Enterprise",
-  "title": "External Intern",
-  "location": "Bengaluru, Karnātaka, India",
-  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1",
-  "posted": "2026-11-05",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1"
- },
- {
-  "company": "Hewlett Packard Enterprise",
   "title": "Intern",
   "location": "Bengaluru, Karnātaka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844",
@@ -1206,15 +1197,6 @@
   "id": "/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
  },
  {
-  "company": "Philips",
-  "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
-  "location": "Pune",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018",
-  "posted": "2026-11-05",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
- },
- {
   "company": "Planys Technologies",
   "title": "C++ Intern",
   "location": "Chennai",
@@ -1274,8 +1256,8 @@
   "location": "Bangalore, India, Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719784824",
   "posted": "2026-09-09",
-  "source": "Eightfold",
-  "id": "446719784824"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719784824"
  },
  {
   "company": "Qualcomm",
@@ -1283,8 +1265,8 @@
   "location": "Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719785836",
   "posted": "2026-12-10",
-  "source": "Eightfold",
-  "id": "446719785836"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719785836"
  },
  {
   "company": "Qualcomm",
