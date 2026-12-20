@@ -414,15 +414,6 @@
   "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24"
  },
  {
-  "company": "Fanatics",
-  "title": "Software Engineer Intern",
-  "location": "Hyderabad",
-  "url": "https://www.linkedin.com/jobs/view/4500974754/",
-  "posted": "2026-12-14",
-  "source": "GitHub feed (akshat)",
-  "id": "fanatics-intern-software-engineer-4500974754"
- },
- {
   "company": "Forge Software Technologies Pvt Ltd",
   "title": "Quality Assurance Intern",
   "location": "Hyderabad · On-site",
@@ -749,11 +740,20 @@
  {
   "company": "Instawork",
   "title": "Quality Check Intern - Hardware",
-  "location": "Bengaluru",
+  "location": "Bengaluru · On-site",
   "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006",
   "posted": "2026-09-15",
   "source": "GitHub feed (akshat)",
   "id": "instawork-quality-check-intern-hardware-4467455229"
+ },
+ {
+  "company": "Isourse",
+  "title": "Business Analytics Internship",
+  "location": "Dwarka · On-site (India)",
+  "url": "https://internshala.com/internship/detail/business-analytics-internship-in-dwarka-at-isourse1797664985/",
+  "posted": "2026-12-20",
+  "source": "GitHub feed (akshat)",
+  "id": "isourse-business-analytics-internship-in-dwarka-4487090182"
  },
  {
   "company": "Johnson Controls",
@@ -1008,15 +1008,6 @@
   "id": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
  },
  {
-  "company": "Micron Technology",
-  "title": "Automation Intern",
-  "location": "Sanand - 303A - AT/SSD/MOD (India)",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398",
-  "posted": "2026-12-10",
-  "source": "GitHub feed (akshat)",
-  "id": "micron-technology-automation-intern-ats-workday-micron-wd1-external-jr107398"
- },
- {
   "company": "Microsoft",
   "title": "Applied Sciences INTERN",
   "location": "India, Multiple Locations, Multiple Locations",
@@ -1251,15 +1242,6 @@
   "id": "proofpoint-ai-research-intern-4498222478"
  },
  {
-  "company": "PwC Acceleration Center India",
-  "title": "Technology Consulting Intern",
-  "location": "Andhra Pradesh · On-site (India)",
-  "url": "https://jobs-ta.pwc.com/global/en/job/PACPACGLOBAL758969WDEXTERNALENGLOBAL/Technology-Consulting-Intern-2027",
-  "posted": "2026-09-21",
-  "source": "GitHub feed (akshat)",
-  "id": "pwc-acceleration-center-india-technology-consulting-intern-2027-4467376797"
- },
- {
   "company": "QpiAI",
   "title": "Cybersecurity Intern",
   "location": "Bengaluru",
@@ -1332,15 +1314,6 @@
   "id": "r360-group-soc-analyst-intern-ats-keka-reward360-167880"
  },
  {
-  "company": "Rebel Foods",
-  "title": "Data Analyst Intern",
-  "location": "Mumbai Metropolitan Region · On-site",
-  "url": "https://forms.gle/JLPCtawqY6naqR169",
-  "posted": "2026-12-18",
-  "source": "GitHub feed (akshat)",
-  "id": "rebel-foods-data-analyst-intern-4503943552"
- },
- {
   "company": "Refyne India",
   "title": "Flutter Developer Intern",
   "location": "Greater Bengaluru Area",
@@ -1348,15 +1321,6 @@
   "posted": "2026-12-09",
   "source": "GitHub feed (akshat)",
   "id": "refyne-india-flutter-developer-intern-4497971345"
- },
- {
-  "company": "Rolls-Royce",
-  "title": "Data Science Intern",
-  "location": "Pune",
-  "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431",
-  "posted": "2026-12-17",
-  "source": "GitHub feed (akshat)",
-  "id": "rolls-royce-intern-software-development-and-data-science-ats-workday-rollsroyce-wd3-intern-graduate-jr6163431"
  },
  {
   "company": "Rubrik",
@@ -1375,15 +1339,6 @@
   "posted": "2026-12-18",
   "source": "Greenhouse",
   "id": "8166537"
- },
- {
-  "company": "Rubrik",
-  "title": "Software Engineer - Winter Intern",
-  "location": "Bengaluru · On-site",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523&gh_src=2e352a8a1us",
-  "posted": "2026-11-20",
-  "source": "GitHub feed (akshat)",
-  "id": "rubrik-software-engineer-winter-intern-4464049065"
  },
  {
   "company": "Rubrik",
@@ -1474,15 +1429,6 @@
   "posted": "2026-12-04",
   "source": "GitHub feed (akshat)",
   "id": "subspace-software-development-internship-in-bangalore-4495749527"
- },
- {
-  "company": "Synopsys Inc",
-  "title": "Formal Verification Internship",
-  "location": "Bengaluru · On-site",
-  "url": "https://www.linkedin.com/jobs/view/4492912660/",
-  "posted": "2026-11-20",
-  "source": "GitHub feed (akshat)",
-  "id": "synopsys-inc-formal-verification-internship-4492912660"
  },
  {
   "company": "Target India",
