@@ -21,11 +21,17 @@ INDIA = re.compile(r"\bindia(?!n)|bengal|bangal|chennai|hyderabad|\bpune\b|gurg|
 NONTECH = re.compile(r"\bsales\b|marketing|\bhr\b|human resources|\bpeople\b|recruit|talent acquisition|legal|counsel|paralegal|patent|accounting|accountant|\bfinance\b|financial|\btax\b|audit|payroll|treasury|content writ|copywrit|social media|graphic|business development|customer support|customer service|customer success|procurement|supply chain|logistics|warehouse|\bmba\b|chartered|\bca\b|journalis|public relations|communications|brand|\bevents?\b|facilities|mechanical|civil|chemical|operations intern|strategy|compliance|\brisk\b|investment banking|\bib\b|actuar", re.I)
 PHD = re.compile(r"ph\.?\s?d|doctoral|\bms\b only|masters? only|\bm\.?tech\b|post.?grad", re.I)
 
-# Workday rate-limits (HTTP 429) every company's board together when asked in parallel, so its requests are spaced out.
-WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", "1.4"))    # seconds between Workday request starts (~1 request/s is tolerated)
-WORKDAY_LOCK = threading.Lock()
-WORKDAY_STATE = {"next": 0.0, "429s": 0}
-WORKDAY_FACETS = {}                                          # company -> {"facets": {...}, "checked": date}; saved in state/
+# Workday answers only a handful of requests per run from GitHub's servers before replying HTTP 429 (rate limited).
+# So Workday boards are checked one at a time in a rotating order, for a fixed time per run; the next run carries on
+# where this one stopped, and boards not reached keep their last results. See run_workday().
+WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", "0.5"))          # pause between Workday requests
+WORKDAY_SECONDS = float(os.environ.get("WORKDAY_SECONDS", "22"))   # time spent on Workday per run
+WORKDAY_STATE = {"stopped": None, "deadline": 0.0}
+WORKDAY_FACETS = {}                                                # company -> {"facets": {...}, "checked": date}
+
+
+class WorkdayStopped(Exception):
+    pass
 
 
 def fetch(url, data=None, headers=None, timeout=25, tries=2):
@@ -46,8 +52,8 @@ def fetch(url, data=None, headers=None, timeout=25, tries=2):
             time.sleep(min(float(ra), 6) if ra.isdigit() else 2 + random.random() * 2)
 
 
-def jfetch(url, data=None, headers=None):
-    return json.loads(fetch(url, data, headers))
+def jfetch(url, data=None, headers=None, tries=2):
+    return json.loads(fetch(url, data, headers, tries=tries))
 
 
 def P(company, title, location, url, posted="", source="", jid=""):
@@ -98,23 +104,41 @@ def smartrecruiters(company, slug):
 
 
 def workday_call(url, payload):
-    """Workday sits behind one rate limiter for all companies: space requests out, give up for this run after repeated 429s."""
-    if WORKDAY_STATE["429s"] >= 4:
-        raise RuntimeError("skipped: Workday rate-limited this run")
-    with WORKDAY_LOCK:
-        wait = WORKDAY_STATE["next"] - time.time()
-        if wait > 0: time.sleep(wait)
-        WORKDAY_STATE["next"] = time.time() + WORKDAY_GAP
+    """One Workday request at a time (only run_workday's thread calls this); stop for this run on 429 or when time is up."""
+    if WORKDAY_STATE["stopped"]:
+        raise WorkdayStopped(WORKDAY_STATE["stopped"])
+    if time.time() > WORKDAY_STATE["deadline"]:
+        WORKDAY_STATE["stopped"] = "Workday time for this run used up"
+        raise WorkdayStopped(WORKDAY_STATE["stopped"])
     try:
-        return jfetch(url, payload)
+        return jfetch(url, payload, tries=1)
     except urllib.error.HTTPError as e:
-        if e.code == 429: WORKDAY_STATE["429s"] += 1
+        if e.code == 429: WORKDAY_STATE["stopped"] = "Workday rate-limited (HTTP 429)"
         raise
+    finally:
+        time.sleep(WORKDAY_GAP)
+
+
+def run_workday(boards, cursor):
+    """Check Workday boards in order starting at `cursor` until Workday stops answering or time is up.
+    Returns (results for boards checked, cursor for the next run)."""
+    names = list(boards)
+    if not names: return [], 0
+    start = cursor % len(names)
+    order = names[start:] + names[:start]
+    WORKDAY_STATE["deadline"] = time.time() + WORKDAY_SECONDS
+    results = []
+    for i, c in enumerate(order):
+        r = run_one((f"workday:{c}", workday, (c, *boards[c])))
+        if r[2] is not None and WORKDAY_STATE["stopped"]:
+            return results, (start + i) % len(names)      # cut off: start with this board next run
+        results.append(r)
+    return results, start
 
 
 def workday(company, host, tenant, site):
     """Search "intern" narrowed to the board's own India location facet, so big boards don't bury India roles.
-    The facet id is looked up once and cached in state/workday_facets.json, so most boards need one request."""
+    The facet id is looked up once and cached in state/workday.json, so most boards need one request."""
     url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     today = datetime.now(IST).strftime("%Y-%m-%d")
 
@@ -122,7 +146,7 @@ def workday(company, host, tenant, site):
         return workday_call(url, {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": "intern"})
 
     cached = WORKDAY_FACETS.get(company) or {}
-    fresh = cached.get("checked", "") >= (datetime.now(IST) - timedelta(days=3)).strftime("%Y-%m-%d")
+    fresh = cached.get("checked", "") >= (datetime.now(IST) - timedelta(days=14)).strftime("%Y-%m-%d")
     india, first = (cached.get("facets") or {}) if fresh else {}, None
     if not india:
         first = page(0, {})
@@ -268,9 +292,7 @@ def build_jobs(cfg):
     # Uber moved its careers site to Oracle HCM, so it is now listed under "oracle" in sources.json
     for name, fn in (("amazon", amazon), ("google", google), ("atlassian", atlassian), ("feed:sarthzk", sarthzk_feed)):
         jobs.append((name, fn, ()))
-    # Workday last: its requests are spaced out one at a time, so they shouldn't hold up the other boards
-    for c, a in cfg["workday"].items(): jobs.append((f"workday:{c}", workday, (c, *a)))
-    return jobs
+    return jobs                               # Workday boards are checked separately, see run_workday()
 
 
 def run_one(job):
@@ -297,22 +319,42 @@ def key(p):
 
 def main():
     cfg = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
-    seen_path = os.path.join(HERE, "state", "seen.json")
-    seen = json.load(open(seen_path, encoding="utf-8")) if os.path.exists(seen_path) else {}
+    state = os.path.join(HERE, "state")
+    os.makedirs(state, exist_ok=True)
+
+    def load(name, default):
+        path = os.path.join(state, name)
+        return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else default
+
+    seen = load("seen.json", {})
     first_run = not seen
-    facets_path = os.path.join(HERE, "state", "workday_facets.json")
-    if os.path.exists(facets_path):
-        WORKDAY_FACETS.update(json.load(open(facets_path, encoding="utf-8")))
+    prev_health = load("health.json", {}).get("sources", {})
+    prev_open = load("open_now.json", [])
+    wd_state = load("workday.json", {})
+    WORKDAY_FACETS.update(wd_state.get("facets") or load("workday_facets.json", {}))   # older name of the facet cache
     now = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
 
+    # Workday boards are checked one at a time in their own thread while the other boards are fetched in parallel
+    wd_boards = cfg.get("workday", {})
+    wd_out = {}
+    wd_thread = threading.Thread(target=lambda: wd_out.update(zip(("results", "cursor"), run_workday(wd_boards, wd_state.get("cursor", 0)))))
+    wd_thread.start()
     with ThreadPoolExecutor(max_workers=24) as ex:
         results = list(ex.map(run_one, build_jobs(cfg)))
+    wd_thread.join()
+    results += wd_out["results"]
 
     health, found = {}, []
     for name, res, err, secs in results:
-        health[name] = {"ok": err is None, "error": err, "postings": len(res), "secs": secs}
+        health[name] = {"ok": err is None, "error": err, "postings": len(res), "secs": secs, "checked": now}
         found.extend(res)
-    kept = [p for p in found if keep(p)]
+    # Workday boards not reached this run: keep their last status and their roles from the last check
+    waiting = [c for c in wd_boards if f"workday:{c}" not in health]
+    for c in waiting:
+        health[f"workday:{c}"] = prev_health.get(f"workday:{c}") or {"ok": None, "error": "not checked yet", "postings": 0, "secs": 0, "checked": None}
+    carried = [p for p in prev_open if p.get("source") == "Workday" and p.get("company") in waiting]
+
+    kept = [p for p in found + carried if keep(p)]
     # de-duplicate the feed against company boards by company+title
     by_ct, uniq = set(), []
     for p in sorted(kept, key=lambda p: p["source"].startswith("GitHub feed")):
@@ -325,15 +367,19 @@ def main():
         seen[key(p)] = {"first_seen": now, "company": p["company"], "title": p["title"], "url": p["url"]}
 
     ok = sum(1 for h in health.values() if h["ok"])
+    wd_done = len(wd_out["results"])
     print(f"{now}: {ok}/{len(health)} sources ok, {len(found)} postings, {len(uniq)} India intern roles, {len(new)} new")
+    print(f"  Workday: {wd_done}/{len(wd_boards)} boards checked this run"
+          + (f" ({WORKDAY_STATE['stopped']}); the rest keep their last results and are checked in the next runs" if waiting else ""))
     for n, h in sorted(health.items()):
-        if not h["ok"]: print(f"  FAILED {n}: {h['error']}")
+        if h["ok"] is False and h.get("checked") == now: print(f"  FAILED {n}: {h['error']}")
 
-    os.makedirs(os.path.dirname(seen_path), exist_ok=True)
-    json.dump(seen, open(seen_path, "w", encoding="utf-8"), indent=1, sort_keys=True, ensure_ascii=False)
-    json.dump(WORKDAY_FACETS, open(facets_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
-    json.dump({"checked": now, "sources": health}, open(os.path.join(HERE, "state", "health.json"), "w", encoding="utf-8"), indent=1, sort_keys=True)
-    json.dump(sorted(uniq, key=lambda p: (p["company"], p["title"])), open(os.path.join(HERE, "state", "open_now.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    json.dump(seen, open(os.path.join(state, "seen.json"), "w", encoding="utf-8"), indent=1, sort_keys=True, ensure_ascii=False)
+    json.dump({"cursor": wd_out["cursor"], "facets": WORKDAY_FACETS}, open(os.path.join(state, "workday.json"), "w", encoding="utf-8"), indent=1, sort_keys=True)
+    json.dump({"checked": now, "sources": health}, open(os.path.join(state, "health.json"), "w", encoding="utf-8"), indent=1, sort_keys=True)
+    json.dump(sorted(uniq, key=lambda p: (p["company"], p["title"])), open(os.path.join(state, "open_now.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    old = os.path.join(state, "workday_facets.json")
+    if os.path.exists(old): os.remove(old)
 
     if new:
         new.sort(key=lambda p: (p["source"].startswith("GitHub feed"), p["company"].lower()))
