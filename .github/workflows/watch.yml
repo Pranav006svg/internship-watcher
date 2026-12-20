@@ -1,0 +1,40 @@
+name: Watch for new intern openings
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check job boards
+        run: python3 watcher.py
+
+      - name: Open an issue for new openings
+        if: hashFiles('new_postings.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          jq -n --arg t "$(cat new_title.txt)" --rawfile b new_postings.md \
+            '{title: $t, body: $b, assignees: ["${{ github.repository_owner }}"], labels: ["new-opening"]}' > issue.json
+          gh api repos/${{ github.repository }}/issues --input issue.json --jq .html_url
+
+      - name: Save what was seen
+        run: |
+          git config user.name "internship-watcher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || git commit -q -m "Update seen postings" && git push -q
