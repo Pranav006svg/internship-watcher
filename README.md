@@ -1,7 +1,7 @@
 # internship-watcher
 
 Checks about 100 company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Oracle HCM,
-Eightfold, Amazon, Google, Atlassian) plus the Sarthzk GitHub feed for tech intern roles in India.
+Eightfold, Amazon, Google, Atlassian) plus two GitHub feeds (Sarthzk, and akshat0011/engineering-internship-india) for tech intern roles in India.
 When a new one appears it opens an issue labelled `new-opening` and assigned to you, so GitHub emails
 you (and pushes to the GitHub mobile app if you have it).
 

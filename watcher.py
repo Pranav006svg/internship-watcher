@@ -291,6 +291,38 @@ def sarthzk_feed():
     return out
 
 
+def clean_url(u):
+    """Drop tracking parameters (utm_*, ref, src) from a link."""
+    from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+    s = urlsplit(u)
+    q = [(k, v) for k, v in parse_qsl(s.query, keep_blank_values=True) if not k.lower().startswith("utm_") and k.lower() not in ("ref", "src")]
+    return urlunsplit((s.scheme, s.netloc, s.path, urlencode(q), ""))
+
+
+def akshat_feed():
+    """akshat0011/engineering-internship-india: a README table of India internships scraped from company career sites."""
+    md = fetch("https://raw.githubusercontent.com/akshat0011/engineering-internship-india/main/README.md")
+    if "## Live internships" not in md:
+        raise ValueError("README layout changed: no 'Live internships' section")
+    sec = md.split("## Live internships", 1)[1].split("\n## ", 1)[0]
+    link = r"\[([^\]]*)\]\(([^)]*)\)"
+    row = re.compile(rf"^\|\s*{link}\s*\|\s*{link}\s*\|([^|]*)\|([^|]*)\|\s*(?:{link})?\s*\|?\s*$")
+    out = []
+    for line in sec.splitlines():
+        m = row.match(line)
+        if not m: continue
+        company, _, title, page, loc, posted, _, apply = (g or "" for g in m.groups())
+        loc = loc.strip()
+        if not INDIA.search(loc): loc = f"{loc} (India)".strip()        # the list covers India only
+        try: posted = datetime.strptime(posted.strip().replace("Sept", "Sep"), "%d %b %Y").strftime("%Y-%m-%d")
+        except ValueError: posted = posted.strip()
+        jid = re.sub(r"\?.*", "", page).rstrip("/").rsplit("/", 1)[-1]
+        out.append(P(unescape(company), unescape(title), loc, clean_url(apply or page), posted, "GitHub feed (akshat)", jid))
+    if not out:
+        raise ValueError("no rows parsed from the 'Live internships' table")
+    return out
+
+
 def build_jobs(cfg):
     jobs = []
     for c, s in cfg["greenhouse"].items(): jobs.append((f"greenhouse:{c}", greenhouse, (c, s)))
@@ -300,7 +332,7 @@ def build_jobs(cfg):
     for c, a in cfg["oracle"].items(): jobs.append((f"oracle:{c}", oracle, (c, *a)))
     for c, a in cfg["eightfold"].items(): jobs.append((f"eightfold:{c}", eightfold, (c, *a)))
     # Uber moved its careers site to Oracle HCM, so it is now listed under "oracle" in sources.json
-    for name, fn in (("amazon", amazon), ("google", google), ("atlassian", atlassian), ("feed:sarthzk", sarthzk_feed)):
+    for name, fn in (("amazon", amazon), ("google", google), ("atlassian", atlassian), ("feed:sarthzk", sarthzk_feed), ("feed:akshat", akshat_feed)):
         jobs.append((name, fn, ()))
     return jobs                               # Workday boards are checked separately, see run_workday()
 
