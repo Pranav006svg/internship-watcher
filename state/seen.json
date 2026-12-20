@@ -1,9 +1,33 @@
 {
+ "adobe|adobe-2027-intern-research-phd-intern-4487903025": {
+  "company": "Adobe",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Research PhD Intern",
+  "url": "https://careers.adobe.com/us/en/job/ADOBUSR173016EXTERNALENUS/2027-Intern-Research-PhD-Intern?source=interndoor"
+ },
  "adobe|https://careers.adobe.com/us/en/job/R173016": {
   "company": "Adobe",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "2027 Intern - Research PhD Intern",
   "url": "https://careers.adobe.com/us/en/job/R173016"
+ },
+ "aftershoot|aftershoot-machine-learning-intern-ats-recruitee-aftershoot-2584084": {
+  "company": "Aftershoot",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Machine Learning Intern",
+  "url": "https://careers.aftershoot.com/o/machine-learning-intern"
+ },
+ "aftershoot|aftershoot-product-quality-intern-ats-recruitee-aftershoot-2750546": {
+  "company": "Aftershoot",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Product Quality Intern",
+  "url": "https://careers.aftershoot.com/o/product-quality-intern"
+ },
+ "airbus india|airbus-india-retrofit-solutions-associate-engineer-intern-ats-workday-ag-wd3-airbus-jr10462015": {
+  "company": "Airbus India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Retrofit Solutions Intern",
+  "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015"
  },
  "airbus|https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015": {
   "company": "Airbus",
@@ -17,6 +41,18 @@
   "title": "Data Center Security Intern, Data Center Security",
   "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
  },
+ "amazon|amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572": {
+  "company": "Amazon",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Scientist I Intern",
+  "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
+ },
+ "american express|american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647": {
+  "company": "American Express",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineering Intern",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016647"
+ },
  "analog devices|https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128": {
   "company": "Analog Devices",
   "first_seen": "2026-12-20 14:54 IST",
@@ -29,11 +65,65 @@
   "title": "Embedded Intern",
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
  },
+ "arthrex|arthrex-india-data-engineer-intern-4495014878": {
+  "company": "Arthrex",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Engineer Intern",
+  "url": "https://arthrexindia.keka.com/careers/jobdetails/171729"
+ },
+ "avendus|avendus-technology-intern-4497296077": {
+  "company": "Avendus",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Technology Intern",
+  "url": "https://avendus.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b0fa4531400f?job_portal_name=a65c9f1d570c0d"
+ },
+ "baker tilly us|baker-tilly-us-baker-tilly-one-tdio-intern-it-asset-management-4496453465": {
+  "company": "Baker Tilly US",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "IT Asset Management Intern",
+  "url": "https://www.linkedin.com/jobs/view/4496453465/"
+ },
+ "biocon biologics|biocon-biologics-intern-4499964920": {
+  "company": "Biocon Biologics",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern",
+  "url": "https://www.linkedin.com/jobs/view/4499964920/"
+ },
+ "blue machines ai|blue-machines-ai-qa-intern-4498502975": {
+  "company": "Blue Machines AI",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "QA Intern",
+  "url": "https://www.linkedin.com/jobs/view/4498502975/"
+ },
+ "bytedance|bytedance-data-analyst-project-intern-training-and-quality-2026-start-bs-ms-4481528877": {
+  "company": "ByteDance",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Analyst Intern",
+  "url": "https://joinbytedance.com/search/7654066732550785333"
+ },
  "cadence|https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629": {
   "company": "Cadence",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Intern-CST",
   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
+ },
+ "cast|cast-full-stack-intern-4498523641": {
+  "company": "CAST",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Full Stack Intern",
+  "url": "https://www.linkedin.com/jobs/view/4498523641/"
+ },
+ "certinal|certinal-quality-control-intern-software-testing-4495203157": {
+  "company": "Certinal",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Quality Control Intern",
+  "url": "https://www.linkedin.com/jobs/view/4495203157/"
+ },
+ "cgi|cgi-graduate-trainee-ai-and-ml-technologies-4494162671": {
+  "company": "CGI",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI & ML Intern",
+  "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?clid=21001&page=jobdetails&jobid=J1126-2044&BRID=1351788&SBDID=943&lang=1"
  },
  "cloudsek|6115382004": {
   "company": "CloudSEK",
@@ -53,6 +143,78 @@
   "title": "Customer Threat Advisor - Intern (Offensive)",
   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004"
  },
+ "cloudsek|cloudsek-customer-threat-advisor-intern-offensive-ats-greenhouse-cloudsek-6272366004": {
+  "company": "CloudSEK",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Customer Threat Advisor Intern",
+  "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004"
+ },
+ "cloudsek|cloudsek-cybersecurity-intern-offensive-security-4493490905": {
+  "company": "CloudSEK",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Cybersecurity Intern – Offensive Security",
+  "url": "https://www.linkedin.com/jobs/view/4493490905/"
+ },
+ "convin|convin-backend-intern-4495096028": {
+  "company": "Convin",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Backend Intern",
+  "url": "https://convin.keka.com/careers/jobdetails/155671"
+ },
+ "cornerstone ondemand|cornerstone-ondemand-intern-4493649186": {
+  "company": "Cornerstone OnDemand",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern",
+  "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11869?c=cornerstone&source=interndoor"
+ },
+ "deutsche bank|deutsche-bank-bits-intern-pune-2027-4497658008": {
+  "company": "Deutsche Bank",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "BITS Intern Pune 2027",
+  "url": "https://careers.db.com/professionals/search-roles/?test.html%3Fkid%3D=interndoor"
+ },
+ "discover|discover-data-analysis-intern-ats-keka-discoverdollar-125740": {
+  "company": "Discover",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Analysis Intern",
+  "url": "https://discoverdollar.keka.com/careers/jobdetails/125740"
+ },
+ "dr. reddy's laboratories|dr-reddy-s-laboratories-design-intern-ats-smartrecruiters-drreddyslaboratorieslimited-744000167594998": {
+  "company": "Dr. Reddy's Laboratories",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "design intern",
+  "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000167594998"
+ },
+ "dr. reddy's laboratories|dr-reddy-s-laboratories-intern-dpex-4498550222": {
+  "company": "Dr. Reddy's Laboratories",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern – DPEx",
+  "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165201968-intern-dpex?source=interndoor&trid=2d92f286-613b-4daf-9dfa-6340ffbecf73"
+ },
+ "dr. reddy's laboratories|dr-reddy-s-laboratories-management-intern-dpex-ra-ats-smartrecruiters-drreddyslaboratorieslimited-744000163827748": {
+  "company": "Dr. Reddy's Laboratories",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Management Intern - DPEx RA",
+  "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000163827748"
+ },
+ "dun & bradstreet india|dun-and-bradstreet-india-data-intern-ms-access-4496111035": {
+  "company": "Dun & Bradstreet India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Intern",
+  "url": "https://www.linkedin.com/jobs/view/4496111035/"
+ },
+ "edmo|edmo-software-engineer-intern-ats-keka-edmo-149434": {
+  "company": "EDMO",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineer Intern",
+  "url": "https://edmo.keka.com/careers/jobdetails/149434"
+ },
+ "electronic arts (ea)|electronic-arts-ea-software-engineering-intern-4492386861": {
+  "company": "Electronic Arts (EA)",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineering Intern",
+  "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Intern/216554?source=interndoor"
+ },
  "enterpret|7723230003": {
   "company": "Enterpret",
   "first_seen": "2026-12-20 14:54 IST",
@@ -65,11 +227,83 @@
   "title": "[Backend, Onsite] Software Engineering Intern",
   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003"
  },
+ "enterpret|enterpret-backend-onsite-software-engineering-intern-4476581378": {
+  "company": "Enterpret",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineering Intern",
+  "url": "https://grnh.se/6l3ky9cm3us"
+ },
+ "enveu|enveu-devops-intern-4492112488": {
+  "company": "Enveu",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Devops Intern",
+  "url": "https://enveu.keka.com/careers/jobdetails/170726"
+ },
+ "enveu|enveu-full-stack-developer-intern-ats-keka-enveu-169958": {
+  "company": "Enveu",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Full-Stack Developer Intern",
+  "url": "https://enveu.keka.com/careers/jobdetails/169958"
+ },
+ "enveu|enveu-full-stack-software-engineering-intern-4489239670": {
+  "company": "Enveu",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Full-Stack Software Engineering Intern",
+  "url": "https://enveu.keka.com/careers/jobdetails/169958?source=interndoor"
+ },
+ "equifax|equifax-trainee-data-scientist-4496913562": {
+  "company": "Equifax",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Engineer Intern",
+  "url": "https://careers.equifax.com/en/jobs/j00180405/trainee-data-scientist/?source=interndoor"
+ },
+ "evolute group|evolute-group-intern-hardware-development-4497678684": {
+  "company": "Evolute Group",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Hardware Development Intern",
+  "url": "https://zimyo.work/recruit/career/details/Mjk1MzA%3D/NDA3Ng%3D%3D"
+ },
  "fampay|bbbbbfd2-1855-4991-82d5-84ef57607c24": {
   "company": "FamPay",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Security Engineer Intern",
   "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24"
+ },
+ "fam|fam-security-engineer-intern-ats-lever-fampay-bbbbbfd2-1855-4991-82d5-84ef57607c24": {
+  "company": "Fam",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Security Engineer Intern",
+  "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24"
+ },
+ "fanatics|fanatics-intern-software-engineer-4500974754": {
+  "company": "Fanatics",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineer Intern",
+  "url": "https://www.linkedin.com/jobs/view/4500974754/"
+ },
+ "forge software technologies pvt ltd|forge-software-technologies-pvt-ltd-quality-assurance-tester-intern-4493008379": {
+  "company": "Forge Software Technologies Pvt Ltd",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Quality Assurance Intern",
+  "url": "https://www.linkedin.com/jobs/view/4493008379/"
+ },
+ "fujitsu|fujitsu-phd-research-intern-4503092292": {
+  "company": "Fujitsu",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "PhD Research Intern",
+  "url": "https://www.jobs.global.fujitsu.com/job/PhD-Research-Intern/16445-en_US"
+ },
+ "fyntune solution private limited|fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083": {
+  "company": "FynTune Solution Private Limited",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Java Development Internship",
+  "url": "https://internshala.com/internship/detail/java-development-internship-in-multiple-locations-at-fyntune-solution-private-limited1797337542/"
+ },
+ "fyntune solution private limited|fyntune-solution-private-limited-quality-analyst-internship-in-thane-navi-mumbai-mumbai-4490546378": {
+  "company": "FynTune Solution Private Limited",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Quality Analyst Internship",
+  "url": "https://internshala.com/internship/detail/quality-analyst-internship-in-multiple-locations-at-fyntune-solution-private-limited1797160523/"
  },
  "ge vernova|https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2": {
   "company": "GE Vernova",
@@ -95,6 +329,12 @@
   "title": "Interns",
   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701"
  },
+ "gokwik|gokwik-intern-ai-ats-keka-gokwik-163424": {
+  "company": "GoKwik",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern - AI",
+  "url": "https://gokwik.keka.com/careers/jobdetails/159098"
+ },
  "google|109375266236572358": {
   "company": "Google",
   "first_seen": "2026-12-20 14:54 IST",
@@ -118,6 +358,54 @@
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Customer And Partner Solutions Engineering Intern Bsms Summer 2027 English",
   "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english"
+ },
+ "google|google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620": {
+  "company": "Google",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Customer Solutions Engineering Intern",
+  "url": "https://careers.google.com/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern/"
+ },
+ "google|google-research-scientist-phd-intern-summer-2027-4483862672": {
+  "company": "Google",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Research Scientist PhD Intern",
+  "url": "https://careers.google.com/jobs/results/116926126638408390-research-scientist-phd-intern/"
+ },
+ "harman india|harman-india-dsp-embedded-intern-4500744897": {
+  "company": "HARMAN India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "DSP embedded - Intern",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57889-2026?source=interndoor"
+ },
+ "harman india|harman-india-embedded-intern-4492699807": {
+  "company": "HARMAN India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Embedded - Intern",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57493-2026?source=interndoor"
+ },
+ "harman india|harman-india-intern-4496453728": {
+  "company": "HARMAN India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57666-2026?source=interndoor"
+ },
+ "harman india|harman-india-intern-system-test-and-validation-4485079650": {
+  "company": "HARMAN India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "System Test & Validation Intern",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57455-2026?source=interndoor"
+ },
+ "harman india|harman-india-internship-android-hmi-development-4492605365": {
+  "company": "HARMAN India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Android HMI Development Internship",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57362-2026?source=interndoor"
+ },
+ "hewlett packard enterprise|hewlett-packard-enterprise-ph-d-research-intern-ai-research-lab-4490602573": {
+  "company": "Hewlett Packard Enterprise",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI Research Intern",
+  "url": "https://careers.hpe.com/us/en/job/1191423/Ph-D-Research-Intern---AI-Research-Lab"
  },
  "hewlett packard enterprise|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2": {
   "company": "Hewlett Packard Enterprise",
@@ -149,11 +437,77 @@
   "title": "Intern (Bachelor's)",
   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282"
  },
+ "hpe|hpe-college-intern-ats-workday-hpe-wd5-jobsathpe-1211843": {
+  "company": "HPE",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "College Intern",
+  "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2"
+ },
  "hp|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1": {
   "company": "HP",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "College Intern - Technical",
   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
+ },
+ "ibm|ibm-hardware-engineer-intern-4500714249": {
+  "company": "IBM",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Hardware Engineer Intern",
+  "url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=148911&source=interndoor"
+ },
+ "impact analytics|impact-analytics-qa-intern-ats-keka-impactanalytics-98472": {
+  "company": "Impact Analytics",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "QA Intern",
+  "url": "https://impactanalytics.keka.com/careers/jobdetails/98472"
+ },
+ "instawork|instawork-hardware-intern-robotics-and-ai-4456198009": {
+  "company": "Instawork",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Hardware Intern Robotics AI",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006"
+ },
+ "instawork|instawork-it-intern-gadget-and-tech-support-operations-ats-greenhouse-instawork-4646670006": {
+  "company": "Instawork",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "IT Support Intern",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006"
+ },
+ "instawork|instawork-quality-check-intern-hardware-4467455229": {
+  "company": "Instawork",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Quality Check Intern - Hardware",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006"
+ },
+ "iqvia|iqvia-intern-4499346381": {
+  "company": "IQVIA",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineering Intern",
+  "url": "https://jobs.iqvia.com/jobs/R1585023-1?source=interndoor&amp%3Butm_source=interndoor&amp%3Butm_medium=job_posting"
+ },
+ "iqvia|iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860": {
+  "company": "IQVIA",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern",
+  "url": "https://jobs.iqvia.com/jobs/R1581771-0?source=interndoor&amp%3Butm_source=interndoor&amp%3Butm_medium=job_posting"
+ },
+ "johnson controls|johnson-controls-it-intern-4494558472": {
+  "company": "Johnson Controls",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "IT Intern",
+  "url": "https://click.appcast.io/t/siOsZOm5sbAqGtfjWshgXnuNxIWpkUMgsmPaKgFxfTTZiTaWyWr-HoFlgDvorcGN?source=interndoor"
+ },
+ "johnson controls|johnson-controls-lead-generation-platform-engineering-intern-4494874705": {
+  "company": "Johnson Controls",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Lead Generation Platform Engineering Intern",
+  "url": "https://click.appcast.io/t/9w_VZ-FwWQUNFvjF-Ccd2ADUwJodiDPkW1FBdfw7315_TKV6_JfochyJ2HE8rIgK?source=interndoor"
+ },
+ "jungleworks|jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4503007118": {
+  "company": "JungleWorks",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Testing Internship",
+  "url": "https://internshala.com/internship/detail/software-testing-internship-in-multiple-locations-at-jungleworks1797325246/"
  },
  "juspay|https://joinus.juspay.in/?jobId=DEV-BE02": {
   "company": "Juspay",
@@ -172,6 +526,96 @@
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Quality Engineer Intern",
   "url": "https://joinus.juspay.in/?jobId=QE05"
+ },
+ "juspay|juspay-quality-engineer-intern-ats-juspay-juspay-qe05": {
+  "company": "Juspay",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "QA Intern",
+  "url": "https://joinus.juspay.in/?jobId=QE05"
+ },
+ "juspay|juspay-software-development-engineer-backend-intern-ats-juspay-juspay-dev-be04": {
+  "company": "Juspay",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Backend Software Engineer Intern",
+  "url": "https://joinus.juspay.in/?jobId=DEV-BE04"
+ },
+ "kaleris|kaleris-cloudops-intern-ats-workday-kaleris-wd501-kaleris-careers-r-100650": {
+  "company": "Kaleris",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "CloudOps Intern",
+  "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/CloudOps-Intern_R-100650"
+ },
+ "kaleris|kaleris-engineering-intern-transport-analytics-ats-workday-kaleris-wd501-kaleris-careers-r-100656": {
+  "company": "Kaleris",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Transport Analytics Engineering Intern",
+  "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Engineering-Intern---Transport-Analytics_R-100656"
+ },
+ "kodo|kodo-data-science-ai-intern-4501451604": {
+  "company": "Kodo",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Science + AI Intern",
+  "url": "https://www.linkedin.com/jobs/view/4501451604/"
+ },
+ "l&t semiconductor technologies|l-and-t-semiconductor-technologies-mechanical-structural-engineering-intern-semiconductor-packaging-4491945359": {
+  "company": "L&T Semiconductor Technologies",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Structural Engineering Intern",
+  "url": "https://www.linkedin.com/jobs/view/4491945359/"
+ },
+ "lexsi labs|lexsi-labs-ai-agent-engineer-intern-4479326067": {
+  "company": "Lexsi Labs",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI Agent Engineer Intern",
+  "url": "https://easyapply.jobs/r/DHXtGGD27N8dzD4EZruB"
+ },
+ "lexsi labs|lexsi-labs-ai-research-internship-4479199838": {
+  "company": "Lexsi Labs",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI Research Internship",
+  "url": "https://easyapply.jobs/r/6GxV3h628N5TP64VhalD"
+ },
+ "magna international|magna-international-intern-it-infrastructure-and-engineering-4502632080": {
+  "company": "Magna International",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "IT Infrastructure Intern",
+  "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228?source=interndoor"
+ },
+ "marbles health|marbles-health-embedded-systems-r-and-d-intern-4496728559": {
+  "company": "Marbles Health",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Embedded Systems R&D Intern",
+  "url": "https://www.linkedin.com/jobs/view/4496728559/"
+ },
+ "marvell technology|marvell-technology-research-intern-phd-ai-scale-protocols-and-simulation-ats-workday-marvell-wd1-marvellcareers-2604255": {
+  "company": "Marvell Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI Research Intern PhD",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
+ },
+ "marvell technology|marvell-technology-research-intern-phd-autonomous-infrastructure-and-telemetry-ats-workday-marvell-wd1-marvellcareers-2604257": {
+  "company": "Marvell Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Research Intern PhD Autonomous Infrastructure",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
+ },
+ "marvell technology|marvell-technology-research-intern-phd-fpga-and-silicon-prototyping-ats-workday-marvell-wd1-marvellcareers-2604254": {
+  "company": "Marvell Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Research Intern FPGA Prototyping",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254"
+ },
+ "marvell technology|marvell-technology-research-intern-phd-storage-systems-for-ai-ats-workday-marvell-wd1-marvellcareers-2604256": {
+  "company": "Marvell Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Storage Systems Research Intern",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
+ },
+ "marvell technology|marvell-technology-research-intern-physical-ai-and-gpu-phd-ats-workday-marvell-wd1-marvellcareers-2604253": {
+  "company": "Marvell Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Research Intern Physical AI GPU",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
  },
  "marvell|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254": {
   "company": "Marvell",
@@ -203,6 +647,18 @@
   "title": "Research Intern, Physical AI and Robotics Systems (PhD)",
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
  },
+ "mastek|mastek-engineering-apprentice-4492369849": {
+  "company": "Mastek",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "SDE Intern",
+  "url": "https://www.linkedin.com/jobs/view/4492369849/"
+ },
+ "micron technology|micron-technology-automation-intern-ats-workday-micron-wd1-external-jr107398": {
+  "company": "Micron Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Automation Intern",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398"
+ },
  "micron|https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321": {
   "company": "Micron",
   "first_seen": "2026-12-20 14:54 IST",
@@ -221,11 +677,101 @@
   "title": "Product Management INTERN",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
+ "microsoft|https://apply.careers.microsoft.com/careers/job/1970393556917519": {
+  "company": "Microsoft",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Applied Sciences INTERN",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+ },
+ "microsoft|https://apply.careers.microsoft.com/careers/job/1970393556978896": {
+  "company": "Microsoft",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Product Management INTERN",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+ },
+ "microsoft|microsoft-software-engineer-apprenticeship-ats-microsoft-india-1970393557022190": {
+  "company": "Microsoft",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineer Intern",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190"
+ },
+ "milliman india|milliman-india-healthcare-data-analyst-intern-4491604625": {
+  "company": "Milliman India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Healthcare Data Analyst Intern",
+  "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=cfd542df-dc70-416e-be0c-5bf9eb977d0d&source=interndoor"
+ },
+ "minfy|minfy-associate-intern-ats-keka-minfy-157984": {
+  "company": "Minfy",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Associate Intern",
+  "url": "https://minfy.keka.com/careers/jobdetails/157984"
+ },
+ "mondelēz international|mondel-z-international-taste-the-future-tech-intern-mds-4494625252": {
+  "company": "Mondelēz International",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Taste The Future – Tech Intern , MDS",
+  "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Tech-Intern---MDS_R-183184?source=APPLICANT_SOURCE-3-70"
+ },
+ "mondelēz international|mondel-z-international-taste-the-future-technical-intern-mds-4489762050": {
+  "company": "Mondelēz International",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "SDE Intern",
+  "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184389?source=APPLICANT_SOURCE-3-70"
+ },
+ "mondelēz international|mondel-z-international-taste-the-future-technical-intern-mds-4501348371": {
+  "company": "Mondelēz International",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Technical Intern",
+  "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184285?source=APPLICANT_SOURCE-3-70"
+ },
+ "motorola solutions|motorola-solutions-internship-trainee-data-infrastructure-4502696654": {
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Infrastructure Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-offsite-India/Oracle-Service-Contracts-Business-System-Analyst_R69951"
+ },
+ "netcore|netcore-cybersecurity-intern-4500140135": {
+  "company": "Netcore",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Cybersecurity Intern",
+  "url": "https://forms.gle/5hTsucnaNNUoeQxe6"
+ },
+ "newspace research|newspace-research-intern-robotics-and-computer-vision-ats-keka-newspace-148146": {
+  "company": "NewSpace Research",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Robotics and Computer Vision Intern",
+  "url": "https://newspace.keka.com/careers/jobdetails/148146"
+ },
+ "newspace research|newspace-research-intern-software-development-ats-keka-newspace-144497": {
+  "company": "NewSpace Research",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Development Intern",
+  "url": "https://newspace.keka.com/careers/jobdetails/144497"
+ },
+ "newspace research|newspace-research-research-intern-gnss-and-navigation-systems-ats-keka-newspace-148154": {
+  "company": "NewSpace Research",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "GNSS Navigation Systems Research Intern",
+  "url": "https://newspace.keka.com/careers/jobdetails/148154"
+ },
+ "noise|noise-intern-qa-4468769854": {
+  "company": "Noise",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "QA Intern",
+  "url": "https://gonoise.freshteam.com/jobs/-hs4EpEaiVCR/intern-qa?ft_source=2000003042&ft_medium=2000008269"
+ },
  "nvidia|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423": {
   "company": "Nvidia",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
+ },
+ "nvidia|nvidia-phd-intern-ai-ml-in-wireless-l1-l2-fall-2026-ats-workday-nvidia-wd5-nvidiaexternalcareersite-jr2024423": {
+  "company": "Nvidia",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI ML Intern Fall 2026",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
  "nxp|https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434": {
   "company": "NXP",
@@ -239,6 +785,24 @@
   "title": "Technical Internship  (2026)",
   "url": "https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538"
  },
+ "o2 intel|o2-intel-security-engineer-intern-4500553988": {
+  "company": "O2 Intel",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Security Engineer Intern",
+  "url": "https://o2intel.com/careers"
+ },
+ "ola electric|ola-electric-intern-vehicle-engineering-4500714968": {
+  "company": "Ola Electric",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Vehicle Engineering Intern",
+  "url": "https://www.linkedin.com/jobs/view/4500714968/"
+ },
+ "park place technologies|park-place-technologies-software-development-intern-4477101779": {
+  "company": "Park Place Technologies",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Development Intern",
+  "url": "https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=bade43a3-270f-49fa-b9c5-e2dd8d17c8d7&source=interndoor"
+ },
  "paypal|https://paypal.eightfold.ai/careers/job/274924005687": {
   "company": "PayPal",
   "first_seen": "2026-12-20 14:54 IST",
@@ -250,6 +814,36 @@
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
+ },
+ "planys technologies|planys-technologies-c-intern-4481649999": {
+  "company": "Planys Technologies",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "C++ Intern",
+  "url": "https://www.linkedin.com/jobs/view/4496268276/"
+ },
+ "procter & gamble|procter-and-gamble-intern-india-r-and-d-4493404594": {
+  "company": "Procter & Gamble",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "R&D Intern",
+  "url": "https://www.pgcareers.com/global/en/job/R000163508/Intern-India-RD?source=interndoor"
+ },
+ "proofpoint|proofpoint-ai-research-intern-4498222478": {
+  "company": "Proofpoint",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "AI Research Intern",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075"
+ },
+ "pwc acceleration center india|pwc-acceleration-center-india-technology-consulting-intern-2027-4467376797": {
+  "company": "PwC Acceleration Center India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Technology Consulting Intern",
+  "url": "https://jobs-ta.pwc.com/global/en/job/PACPACGLOBAL758969WDEXTERNALENGLOBAL/Technology-Consulting-Intern-2027"
+ },
+ "qpiai|qpiai-cybersecurity-intern-4493739851": {
+  "company": "QpiAI",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Cybersecurity Intern",
+  "url": "https://www.linkedin.com/jobs/view/4493739851/"
  },
  "quadeye|https://quadeye.zohorecruit.in/jobs/Careers/10": {
   "company": "Quadeye",
@@ -275,6 +869,54 @@
   "title": "Interim Engineering Intern_2027_SW",
   "url": "https://careers.qualcomm.com/careers/job/446719785836"
  },
+ "qualcomm|https://careers.qualcomm.com/careers/job/446719784824": {
+  "company": "Qualcomm",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Interim Engineering Intern_2027_HW",
+  "url": "https://careers.qualcomm.com/careers/job/446719784824"
+ },
+ "qualcomm|https://careers.qualcomm.com/careers/job/446719785836": {
+  "company": "Qualcomm",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Interim Engineering Intern_2027_SW",
+  "url": "https://careers.qualcomm.com/careers/job/446719785836"
+ },
+ "qualcomm|qualcomm-interim-engineering-intern-2027-sw-4499713453": {
+  "company": "Qualcomm",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineering Intern",
+  "url": "https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2"
+ },
+ "r360 group|r360-group-application-security-and-vapt-intern-ats-keka-reward360-167875": {
+  "company": "R360 Group",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Application Security Intern",
+  "url": "https://reward360.keka.com/careers/jobdetails/167875"
+ },
+ "r360 group|r360-group-soc-analyst-intern-ats-keka-reward360-167880": {
+  "company": "R360 Group",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "SOC Analyst Intern",
+  "url": "https://reward360.keka.com/careers/jobdetails/167880"
+ },
+ "rebel foods|rebel-foods-data-analyst-intern-4503943552": {
+  "company": "Rebel Foods",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Analyst Intern",
+  "url": "https://forms.gle/JLPCtawqY6naqR169"
+ },
+ "refyne india|refyne-india-flutter-developer-intern-4497971345": {
+  "company": "Refyne India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Flutter Developer Intern",
+  "url": "https://www.linkedin.com/jobs/view/4497971345/"
+ },
+ "rolls-royce|rolls-royce-intern-software-development-and-data-science-ats-workday-rollsroyce-wd3-intern-graduate-jr6163431": {
+  "company": "Rolls-Royce",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Science Intern",
+  "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431"
+ },
  "rubrik|8166537": {
   "company": "Rubrik",
   "first_seen": "2026-12-20 14:54 IST",
@@ -287,17 +929,143 @@
   "title": "Product Management Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283"
  },
+ "rubrik|rubrik-software-engineer-cpd-winter-intern-pune-ats-greenhouse-rubrik-8166537": {
+  "company": "Rubrik",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineer Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
+ },
+ "rubrik|rubrik-software-engineer-ui-winter-intern-ats-greenhouse-rubrik-8413157": {
+  "company": "Rubrik",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "UI Software Engineer Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+ },
+ "rubrik|rubrik-software-engineer-winter-intern-4464049065": {
+  "company": "Rubrik",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineer - Winter Intern",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523&gh_src=2e352a8a1us"
+ },
+ "sambanova systems|sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004": {
+  "company": "SambaNova Systems",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Cloud Platform Engineer Intern",
+  "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
+ },
  "sambanova|6271382004": {
   "company": "SambaNova",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Cloud Platform Engineer Intern (India)",
   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
  },
+ "sarla aviation|sarla-aviation-applied-ai-intern-4494378180": {
+  "company": "Sarla Aviation",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Applied AI Intern",
+  "url": "https://sarlaaviation.keka.com/careers/jobdetails/94559"
+ },
+ "seagate technology|seagate-technology-intern-data-engineering-4499850581": {
+  "company": "Seagate Technology",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Engineering Intern",
+  "url": "https://seagatecareers.com/job/Pune-Intern-Data-Engineering/1456290800/?feedId=326100&source=APPLICANT_SOURCE-3-387"
+ },
+ "spiralogics, inc.|spiralogics-inc-software-quality-assurance-intern-4494314418": {
+  "company": "Spiralogics, Inc.",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Quality Assurance Intern",
+  "url": "https://www.linkedin.com/jobs/view/4494314418/"
+ },
+ "spyne|spyne-product-builder-intern-4485413847": {
+  "company": "Spyne",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Product Builder Intern",
+  "url": "https://applicants.spyne.ai/jobs/product-builder-intern-fb5a83"
+ },
  "stryker|https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272": {
   "company": "Stryker",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "MAKO Intern",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272"
+ },
+ "subspace|subspace-software-development-internship-in-bangalore-4495749527": {
+  "company": "Subspace",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Development Internship in Bangalore",
+  "url": "https://www.linkedin.com/jobs/view/4495749527/"
+ },
+ "synopsys inc|synopsys-inc-formal-verification-internship-4492912660": {
+  "company": "Synopsys Inc",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Formal Verification Internship",
+  "url": "https://www.linkedin.com/jobs/view/4492912660/"
+ },
+ "target india|target-apprentice-technology-4498482710": {
+  "company": "Target India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Intern",
+  "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
+ },
+ "teradata|teradata-cao-innovation-and-automation-intern-4502968415": {
+  "company": "Teradata",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Innovation and Automation Intern",
+  "url": "https://www.linkedin.com/jobs/view/4502968415/"
+ },
+ "thales|thales-embedded-software-intern-4489623386": {
+  "company": "Thales",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Embedded Software Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347902EXTERNALENGLOBAL/Embedded-Software-Intern?source=interndoor"
+ },
+ "thales|thales-hardware-intern-4489614796": {
+  "company": "Thales",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Hardware Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347897EXTERNALENGLOBAL/Hardware-Intern?source=interndoor"
+ },
+ "thales|thales-software-intern-4489615629": {
+  "company": "Thales",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347867EXTERNALENGLOBAL/Software-Intern?source=interndoor"
+ },
+ "think41|think41-full-stack-development-internship-in-bangalore-4503005233": {
+  "company": "Think41",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Full Stack Development Internship",
+  "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-think411797329473/"
+ },
+ "tower research capital|tower-research-capital-intern-ats-greenhouse-towerresearchcapital-8184771": {
+  "company": "Tower Research Capital",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Intern",
+  "url": "https://www.tower-research.com/open-positions/?gh_jid=8184771"
+ },
+ "tracelink|tracelink-qa-intern-4495455509": {
+  "company": "TraceLink",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "QA Intern",
+  "url": "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5295646007"
+ },
+ "truemeds|truemeds-security-engineer-intern-4485080115": {
+  "company": "Truemeds",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Security Engineer Intern",
+  "url": "https://hikara.ai/J1g8HU3a"
+ },
+ "united airlines india knowledge center|united-airlines-india-knowledge-center-intern-data-analytics-4487265103": {
+  "company": "United Airlines India Knowledge Center",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Data Analytics Intern",
+  "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002711EXTERNALENUS/Intern-Data-Analytics"
+ },
+ "unmannd|unmannd-uav-systems-engineering-intern-4494520146": {
+  "company": "UNMANND",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "UAV Systems Engineering Intern",
+  "url": "https://www.linkedin.com/jobs/view/4494520146/"
  },
  "valeo|https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319": {
   "company": "Valeo",
@@ -317,10 +1085,64 @@
   "title": "Intern",
   "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern_REQ2026082042"
  },
+ "visa|visa-intern-ats-workday-visa-wd5-visa-talent-portal-ref084196w": {
+  "company": "Visa",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineering Intern",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Intern_REF084282W"
+ },
+ "visa|visa-sw-engineer-intern-ats-workday-visa-wd5-visa-talent-portal-ref084029w": {
+  "company": "Visa",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Engineer Intern",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084512W"
+ },
+ "visteon india|visteon-india-engineer-intern-4494950309": {
+  "company": "Visteon India",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Engineer Intern",
+  "url": "https://www.linkedin.com/jobs/view/4494950309/"
+ },
+ "volody|volody-qa-intern-mumbai-based-only-4500978614": {
+  "company": "Volody",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "QA intern",
+  "url": "https://www.linkedin.com/jobs/view/4500978614/"
+ },
+ "volody|volody-software-tester-intern-mumbai-based-only-4493728984": {
+  "company": "Volody",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Software Tester intern",
+  "url": "https://www.linkedin.com/jobs/view/4493728984/"
+ },
  "walmart global tech|/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935": {
   "company": "Walmart Global Tech",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "(IND) Grad Intern - No Work Experience",
   "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+ },
+ "west pharmaceutical services|west-pharmaceutical-services-graduate-intern-d-and-t-sap-abap-4477664061": {
+  "company": "West Pharmaceutical Services",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "SAP ABAP Graduate Intern",
+  "url": "https://www.linkedin.com/jobs/view/4497680722/"
+ },
+ "west pharmaceutical services|west-pharmaceutical-services-graduate-intern-d-and-t-sap-functional-4477641966": {
+  "company": "West Pharmaceutical Services",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "SAP Functional Intern",
+  "url": "https://www.linkedin.com/jobs/view/4497681652/"
+ },
+ "west pharmaceutical services|west-pharmaceutical-services-graduate-intern-d-and-t-sap-technical-4485293385": {
+  "company": "West Pharmaceutical Services",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Graduate Intern, D&T, SAP Technical",
+  "url": "https://www.linkedin.com/jobs/view/4497676756/"
+ },
+ "zypp electric|zypp-electric-search-engine-optimization-intern-4495964757": {
+  "company": "Zypp Electric",
+  "first_seen": "2026-12-20 15:07 IST",
+  "title": "Search Engine Optimization Intern",
+  "url": "https://www.linkedin.com/jobs/view/4495964757/"
  }
 }

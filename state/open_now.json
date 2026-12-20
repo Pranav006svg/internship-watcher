@@ -9,6 +9,33 @@
   "id": "https://careers.adobe.com/us/en/job/R173016"
  },
  {
+  "company": "Adobe",
+  "title": "Research PhD Intern",
+  "location": "Greater Kolkata Area",
+  "url": "https://careers.adobe.com/us/en/job/ADOBUSR173016EXTERNALENUS/2027-Intern-Research-PhD-Intern?source=interndoor",
+  "posted": "2026-11-09",
+  "source": "GitHub feed (akshat)",
+  "id": "adobe-2027-intern-research-phd-intern-4487903025"
+ },
+ {
+  "company": "Aftershoot",
+  "title": "Machine Learning Intern",
+  "location": "Delhi",
+  "url": "https://careers.aftershoot.com/o/machine-learning-intern",
+  "posted": "2026-11-16",
+  "source": "GitHub feed (akshat)",
+  "id": "aftershoot-machine-learning-intern-ats-recruitee-aftershoot-2584084"
+ },
+ {
+  "company": "Aftershoot",
+  "title": "Product Quality Intern",
+  "location": "Delhi",
+  "url": "https://careers.aftershoot.com/o/product-quality-intern",
+  "posted": "2026-09-18",
+  "source": "GitHub feed (akshat)",
+  "id": "aftershoot-product-quality-intern-ats-recruitee-aftershoot-2750546"
+ },
+ {
   "company": "Airbus",
   "title": "Retrofit Solutions Associate Engineer - Intern",
   "location": "Bangalore Area",
@@ -18,6 +45,15 @@
   "id": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015"
  },
  {
+  "company": "Airbus India",
+  "title": "Retrofit Solutions Intern",
+  "location": "Bangalore Area",
+  "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015",
+  "posted": "2026-12-06",
+  "source": "GitHub feed (akshat)",
+  "id": "airbus-india-retrofit-solutions-associate-engineer-intern-ats-workday-ag-wd3-airbus-jr10462015"
+ },
+ {
   "company": "Amazon",
   "title": "Data Center Security Intern, Data Center Security",
   "location": "Mumbai, Maharashtra, IND",
@@ -25,6 +61,24 @@
   "posted": "December 1",
   "source": "amazon.jobs",
   "id": "10627610"
+ },
+ {
+  "company": "Amazon",
+  "title": "Data Scientist I Intern",
+  "location": "Chennai",
+  "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern",
+  "posted": "2026-11-24",
+  "source": "GitHub feed (akshat)",
+  "id": "amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572"
+ },
+ {
+  "company": "American Express",
+  "title": "Software Engineering Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26016647",
+  "posted": "2026-12-17",
+  "source": "GitHub feed (akshat)",
+  "id": "american-express-apprentice-ats-oraclecloud-egug-fa-us2-oraclecloud-com-26016647"
  },
  {
   "company": "Analog Devices",
@@ -45,6 +99,78 @@
   "id": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
  },
  {
+  "company": "Arthrex",
+  "title": "Data Engineer Intern",
+  "location": "Pune · Hybrid",
+  "url": "https://arthrexindia.keka.com/careers/jobdetails/171729",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (akshat)",
+  "id": "arthrex-india-data-engineer-intern-4495014878"
+ },
+ {
+  "company": "Avendus",
+  "title": "Technology Intern",
+  "location": "Mumbai Metropolitan Region · On-site",
+  "url": "https://avendus.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b0fa4531400f?job_portal_name=a65c9f1d570c0d",
+  "posted": "2026-12-02",
+  "source": "GitHub feed (akshat)",
+  "id": "avendus-technology-intern-4497296077"
+ },
+ {
+  "company": "Baker Tilly US",
+  "title": "IT Asset Management Intern",
+  "location": "Bengaluru East",
+  "url": "https://www.linkedin.com/jobs/view/4496453465/",
+  "posted": "2026-12-07",
+  "source": "GitHub feed (akshat)",
+  "id": "baker-tilly-us-baker-tilly-one-tdio-intern-it-asset-management-4496453465"
+ },
+ {
+  "company": "Biocon Biologics",
+  "title": "Intern",
+  "location": "Hyderabad",
+  "url": "https://www.linkedin.com/jobs/view/4499964920/",
+  "posted": "2026-12-14",
+  "source": "GitHub feed (akshat)",
+  "id": "biocon-biologics-intern-4499964920"
+ },
+ {
+  "company": "Blue Machines AI",
+  "title": "QA Intern",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/4498502975/",
+  "posted": "2026-12-04",
+  "source": "GitHub feed (akshat)",
+  "id": "blue-machines-ai-qa-intern-4498502975"
+ },
+ {
+  "company": "ByteDance",
+  "title": "Data Analyst Intern",
+  "location": "Gurgaon · On-site",
+  "url": "https://joinbytedance.com/search/7654066732550785333",
+  "posted": "2026-10-20",
+  "source": "GitHub feed (akshat)",
+  "id": "bytedance-data-analyst-project-intern-training-and-quality-2026-start-bs-ms-4481528877"
+ },
+ {
+  "company": "CAST",
+  "title": "Full Stack Intern",
+  "location": "Greater Bengaluru Area",
+  "url": "https://www.linkedin.com/jobs/view/4498523641/",
+  "posted": "2026-12-04",
+  "source": "GitHub feed (akshat)",
+  "id": "cast-full-stack-intern-4498523641"
+ },
+ {
+  "company": "CGI",
+  "title": "AI & ML Intern",
+  "location": "Bengaluru",
+  "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?clid=21001&page=jobdetails&jobid=J1126-2044&BRID=1351788&SBDID=943&lang=1",
+  "posted": "2026-11-24",
+  "source": "GitHub feed (akshat)",
+  "id": "cgi-graduate-trainee-ai-and-ml-technologies-4494162671"
+ },
+ {
   "company": "Cadence",
   "title": "Intern-CST",
   "location": "BANGALORE",
@@ -54,6 +180,15 @@
   "id": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
  },
  {
+  "company": "Certinal",
+  "title": "Quality Control Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4495203157/",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (akshat)",
+  "id": "certinal-quality-control-intern-software-testing-4495203157"
+ },
+ {
   "company": "CloudSEK",
   "title": "Customer Threat Advisor - Intern (Offensive)",
   "location": "Bengaluru, Karnataka, India",
@@ -61,6 +196,24 @@
   "posted": "2026-11-27",
   "source": "Greenhouse",
   "id": "6272366004"
+ },
+ {
+  "company": "CloudSEK",
+  "title": "Customer Threat Advisor Intern",
+  "location": "Bengaluru",
+  "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
+  "posted": "2026-11-27",
+  "source": "GitHub feed (akshat)",
+  "id": "cloudsek-customer-threat-advisor-intern-offensive-ats-greenhouse-cloudsek-6272366004"
+ },
+ {
+  "company": "CloudSEK",
+  "title": "Cybersecurity Intern – Offensive Security",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/4493490905/",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (akshat)",
+  "id": "cloudsek-cybersecurity-intern-offensive-security-4493490905"
  },
  {
   "company": "CloudSEK",
@@ -81,6 +234,96 @@
   "id": "6115382004"
  },
  {
+  "company": "Convin",
+  "title": "Backend Intern",
+  "location": "Bengaluru",
+  "url": "https://convin.keka.com/careers/jobdetails/155671",
+  "posted": "2026-11-27",
+  "source": "GitHub feed (akshat)",
+  "id": "convin-backend-intern-4495096028"
+ },
+ {
+  "company": "Cornerstone OnDemand",
+  "title": "Intern",
+  "location": "Pune Division · On-site",
+  "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11869?c=cornerstone&source=interndoor",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "cornerstone-ondemand-intern-4493649186"
+ },
+ {
+  "company": "Deutsche Bank",
+  "title": "BITS Intern Pune 2027",
+  "location": "Pune Division · Hybrid",
+  "url": "https://careers.db.com/professionals/search-roles/?test.html%3Fkid%3D=interndoor",
+  "posted": "2026-12-02",
+  "source": "GitHub feed (akshat)",
+  "id": "deutsche-bank-bits-intern-pune-2027-4497658008"
+ },
+ {
+  "company": "Discover",
+  "title": "Data Analysis Intern",
+  "location": "Mangaluru (India)",
+  "url": "https://discoverdollar.keka.com/careers/jobdetails/125740",
+  "posted": "2026-09-17",
+  "source": "GitHub feed (akshat)",
+  "id": "discover-data-analysis-intern-ats-keka-discoverdollar-125740"
+ },
+ {
+  "company": "Dr. Reddy's Laboratories",
+  "title": "Intern – DPEx",
+  "location": "Greater Kolkata Area · On-site",
+  "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165201968-intern-dpex?source=interndoor&trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+  "posted": "2026-12-04",
+  "source": "GitHub feed (akshat)",
+  "id": "dr-reddy-s-laboratories-intern-dpex-4498550222"
+ },
+ {
+  "company": "Dr. Reddy's Laboratories",
+  "title": "Management Intern - DPEx RA",
+  "location": "Hyderabad",
+  "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000163827748",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (akshat)",
+  "id": "dr-reddy-s-laboratories-management-intern-dpex-ra-ats-smartrecruiters-drreddyslaboratorieslimited-744000163827748"
+ },
+ {
+  "company": "Dr. Reddy's Laboratories",
+  "title": "design intern",
+  "location": "Hyderabad",
+  "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000167594998",
+  "posted": "2026-12-17",
+  "source": "GitHub feed (akshat)",
+  "id": "dr-reddy-s-laboratories-design-intern-ats-smartrecruiters-drreddyslaboratorieslimited-744000167594998"
+ },
+ {
+  "company": "Dun & Bradstreet India",
+  "title": "Data Intern",
+  "location": "Hyderabad",
+  "url": "https://www.linkedin.com/jobs/view/4496111035/",
+  "posted": "2026-12-04",
+  "source": "GitHub feed (akshat)",
+  "id": "dun-and-bradstreet-india-data-intern-ms-access-4496111035"
+ },
+ {
+  "company": "EDMO",
+  "title": "Software Engineer Intern",
+  "location": "Noida",
+  "url": "https://edmo.keka.com/careers/jobdetails/149434",
+  "posted": "2026-12-07",
+  "source": "GitHub feed (akshat)",
+  "id": "edmo-software-engineer-intern-ats-keka-edmo-149434"
+ },
+ {
+  "company": "Electronic Arts (EA)",
+  "title": "Software Engineering Intern",
+  "location": "Hyderabad · Hybrid",
+  "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Intern/216554?source=interndoor",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "electronic-arts-ea-software-engineering-intern-4492386861"
+ },
+ {
   "company": "Enterpret",
   "title": "Machine Learning Intern",
   "location": "Bengaluru",
@@ -88,6 +331,15 @@
   "posted": "2026-11-02",
   "source": "Greenhouse",
   "id": "7723230003"
+ },
+ {
+  "company": "Enterpret",
+  "title": "Software Engineering Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://grnh.se/6l3ky9cm3us",
+  "posted": "2026-10-07",
+  "source": "GitHub feed (akshat)",
+  "id": "enterpret-backend-onsite-software-engineering-intern-4476581378"
  },
  {
   "company": "Enterpret",
@@ -99,6 +351,60 @@
   "id": "7847134003"
  },
  {
+  "company": "Enveu",
+  "title": "Devops Intern",
+  "location": "Noida · On-site",
+  "url": "https://enveu.keka.com/careers/jobdetails/170726",
+  "posted": "2026-11-18",
+  "source": "GitHub feed (akshat)",
+  "id": "enveu-devops-intern-4492112488"
+ },
+ {
+  "company": "Enveu",
+  "title": "Full-Stack Developer Intern",
+  "location": "Noida · On-site",
+  "url": "https://enveu.keka.com/careers/jobdetails/169958",
+  "posted": "2026-11-12",
+  "source": "GitHub feed (akshat)",
+  "id": "enveu-full-stack-developer-intern-ats-keka-enveu-169958"
+ },
+ {
+  "company": "Enveu",
+  "title": "Full-Stack Software Engineering Intern",
+  "location": "Noida · On-site",
+  "url": "https://enveu.keka.com/careers/jobdetails/169958?source=interndoor",
+  "posted": "2026-11-12",
+  "source": "GitHub feed (akshat)",
+  "id": "enveu-full-stack-software-engineering-intern-4489239670"
+ },
+ {
+  "company": "Equifax",
+  "title": "Data Engineer Intern",
+  "location": "Mumbai Metropolitan Region · Hybrid",
+  "url": "https://careers.equifax.com/en/jobs/j00180405/trainee-data-scientist/?source=interndoor",
+  "posted": "2026-12-02",
+  "source": "GitHub feed (akshat)",
+  "id": "equifax-trainee-data-scientist-4496913562"
+ },
+ {
+  "company": "Evolute Group",
+  "title": "Hardware Development Intern",
+  "location": "Bangalore Rural · On-site",
+  "url": "https://zimyo.work/recruit/career/details/Mjk1MzA%3D/NDA3Ng%3D%3D",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (akshat)",
+  "id": "evolute-group-intern-hardware-development-4497678684"
+ },
+ {
+  "company": "Fam",
+  "title": "Security Engineer Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
+  "posted": "2026-09-23",
+  "source": "GitHub feed (akshat)",
+  "id": "fam-security-engineer-intern-ats-lever-fampay-bbbbbfd2-1855-4991-82d5-84ef57607c24"
+ },
+ {
   "company": "FamPay",
   "title": "Security Engineer Intern",
   "location": "Bengaluru, Bengaluru, India",
@@ -106,6 +412,51 @@
   "posted": "2026-09-23",
   "source": "Lever",
   "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24"
+ },
+ {
+  "company": "Fanatics",
+  "title": "Software Engineer Intern",
+  "location": "Hyderabad",
+  "url": "https://www.linkedin.com/jobs/view/4500974754/",
+  "posted": "2026-12-14",
+  "source": "GitHub feed (akshat)",
+  "id": "fanatics-intern-software-engineer-4500974754"
+ },
+ {
+  "company": "Forge Software Technologies Pvt Ltd",
+  "title": "Quality Assurance Intern",
+  "location": "Hyderabad · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4493008379/",
+  "posted": "2026-11-24",
+  "source": "GitHub feed (akshat)",
+  "id": "forge-software-technologies-pvt-ltd-quality-assurance-tester-intern-4493008379"
+ },
+ {
+  "company": "Fujitsu",
+  "title": "PhD Research Intern",
+  "location": "Bangalore Rural · On-site",
+  "url": "https://www.jobs.global.fujitsu.com/job/PhD-Research-Intern/16445-en_US",
+  "posted": "2026-12-16",
+  "source": "GitHub feed (akshat)",
+  "id": "fujitsu-phd-research-intern-4503092292"
+ },
+ {
+  "company": "FynTune Solution Private Limited",
+  "title": "Java Development Internship",
+  "location": "Mumbai Metropolitan Region · On-site",
+  "url": "https://internshala.com/internship/detail/java-development-internship-in-multiple-locations-at-fyntune-solution-private-limited1797337542/",
+  "posted": "2026-12-16",
+  "source": "GitHub feed (akshat)",
+  "id": "fyntune-solution-private-limited-java-development-internship-in-thane-navi-mumbai-mumbai-panvel-4503010083"
+ },
+ {
+  "company": "FynTune Solution Private Limited",
+  "title": "Quality Analyst Internship",
+  "location": "Mumbai Metropolitan Region · On-site",
+  "url": "https://internshala.com/internship/detail/quality-analyst-internship-in-multiple-locations-at-fyntune-solution-private-limited1797160523/",
+  "posted": "2026-12-14",
+  "source": "GitHub feed (akshat)",
+  "id": "fyntune-solution-private-limited-quality-analyst-internship-in-thane-navi-mumbai-mumbai-4490546378"
  },
  {
   "company": "GE Vernova",
@@ -144,6 +495,15 @@
   "id": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701"
  },
  {
+  "company": "GoKwik",
+  "title": "Intern - AI",
+  "location": "Bangalore",
+  "url": "https://gokwik.keka.com/careers/jobdetails/159098",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "gokwik-intern-ai-ats-keka-gokwik-163424"
+ },
+ {
   "company": "Google",
   "title": "Customer And Partner Solutions Engineering Intern Bsms Summer 2027 English",
   "location": "India",
@@ -151,6 +511,24 @@
   "posted": "",
   "source": "Google Careers",
   "id": "139460656104383174"
+ },
+ {
+  "company": "Google",
+  "title": "Customer Solutions Engineering Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://careers.google.com/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern/",
+  "posted": "2026-12-10",
+  "source": "GitHub feed (akshat)",
+  "id": "google-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-en-4498393620"
+ },
+ {
+  "company": "Google",
+  "title": "Research Scientist PhD Intern",
+  "location": "Hyderabad · On-site",
+  "url": "https://careers.google.com/jobs/results/116926126638408390-research-scientist-phd-intern/",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (akshat)",
+  "id": "google-research-scientist-phd-intern-summer-2027-4483862672"
  },
  {
   "company": "Google",
@@ -180,6 +558,51 @@
   "id": "109976286780105414"
  },
  {
+  "company": "HARMAN India",
+  "title": "Android HMI Development Internship",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57362-2026?source=interndoor",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "harman-india-internship-android-hmi-development-4492605365"
+ },
+ {
+  "company": "HARMAN India",
+  "title": "DSP embedded - Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57889-2026?source=interndoor",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "harman-india-dsp-embedded-intern-4500744897"
+ },
+ {
+  "company": "HARMAN India",
+  "title": "Embedded - Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57493-2026?source=interndoor",
+  "posted": "2026-11-24",
+  "source": "GitHub feed (akshat)",
+  "id": "harman-india-embedded-intern-4492699807"
+ },
+ {
+  "company": "HARMAN India",
+  "title": "Intern",
+  "location": "Gurugram",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57666-2026?source=interndoor",
+  "posted": "2026-12-07",
+  "source": "GitHub feed (akshat)",
+  "id": "harman-india-intern-4496453728"
+ },
+ {
+  "company": "HARMAN India",
+  "title": "System Test & Validation Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57455-2026?source=interndoor",
+  "posted": "2026-12-03",
+  "source": "GitHub feed (akshat)",
+  "id": "harman-india-intern-system-test-and-validation-4485079650"
+ },
+ {
   "company": "HP",
   "title": "College Intern - Technical",
   "location": "Bengaluru, Karnataka, India, Chennai, Tamil Nadu, India, Pune, Maharashtra, India, Gurugram, Haryana, India",
@@ -187,6 +610,24 @@
   "posted": "2026-12-17",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
+ },
+ {
+  "company": "HPE",
+  "title": "College Intern",
+  "location": "Bengaluru · Remote",
+  "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2",
+  "posted": "2026-09-01",
+  "source": "GitHub feed (akshat)",
+  "id": "hpe-college-intern-ats-workday-hpe-wd5-jobsathpe-1211843"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "AI Research Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://careers.hpe.com/us/en/job/1191423/Ph-D-Research-Intern---AI-Research-Lab",
+  "posted": "2026-11-16",
+  "source": "GitHub feed (akshat)",
+  "id": "hewlett-packard-enterprise-ph-d-research-intern-ai-research-lab-4490602573"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -234,6 +675,105 @@
   "id": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282"
  },
  {
+  "company": "IBM",
+  "title": "Hardware Engineer Intern",
+  "location": "Bengaluru",
+  "url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=148911&source=interndoor",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "ibm-hardware-engineer-intern-4500714249"
+ },
+ {
+  "company": "IQVIA",
+  "title": "Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://jobs.iqvia.com/jobs/R1581771-0?source=interndoor&amp%3Butm_source=interndoor&amp%3Butm_medium=job_posting",
+  "posted": "2026-12-16",
+  "source": "GitHub feed (akshat)",
+  "id": "iqvia-intern-ats-workday-iqvia-wd1-iqvia-r1567860"
+ },
+ {
+  "company": "IQVIA",
+  "title": "Software Engineering Intern",
+  "location": "Noida · Hybrid",
+  "url": "https://jobs.iqvia.com/jobs/R1585023-1?source=interndoor&amp%3Butm_source=interndoor&amp%3Butm_medium=job_posting",
+  "posted": "2026-12-09",
+  "source": "GitHub feed (akshat)",
+  "id": "iqvia-intern-4499346381"
+ },
+ {
+  "company": "Impact Analytics",
+  "title": "QA Intern",
+  "location": "Bengaluru",
+  "url": "https://impactanalytics.keka.com/careers/jobdetails/98472",
+  "posted": "2026-12-07",
+  "source": "GitHub feed (akshat)",
+  "id": "impact-analytics-qa-intern-ats-keka-impactanalytics-98472"
+ },
+ {
+  "company": "Instawork",
+  "title": "Hardware Intern Robotics AI",
+  "location": "Bengaluru · On-site",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
+  "posted": "2026-08-27",
+  "source": "GitHub feed (akshat)",
+  "id": "instawork-hardware-intern-robotics-and-ai-4456198009"
+ },
+ {
+  "company": "Instawork",
+  "title": "IT Support Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006",
+  "posted": "2026-09-12",
+  "source": "GitHub feed (akshat)",
+  "id": "instawork-it-intern-gadget-and-tech-support-operations-ats-greenhouse-instawork-4646670006"
+ },
+ {
+  "company": "Instawork",
+  "title": "Quality Check Intern - Hardware",
+  "location": "Bengaluru",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006",
+  "posted": "2026-09-15",
+  "source": "GitHub feed (akshat)",
+  "id": "instawork-quality-check-intern-hardware-4467455229"
+ },
+ {
+  "company": "Johnson Controls",
+  "title": "IT Intern",
+  "location": "Pune/Pimpri-Chinchwad Area · On-site",
+  "url": "https://click.appcast.io/t/siOsZOm5sbAqGtfjWshgXnuNxIWpkUMgsmPaKgFxfTTZiTaWyWr-HoFlgDvorcGN?source=interndoor",
+  "posted": "2026-12-03",
+  "source": "GitHub feed (akshat)",
+  "id": "johnson-controls-it-intern-4494558472"
+ },
+ {
+  "company": "Johnson Controls",
+  "title": "Lead Generation Platform Engineering Intern",
+  "location": "Bengaluru East · On-site",
+  "url": "https://click.appcast.io/t/9w_VZ-FwWQUNFvjF-Ccd2ADUwJodiDPkW1FBdfw7315_TKV6_JfochyJ2HE8rIgK?source=interndoor",
+  "posted": "2026-12-01",
+  "source": "GitHub feed (akshat)",
+  "id": "johnson-controls-lead-generation-platform-engineering-intern-4494874705"
+ },
+ {
+  "company": "JungleWorks",
+  "title": "Software Testing Internship",
+  "location": "Sahibzada Ajit Singh Nagar · On-site (India)",
+  "url": "https://internshala.com/internship/detail/software-testing-internship-in-multiple-locations-at-jungleworks1797325246/",
+  "posted": "2026-12-16",
+  "source": "GitHub feed (akshat)",
+  "id": "jungleworks-software-testing-internship-in-kharar-mohali-chandigarh-landran-4503007118"
+ },
+ {
+  "company": "Juspay",
+  "title": "Backend Software Engineer Intern",
+  "location": "Mumbai",
+  "url": "https://joinus.juspay.in/?jobId=DEV-BE04",
+  "posted": "2026-11-01",
+  "source": "GitHub feed (akshat)",
+  "id": "juspay-software-development-engineer-backend-intern-ats-juspay-juspay-dev-be04"
+ },
+ {
   "company": "Juspay",
   "title": "Product Solution Engineer Intern",
   "location": "Bangalore",
@@ -241,6 +781,15 @@
   "posted": "2026-10-28",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://joinus.juspay.in/?jobId=PSE02"
+ },
+ {
+  "company": "Juspay",
+  "title": "QA Intern",
+  "location": "Bangalore",
+  "url": "https://joinus.juspay.in/?jobId=QE05",
+  "posted": "2026-11-17",
+  "source": "GitHub feed (akshat)",
+  "id": "juspay-quality-engineer-intern-ats-juspay-juspay-qe05"
  },
  {
   "company": "Juspay",
@@ -259,6 +808,78 @@
   "posted": "2026-10-28",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://joinus.juspay.in/?jobId=DEV-BE02"
+ },
+ {
+  "company": "Kaleris",
+  "title": "CloudOps Intern",
+  "location": "Chennai",
+  "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/CloudOps-Intern_R-100650",
+  "posted": "2026-09-21",
+  "source": "GitHub feed (akshat)",
+  "id": "kaleris-cloudops-intern-ats-workday-kaleris-wd501-kaleris-careers-r-100650"
+ },
+ {
+  "company": "Kaleris",
+  "title": "Transport Analytics Engineering Intern",
+  "location": "Chennai · On-site",
+  "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Engineering-Intern---Transport-Analytics_R-100656",
+  "posted": "2026-09-28",
+  "source": "GitHub feed (akshat)",
+  "id": "kaleris-engineering-intern-transport-analytics-ats-workday-kaleris-wd501-kaleris-careers-r-100656"
+ },
+ {
+  "company": "Kodo",
+  "title": "Data Science + AI Intern",
+  "location": "Mumbai Metropolitan Region",
+  "url": "https://www.linkedin.com/jobs/view/4501451604/",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "kodo-data-science-ai-intern-4501451604"
+ },
+ {
+  "company": "L&T Semiconductor Technologies",
+  "title": "Structural Engineering Intern",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/4491945359/",
+  "posted": "2026-11-20",
+  "source": "GitHub feed (akshat)",
+  "id": "l-and-t-semiconductor-technologies-mechanical-structural-engineering-intern-semiconductor-packaging-4491945359"
+ },
+ {
+  "company": "Lexsi Labs",
+  "title": "AI Agent Engineer Intern",
+  "location": "Mumbai Metropolitan Region · Remote",
+  "url": "https://easyapply.jobs/r/DHXtGGD27N8dzD4EZruB",
+  "posted": "2026-12-12",
+  "source": "GitHub feed (akshat)",
+  "id": "lexsi-labs-ai-agent-engineer-intern-4479326067"
+ },
+ {
+  "company": "Lexsi Labs",
+  "title": "AI Research Internship",
+  "location": "Mumbai Metropolitan Region · Remote",
+  "url": "https://easyapply.jobs/r/6GxV3h628N5TP64VhalD",
+  "posted": "2026-12-12",
+  "source": "GitHub feed (akshat)",
+  "id": "lexsi-labs-ai-research-internship-4479199838"
+ },
+ {
+  "company": "Magna International",
+  "title": "IT Infrastructure Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228?source=interndoor",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "magna-international-intern-it-infrastructure-and-engineering-4502632080"
+ },
+ {
+  "company": "Marbles Health",
+  "title": "Embedded Systems R&D Intern",
+  "location": "Gurugram",
+  "url": "https://www.linkedin.com/jobs/view/4496728559/",
+  "posted": "2026-12-01",
+  "source": "GitHub feed (akshat)",
+  "id": "marbles-health-embedded-systems-r-and-d-intern-4496728559"
  },
  {
   "company": "Marvell",
@@ -306,6 +927,60 @@
   "id": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
  },
  {
+  "company": "Marvell Technology",
+  "title": "AI Research Intern PhD",
+  "location": "Hyderabad",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
+  "posted": "2026-10-04",
+  "source": "GitHub feed (akshat)",
+  "id": "marvell-technology-research-intern-phd-ai-scale-protocols-and-simulation-ats-workday-marvell-wd1-marvellcareers-2604255"
+ },
+ {
+  "company": "Marvell Technology",
+  "title": "Research Intern FPGA Prototyping",
+  "location": "Hyderabad",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254",
+  "posted": "2026-10-04",
+  "source": "GitHub feed (akshat)",
+  "id": "marvell-technology-research-intern-phd-fpga-and-silicon-prototyping-ats-workday-marvell-wd1-marvellcareers-2604254"
+ },
+ {
+  "company": "Marvell Technology",
+  "title": "Research Intern PhD Autonomous Infrastructure",
+  "location": "Hyderabad",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
+  "posted": "2026-10-04",
+  "source": "GitHub feed (akshat)",
+  "id": "marvell-technology-research-intern-phd-autonomous-infrastructure-and-telemetry-ats-workday-marvell-wd1-marvellcareers-2604257"
+ },
+ {
+  "company": "Marvell Technology",
+  "title": "Research Intern Physical AI GPU",
+  "location": "Hyderabad",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
+  "posted": "2026-10-01",
+  "source": "GitHub feed (akshat)",
+  "id": "marvell-technology-research-intern-physical-ai-and-gpu-phd-ats-workday-marvell-wd1-marvellcareers-2604253"
+ },
+ {
+  "company": "Marvell Technology",
+  "title": "Storage Systems Research Intern",
+  "location": "Hyderabad",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
+  "posted": "2026-10-04",
+  "source": "GitHub feed (akshat)",
+  "id": "marvell-technology-research-intern-phd-storage-systems-for-ai-ats-workday-marvell-wd1-marvellcareers-2604256"
+ },
+ {
+  "company": "Mastek",
+  "title": "SDE Intern",
+  "location": "Mumbai",
+  "url": "https://www.linkedin.com/jobs/view/4492369849/",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "mastek-engineering-apprentice-4492369849"
+ },
+ {
   "company": "Micron",
   "title": "Intern , DRAM PE",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
@@ -315,13 +990,22 @@
   "id": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
  },
  {
+  "company": "Micron Technology",
+  "title": "Automation Intern",
+  "location": "Sanand - 303A - AT/SSD/MOD (India)",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398",
+  "posted": "2026-12-10",
+  "source": "GitHub feed (akshat)",
+  "id": "micron-technology-automation-intern-ats-workday-micron-wd1-external-jr107398"
+ },
+ {
   "company": "Microsoft",
   "title": "Applied Sciences INTERN",
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -329,8 +1013,71 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+ },
+ {
+  "company": "Microsoft",
+  "title": "Software Engineer Intern",
+  "location": "Multiple Locations · On-site (India)",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "microsoft-software-engineer-apprenticeship-ats-microsoft-india-1970393557022190"
+ },
+ {
+  "company": "Milliman India",
+  "title": "Healthcare Data Analyst Intern",
+  "location": "Gurgaon · On-site",
+  "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=cfd542df-dc70-416e-be0c-5bf9eb977d0d&source=interndoor",
+  "posted": "2026-11-20",
+  "source": "GitHub feed (akshat)",
+  "id": "milliman-india-healthcare-data-analyst-intern-4491604625"
+ },
+ {
+  "company": "Minfy",
+  "title": "Associate Intern",
+  "location": "Gurugram",
+  "url": "https://minfy.keka.com/careers/jobdetails/157984",
+  "posted": "2026-08-24",
+  "source": "GitHub feed (akshat)",
+  "id": "minfy-associate-intern-ats-keka-minfy-157984"
+ },
+ {
+  "company": "Mondelēz International",
+  "title": "SDE Intern",
+  "location": "Mumbai Metropolitan Region",
+  "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184389?source=APPLICANT_SOURCE-3-70",
+  "posted": "2026-12-13",
+  "source": "GitHub feed (akshat)",
+  "id": "mondel-z-international-taste-the-future-technical-intern-mds-4489762050"
+ },
+ {
+  "company": "Mondelēz International",
+  "title": "Taste The Future – Tech Intern , MDS",
+  "location": "Mumbai Metropolitan Region",
+  "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Tech-Intern---MDS_R-183184?source=APPLICANT_SOURCE-3-70",
+  "posted": "2026-11-25",
+  "source": "GitHub feed (akshat)",
+  "id": "mondel-z-international-taste-the-future-tech-intern-mds-4494625252"
+ },
+ {
+  "company": "Mondelēz International",
+  "title": "Technical Intern",
+  "location": "Mumbai Metropolitan Region",
+  "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184285?source=APPLICANT_SOURCE-3-70",
+  "posted": "2026-12-11",
+  "source": "GitHub feed (akshat)",
+  "id": "mondel-z-international-taste-the-future-technical-intern-mds-4501348371"
+ },
+ {
+  "company": "Motorola Solutions",
+  "title": "Data Infrastructure Intern",
+  "location": "Bangalore offsite · Remote",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-offsite-India/Oracle-Service-Contracts-Business-System-Analyst_R69951",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "motorola-solutions-internship-trainee-data-infrastructure-4502696654"
  },
  {
   "company": "NXP",
@@ -351,6 +1098,60 @@
   "id": "https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434"
  },
  {
+  "company": "Netcore",
+  "title": "Cybersecurity Intern",
+  "location": "Mumbai · On-site",
+  "url": "https://forms.gle/5hTsucnaNNUoeQxe6",
+  "posted": "2026-12-11",
+  "source": "GitHub feed (akshat)",
+  "id": "netcore-cybersecurity-intern-4500140135"
+ },
+ {
+  "company": "NewSpace Research",
+  "title": "GNSS Navigation Systems Research Intern",
+  "location": "Bangalore",
+  "url": "https://newspace.keka.com/careers/jobdetails/148154",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "newspace-research-research-intern-gnss-and-navigation-systems-ats-keka-newspace-148154"
+ },
+ {
+  "company": "NewSpace Research",
+  "title": "Robotics and Computer Vision Intern",
+  "location": "Bangalore",
+  "url": "https://newspace.keka.com/careers/jobdetails/148146",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "newspace-research-intern-robotics-and-computer-vision-ats-keka-newspace-148146"
+ },
+ {
+  "company": "NewSpace Research",
+  "title": "Software Development Intern",
+  "location": "Bangalore",
+  "url": "https://newspace.keka.com/careers/jobdetails/144497",
+  "posted": "2026-10-14",
+  "source": "GitHub feed (akshat)",
+  "id": "newspace-research-intern-software-development-ats-keka-newspace-144497"
+ },
+ {
+  "company": "Noise",
+  "title": "QA Intern",
+  "location": "Gurugram · On-site",
+  "url": "https://gonoise.freshteam.com/jobs/-hs4EpEaiVCR/intern-qa?ft_source=2000003042&ft_medium=2000008269",
+  "posted": "2026-09-22",
+  "source": "GitHub feed (akshat)",
+  "id": "noise-intern-qa-4468769854"
+ },
+ {
+  "company": "Nvidia",
+  "title": "AI ML Intern Fall 2026",
+  "location": "Bengaluru",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
+  "posted": "2026-08-31",
+  "source": "GitHub feed (akshat)",
+  "id": "nvidia-phd-intern-ai-ml-in-wireless-l1-l2-fall-2026-ats-workday-nvidia-wd5-nvidiaexternalcareersite-jr2024423"
+ },
+ {
   "company": "Nvidia",
   "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
   "location": "India, Bengaluru",
@@ -358,6 +1159,33 @@
   "posted": "2026-10-28",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
+ },
+ {
+  "company": "O2 Intel",
+  "title": "Security Engineer Intern",
+  "location": "Chennai · Hybrid",
+  "url": "https://o2intel.com/careers",
+  "posted": "2026-12-12",
+  "source": "GitHub feed (akshat)",
+  "id": "o2-intel-security-engineer-intern-4500553988"
+ },
+ {
+  "company": "Ola Electric",
+  "title": "Vehicle Engineering Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4500714968/",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "ola-electric-intern-vehicle-engineering-4500714968"
+ },
+ {
+  "company": "Park Place Technologies",
+  "title": "Software Development Intern",
+  "location": "Hyderabad · On-site",
+  "url": "https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=bade43a3-270f-49fa-b9c5-e2dd8d17c8d7&source=interndoor",
+  "posted": "2026-11-21",
+  "source": "GitHub feed (akshat)",
+  "id": "park-place-technologies-software-development-intern-4477101779"
  },
  {
   "company": "PayPal",
@@ -376,6 +1204,51 @@
   "posted": "2026-11-05",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
+ },
+ {
+  "company": "Planys Technologies",
+  "title": "C++ Intern",
+  "location": "Chennai",
+  "url": "https://www.linkedin.com/jobs/view/4496268276/",
+  "posted": "2026-12-01",
+  "source": "GitHub feed (akshat)",
+  "id": "planys-technologies-c-intern-4481649999"
+ },
+ {
+  "company": "Procter & Gamble",
+  "title": "R&D Intern",
+  "location": "Mumbai Metropolitan Region",
+  "url": "https://www.pgcareers.com/global/en/job/R000163508/Intern-India-RD?source=interndoor",
+  "posted": "2026-11-25",
+  "source": "GitHub feed (akshat)",
+  "id": "procter-and-gamble-intern-india-r-and-d-4493404594"
+ },
+ {
+  "company": "Proofpoint",
+  "title": "AI Research Intern",
+  "location": "Hyderabad",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075",
+  "posted": "2026-12-03",
+  "source": "GitHub feed (akshat)",
+  "id": "proofpoint-ai-research-intern-4498222478"
+ },
+ {
+  "company": "PwC Acceleration Center India",
+  "title": "Technology Consulting Intern",
+  "location": "Andhra Pradesh · On-site (India)",
+  "url": "https://jobs-ta.pwc.com/global/en/job/PACPACGLOBAL758969WDEXTERNALENGLOBAL/Technology-Consulting-Intern-2027",
+  "posted": "2026-09-21",
+  "source": "GitHub feed (akshat)",
+  "id": "pwc-acceleration-center-india-technology-consulting-intern-2027-4467376797"
+ },
+ {
+  "company": "QpiAI",
+  "title": "Cybersecurity Intern",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/4493739851/",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "qpiai-cybersecurity-intern-4493739851"
  },
  {
   "company": "Quadeye",
@@ -401,8 +1274,8 @@
   "location": "Bangalore, India, Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719784824",
   "posted": "2026-09-09",
-  "source": "Eightfold",
-  "id": "446719784824"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719784824"
  },
  {
   "company": "Qualcomm",
@@ -410,8 +1283,62 @@
   "location": "Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719785836",
   "posted": "2026-12-10",
-  "source": "Eightfold",
-  "id": "446719785836"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719785836"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Software Engineering Intern",
+  "location": "Greater Hyderabad Area",
+  "url": "https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2",
+  "posted": "2026-12-10",
+  "source": "GitHub feed (akshat)",
+  "id": "qualcomm-interim-engineering-intern-2027-sw-4499713453"
+ },
+ {
+  "company": "R360 Group",
+  "title": "Application Security Intern",
+  "location": "Bangalore · On-site",
+  "url": "https://reward360.keka.com/careers/jobdetails/167875",
+  "posted": "2026-10-26",
+  "source": "GitHub feed (akshat)",
+  "id": "r360-group-application-security-and-vapt-intern-ats-keka-reward360-167875"
+ },
+ {
+  "company": "R360 Group",
+  "title": "SOC Analyst Intern",
+  "location": "Bangalore",
+  "url": "https://reward360.keka.com/careers/jobdetails/167880",
+  "posted": "2026-10-26",
+  "source": "GitHub feed (akshat)",
+  "id": "r360-group-soc-analyst-intern-ats-keka-reward360-167880"
+ },
+ {
+  "company": "Rebel Foods",
+  "title": "Data Analyst Intern",
+  "location": "Mumbai Metropolitan Region · On-site",
+  "url": "https://forms.gle/JLPCtawqY6naqR169",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (akshat)",
+  "id": "rebel-foods-data-analyst-intern-4503943552"
+ },
+ {
+  "company": "Refyne India",
+  "title": "Flutter Developer Intern",
+  "location": "Greater Bengaluru Area",
+  "url": "https://www.linkedin.com/jobs/view/4497971345/",
+  "posted": "2026-12-09",
+  "source": "GitHub feed (akshat)",
+  "id": "refyne-india-flutter-developer-intern-4497971345"
+ },
+ {
+  "company": "Rolls-Royce",
+  "title": "Data Science Intern",
+  "location": "Pune",
+  "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern--Software-Development-and-Data-Science_JR6163431",
+  "posted": "2026-12-17",
+  "source": "GitHub feed (akshat)",
+  "id": "rolls-royce-intern-software-development-and-data-science-ats-workday-rollsroyce-wd3-intern-graduate-jr6163431"
  },
  {
   "company": "Rubrik",
@@ -432,6 +1359,33 @@
   "id": "8166537"
  },
  {
+  "company": "Rubrik",
+  "title": "Software Engineer - Winter Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523&gh_src=2e352a8a1us",
+  "posted": "2026-11-20",
+  "source": "GitHub feed (akshat)",
+  "id": "rubrik-software-engineer-winter-intern-4464049065"
+ },
+ {
+  "company": "Rubrik",
+  "title": "Software Engineer Intern",
+  "location": "Pune · On-site",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
+  "posted": "2026-09-06",
+  "source": "GitHub feed (akshat)",
+  "id": "rubrik-software-engineer-cpd-winter-intern-pune-ats-greenhouse-rubrik-8166537"
+ },
+ {
+  "company": "Rubrik",
+  "title": "UI Software Engineer Intern",
+  "location": "Bangalore · On-site",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (akshat)",
+  "id": "rubrik-software-engineer-ui-winter-intern-ats-greenhouse-rubrik-8413157"
+ },
+ {
   "company": "SambaNova",
   "title": "Cloud Platform Engineer Intern (India)",
   "location": "Bengaluru, Karnataka, India",
@@ -441,6 +1395,51 @@
   "id": "6271382004"
  },
  {
+  "company": "SambaNova Systems",
+  "title": "Cloud Platform Engineer Intern",
+  "location": "Bengaluru",
+  "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004",
+  "posted": "2026-12-04",
+  "source": "GitHub feed (akshat)",
+  "id": "sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004"
+ },
+ {
+  "company": "Sarla Aviation",
+  "title": "Applied AI Intern",
+  "location": "Bengaluru · On-site",
+  "url": "https://sarlaaviation.keka.com/careers/jobdetails/94559",
+  "posted": "2026-11-24",
+  "source": "GitHub feed (akshat)",
+  "id": "sarla-aviation-applied-ai-intern-4494378180"
+ },
+ {
+  "company": "Seagate Technology",
+  "title": "Data Engineering Intern",
+  "location": "Pune Division · On-site",
+  "url": "https://seagatecareers.com/job/Pune-Intern-Data-Engineering/1456290800/?feedId=326100&source=APPLICANT_SOURCE-3-387",
+  "posted": "2026-12-08",
+  "source": "GitHub feed (akshat)",
+  "id": "seagate-technology-intern-data-engineering-4499850581"
+ },
+ {
+  "company": "Spiralogics, Inc.",
+  "title": "Software Quality Assurance Intern",
+  "location": "India",
+  "url": "https://www.linkedin.com/jobs/view/4494314418/",
+  "posted": "2026-11-24",
+  "source": "GitHub feed (akshat)",
+  "id": "spiralogics-inc-software-quality-assurance-intern-4494314418"
+ },
+ {
+  "company": "Spyne",
+  "title": "Product Builder Intern",
+  "location": "Gurugram · On-site",
+  "url": "https://applicants.spyne.ai/jobs/product-builder-intern-fb5a83",
+  "posted": "2026-11-02",
+  "source": "GitHub feed (akshat)",
+  "id": "spyne-product-builder-intern-4485413847"
+ },
+ {
   "company": "Stryker",
   "title": "MAKO Intern",
   "location": "Gurugram, India",
@@ -448,6 +1447,123 @@
   "posted": "2026-12-03",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272"
+ },
+ {
+  "company": "Subspace",
+  "title": "Software Development Internship in Bangalore",
+  "location": "Bengaluru · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4495749527/",
+  "posted": "2026-12-04",
+  "source": "GitHub feed (akshat)",
+  "id": "subspace-software-development-internship-in-bangalore-4495749527"
+ },
+ {
+  "company": "Synopsys Inc",
+  "title": "Formal Verification Internship",
+  "location": "Bengaluru · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4492912660/",
+  "posted": "2026-11-20",
+  "source": "GitHub feed (akshat)",
+  "id": "synopsys-inc-formal-verification-internship-4492912660"
+ },
+ {
+  "company": "Target India",
+  "title": "Software Intern",
+  "location": "L4 · On-site (India)",
+  "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1",
+  "posted": "2026-12-07",
+  "source": "GitHub feed (akshat)",
+  "id": "target-apprentice-technology-4498482710"
+ },
+ {
+  "company": "Teradata",
+  "title": "Innovation and Automation Intern",
+  "location": "Hyderabad · Hybrid",
+  "url": "https://www.linkedin.com/jobs/view/4502968415/",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (akshat)",
+  "id": "teradata-cao-innovation-and-automation-intern-4502968415"
+ },
+ {
+  "company": "Thales",
+  "title": "Embedded Software Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347902EXTERNALENGLOBAL/Embedded-Software-Intern?source=interndoor",
+  "posted": "2026-11-10",
+  "source": "GitHub feed (akshat)",
+  "id": "thales-embedded-software-intern-4489623386"
+ },
+ {
+  "company": "Thales",
+  "title": "Hardware Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347897EXTERNALENGLOBAL/Hardware-Intern?source=interndoor",
+  "posted": "2026-11-10",
+  "source": "GitHub feed (akshat)",
+  "id": "thales-hardware-intern-4489614796"
+ },
+ {
+  "company": "Thales",
+  "title": "Software Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347867EXTERNALENGLOBAL/Software-Intern?source=interndoor",
+  "posted": "2026-11-10",
+  "source": "GitHub feed (akshat)",
+  "id": "thales-software-intern-4489615629"
+ },
+ {
+  "company": "Think41",
+  "title": "Full Stack Development Internship",
+  "location": "Bengaluru · On-site",
+  "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-think411797329473/",
+  "posted": "2026-12-16",
+  "source": "GitHub feed (akshat)",
+  "id": "think41-full-stack-development-internship-in-bangalore-4503005233"
+ },
+ {
+  "company": "Tower Research Capital",
+  "title": "Intern",
+  "location": "Gift City · Hybrid (India)",
+  "url": "https://www.tower-research.com/open-positions/?gh_jid=8184771",
+  "posted": "2026-09-07",
+  "source": "GitHub feed (akshat)",
+  "id": "tower-research-capital-intern-ats-greenhouse-towerresearchcapital-8184771"
+ },
+ {
+  "company": "TraceLink",
+  "title": "QA Intern",
+  "location": "Pune/Pimpri-Chinchwad Area",
+  "url": "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5295646007",
+  "posted": "2026-12-03",
+  "source": "GitHub feed (akshat)",
+  "id": "tracelink-qa-intern-4495455509"
+ },
+ {
+  "company": "Truemeds",
+  "title": "Security Engineer Intern",
+  "location": "Mumbai · On-site",
+  "url": "https://hikara.ai/J1g8HU3a",
+  "posted": "2026-11-04",
+  "source": "GitHub feed (akshat)",
+  "id": "truemeds-security-engineer-intern-4485080115"
+ },
+ {
+  "company": "UNMANND",
+  "title": "UAV Systems Engineering Intern",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/4494520146/",
+  "posted": "2026-11-30",
+  "source": "GitHub feed (akshat)",
+  "id": "unmannd-uav-systems-engineering-intern-4494520146"
+ },
+ {
+  "company": "United Airlines India Knowledge Center",
+  "title": "Data Analytics Intern",
+  "location": "Gurugram",
+  "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002711EXTERNALENUS/Intern-Data-Analytics",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (akshat)",
+  "id": "united-airlines-india-knowledge-center-intern-data-analytics-4487265103"
  },
  {
   "company": "Valeo",
@@ -477,6 +1593,51 @@
   "id": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083"
  },
  {
+  "company": "Visa",
+  "title": "Software Engineer Intern",
+  "location": "IN - Bengaluru · Hybrid",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084512W",
+  "posted": "2026-10-06",
+  "source": "GitHub feed (akshat)",
+  "id": "visa-sw-engineer-intern-ats-workday-visa-wd5-visa-talent-portal-ref084029w"
+ },
+ {
+  "company": "Visa",
+  "title": "Software Engineering Intern",
+  "location": "IN - Bengaluru · Hybrid",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Intern_REF084282W",
+  "posted": "2026-10-06",
+  "source": "GitHub feed (akshat)",
+  "id": "visa-intern-ats-workday-visa-wd5-visa-talent-portal-ref084196w"
+ },
+ {
+  "company": "Visteon India",
+  "title": "Engineer Intern",
+  "location": "Greater Chennai Area · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4494950309/",
+  "posted": "2026-11-25",
+  "source": "GitHub feed (akshat)",
+  "id": "visteon-india-engineer-intern-4494950309"
+ },
+ {
+  "company": "Volody",
+  "title": "QA intern",
+  "location": "Mumbai · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4500978614/",
+  "posted": "2026-12-14",
+  "source": "GitHub feed (akshat)",
+  "id": "volody-qa-intern-mumbai-based-only-4500978614"
+ },
+ {
+  "company": "Volody",
+  "title": "Software Tester intern",
+  "location": "Mumbai · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4493728984/",
+  "posted": "2026-11-23",
+  "source": "GitHub feed (akshat)",
+  "id": "volody-software-tester-intern-mumbai-based-only-4493728984"
+ },
+ {
   "company": "Walmart Global Tech",
   "title": "(IND) Grad Intern - No Work Experience",
   "location": "IN KA BANGALORE Home Office Building 10",
@@ -484,5 +1645,41 @@
   "posted": "Posted 30+",
   "source": "Workday",
   "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+ },
+ {
+  "company": "West Pharmaceutical Services",
+  "title": "Graduate Intern, D&T, SAP Technical",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://www.linkedin.com/jobs/view/4497676756/",
+  "posted": "2026-12-02",
+  "source": "GitHub feed (akshat)",
+  "id": "west-pharmaceutical-services-graduate-intern-d-and-t-sap-technical-4485293385"
+ },
+ {
+  "company": "West Pharmaceutical Services",
+  "title": "SAP ABAP Graduate Intern",
+  "location": "Bengaluru",
+  "url": "https://www.linkedin.com/jobs/view/4497680722/",
+  "posted": "2026-12-02",
+  "source": "GitHub feed (akshat)",
+  "id": "west-pharmaceutical-services-graduate-intern-d-and-t-sap-abap-4477664061"
+ },
+ {
+  "company": "West Pharmaceutical Services",
+  "title": "SAP Functional Intern",
+  "location": "Bengaluru · Hybrid",
+  "url": "https://www.linkedin.com/jobs/view/4497681652/",
+  "posted": "2026-12-02",
+  "source": "GitHub feed (akshat)",
+  "id": "west-pharmaceutical-services-graduate-intern-d-and-t-sap-functional-4477641966"
+ },
+ {
+  "company": "Zypp Electric",
+  "title": "Search Engine Optimization Intern",
+  "location": "Gurugram · On-site",
+  "url": "https://www.linkedin.com/jobs/view/4495964757/",
+  "posted": "2026-11-30",
+  "source": "GitHub feed (akshat)",
+  "id": "zypp-electric-search-engine-optimization-intern-4495964757"
  }
 ]
