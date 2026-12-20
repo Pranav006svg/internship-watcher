@@ -1,30 +1,26 @@
 {
   "_note": "Company job boards checked every run. Add a company by adding its slug under the right system. A source that keeps failing shows up in the run log and in state/health.json.",
   "greenhouse": {
-    "Rubrik": "rubrik", "Postman": "postman", "SambaNova": "sambanovasystems", "Enterpret": "enterpret",
-    "CloudSEK": "cloudsek", "Databricks": "databricks", "PhonePe": "phonepe", "Dream11": "dreamsports",
-    "Groww": "groww", "Stripe": "stripe", "Cloudflare": "cloudflare", "MongoDB": "mongodb",
-    "Datadog": "datadog", "GitLab": "gitlab", "Okta": "okta", "Twilio": "twilio", "Pure Storage": "purestorage",
-    "Cohesity": "cohesity", "Tower Research": "towerresearchcapital", "Optiver": "optiver", "IMC": "imc",
-    "Druva": "druva", "Mindtickle": "mindtickle", "Harness": "harnessinc", "HackerRank": "hackerrank",
+    "Rubrik": "rubrik", "SambaNova": "sambanovasystems", "Enterpret": "enterpret", "CloudSEK": "cloudsek",
+    "Databricks": "databricks", "Groww": "groww", "Stripe": "stripe", "Cloudflare": "cloudflare",
+    "MongoDB": "mongodb", "Datadog": "datadog", "GitLab": "gitlab", "Okta": "okta",
+    "Twilio": "twilio", "Pure Storage": "purestorage", "Tower Research": "towerresearchcapital", "Optiver": "optiverus",
+    "IMC": "imc", "Druva": "druva", "Harness": "harnessinc", "HackerRank": "hackerrank",
     "Samsara": "samsara", "Coinbase": "coinbase", "Airbnb": "airbnb", "Glean": "gleanwork",
-    "Zscaler": "zscaler", "Nutanix": "nutanix", "Uniphore": "uniphore", "InMobi": "inmobi",
-    "Sprinklr": "sprinklr", "Fivetran": "fivetran", "Lenskart": "lenskart", "upGrad": "upgrad"
+    "Zscaler": "zscaler", "InMobi": "inmobi", "Fivetran": "fivetran", "Graviton": "gravitonresearchcapital",
+    "Razorpay": "razorpaysoftwareprivatelimited"
   },
   "lever": {
-    "FamPay": "fampay", "CRED": "cred", "Razorpay": "razorpay", "Meesho": "meesho", "Zeta": "zeta",
-    "Paytm": "paytm", "Swiggy": "swiggy", "Atlan": "atlan", "Palantir": "palantir", "Spotify": "spotify",
-    "Plaid": "plaid", "Jupiter": "jupiter", "Rapido": "rapido", "ShareChat": "sharechat", "Juspay": "juspay",
-    "Graviton": "gravitontrading", "Udaan": "udaan", "Navi": "navi", "Cars24": "cars24", "Zoomcar": "zoomcar"
+    "FamPay": "fampay", "CRED": "cred", "Meesho": "meesho", "Zeta": "zeta",
+    "Paytm": "paytm", "Palantir": "palantir", "Mindtickle": "mindtickle"
   },
   "ashby": {
-    "Zepto": "zepto", "Rippling": "rippling", "Confluent": "confluent", "Sarvam AI": "sarvam",
-    "Composio": "composio", "OpenAI": "openai", "Notion": "notion", "Perplexity": "perplexity",
-    "Krutrim": "krutrim", "Plivo": "plivo"
+    "Sarvam AI": "sarvam", "Composio": "composio", "OpenAI": "openai", "Notion": "notion",
+    "Perplexity": "perplexity", "Atlan": "atlan", "Plaid": "plaid"
   },
   "smartrecruiters": {
-    "Visa": "Visa", "Freshworks": "Freshworks", "ServiceNow": "ServiceNow", "Bosch": "BoschGroup",
-    "Western Digital": "WesternDigital", "Ubisoft": "Ubisoft2"
+    "Freshworks": "Freshworks", "Bosch": "BoschGroup", "Western Digital": "WesternDigital", "Ubisoft": "Ubisoft2",
+    "Swiggy": "swiggy", "Cars24": "cars24"
   },
   "workday": {
     "Salesforce": ["salesforce.wd12.myworkdayjobs.com", "salesforce", "External_Career_Site"],
@@ -45,7 +41,6 @@
     "GE Vernova": ["gevernova.wd5.myworkdayjobs.com", "gevernova", "Vernova_ExternalSite"],
     "Rolls-Royce": ["rollsroyce.wd3.myworkdayjobs.com", "rollsroyce", "professional"],
     "Samsung": ["sec.wd3.myworkdayjobs.com", "sec", "Samsung_Careers"],
-    "Dell": ["dell.wd1.myworkdayjobs.com", "dell", "External"],
     "Broadcom": ["broadcom.wd1.myworkdayjobs.com", "broadcom", "External_Career"],
     "Micron": ["micron.wd1.myworkdayjobs.com", "micron", "External"],
     "Analog Devices": ["analogdevices.wd1.myworkdayjobs.com", "analogdevices", "External"],
@@ -56,17 +51,22 @@
     "Citi": ["citi.wd5.myworkdayjobs.com", "citi", "2"],
     "Valeo": ["valeo.wd3.myworkdayjobs.com", "valeo", "valeo_jobs"],
     "Cadence": ["cadence.wd1.myworkdayjobs.com", "cadence", "External_Careers"],
-    "Synopsys": ["synopsys.wd1.myworkdayjobs.com", "synopsys", "Careers"],
     "Wells Fargo": ["wf.wd1.myworkdayjobs.com", "wf", "WellsFargoJobs"],
     "Nasdaq": ["nasdaq.wd1.myworkdayjobs.com", "nasdaq", "Global_External_Site"],
-    "Siemens Healthineers": ["siemenshealthineers.wd3.myworkdayjobs.com", "siemenshealthineers", "SHS"],
-    "Comcast": ["comcast.wd5.myworkdayjobs.com", "comcast", "Comcast_Careers"],
-    "Warner Bros. Discovery": ["warnerbros.wd5.myworkdayjobs.com", "warnerbros", "global"]
+    "Comcast": ["comcast.wd115.myworkdayjobs.com", "comcast", "Comcast_Careers"],
+    "Warner Bros. Discovery": ["warnerbros.wd5.myworkdayjobs.com", "warnerbros", "global"],
+    "Cohesity": ["cohesity.wd5.myworkdayjobs.com", "cohesity", "Cohesity_Careers"],
+    "Postman": ["postman.wd108.myworkdayjobs.com", "postman", "careers"],
+    "Sprinklr": ["sprinklr.wd1.myworkdayjobs.com", "sprinklr", "careers"],
+    "Uniphore": ["uniphore.wd503.myworkdayjobs.com", "uniphore", "uniphore"],
+    "Visa": ["visa.wd5.myworkdayjobs.com", "visa", "Visa"]
   },
   "oracle": {
     "American Express": ["egug.fa.us2.oraclecloud.com", "CX_1"],
     "JPMorgan Chase": ["jpmc.fa.oraclecloud.com", "CX_1001"],
-    "Oracle": ["eeho.fa.us2.oraclecloud.com", "CX_45001"]
+    "Oracle": ["eeho.fa.us2.oraclecloud.com", "CX_45001"],
+    "Dell": ["enterpriseplatform.dell.com", "CX_1001"],
+    "Uber": ["iaziqy.fa.ocs.oraclecloud.com", "CX_1"]
   },
   "eightfold": {
     "Microsoft": ["apply.careers.microsoft.com", "microsoft.com"],

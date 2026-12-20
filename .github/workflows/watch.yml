@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "7,37 * * * *"   # every 30 minutes
   workflow_dispatch:
+    inputs:
+      open_issue:
+        description: "Open an issue if new openings are found"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -24,7 +29,7 @@ jobs:
         run: python3 watcher.py
 
       - name: Open an issue for new openings
-        if: hashFiles('new_postings.md') != ''
+        if: hashFiles('new_postings.md') != '' && (github.event_name != 'workflow_dispatch' || inputs.open_issue)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

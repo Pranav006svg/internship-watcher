@@ -6,7 +6,7 @@ Run by GitHub Actions every 30 minutes. Writes:
   new_postings.md    - the issue body when something new was found (absent otherwise)
 Standard library only, so the workflow needs no installs.
 """
-import json, os, re, sys, time, urllib.request, urllib.error
+import json, os, random, re, sys, threading, time, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
@@ -14,14 +14,21 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 IST = timezone(timedelta(hours=5, minutes=30))
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-INTERN = re.compile(r"\bintern\b|\binterns\b|internship|summer analyst|\bco-?op\b|winter intern|spring intern|industrial trainee|student researcher", re.I)
-INDIA = re.compile(r"india|\bIN\b|\bIND\b|bengal|bangal|chennai|hyderabad|pune|gurg|gurugram|noida|delhi|mumbai|kolkata|ahmedabad|kochi|coimbatore|thiruvananthapuram|trivandrum|mysore|mysuru|jaipur|chandigarh|indore|vadodara|madurai", re.I)
-NONTECH = re.compile(r"\bsales\b|marketing|\bhr\b|human resources|recruit|talent acquisition|legal|counsel|accounting|accountant|\bfinance\b|\btax\b|audit|payroll|content writ|copywrit|social media|graphic|business development|customer support|customer service|procurement|supply chain|logistics|warehouse|\bmba\b|chartered|\bca\b|journalis|public relations|communications intern|brand|events?|facilities|mechanical|civil|chemical", re.I)
+# "intern" must not be followed by a letter: matches "Intern", "Interns", "Internship", "Intern_2027", not "Internal"/"International"
+INTERN = re.compile(r"(?<![a-z])intern(?:s|ships?)?(?![a-z])|summer analyst|\bco-?op\b|industrial trainee|student researcher|apprentice", re.I)
+# "india" must not be followed by "n" (Indiana, Indianapolis). Country codes are mapped to "India" in the fetchers instead of matching "IN".
+INDIA = re.compile(r"\bindia(?!n)|bengal|bangal|chennai|hyderabad|\bpune\b|gurg|gurugram|noida|delhi|mumbai|kolkata|ahmedabad|kochi|coimbatore|thiruvananthapuram|trivandrum|mysore|mysuru|jaipur|chandigarh|indore|vadodara|madurai|visakhapatnam|karnataka|telangana|maharashtra|tamil nadu", re.I)
+NONTECH = re.compile(r"\bsales\b|marketing|\bhr\b|human resources|\bpeople\b|recruit|talent acquisition|legal|counsel|paralegal|patent|accounting|accountant|\bfinance\b|financial|\btax\b|audit|payroll|treasury|content writ|copywrit|social media|graphic|business development|customer support|customer service|customer success|procurement|supply chain|logistics|warehouse|\bmba\b|chartered|\bca\b|journalis|public relations|communications|brand|\bevents?\b|facilities|mechanical|civil|chemical|operations intern|strategy|compliance|\brisk\b|investment banking|\bib\b|actuar", re.I)
 PHD = re.compile(r"ph\.?\s?d|doctoral|\bms\b only|masters? only|\bm\.?tech\b|post.?grad", re.I)
-NON_INDIA_HINT = re.compile(r"united states|\busa\b|\bus\b|canada|united kingdom|\buk\b|germany|singapore|japan|china|australia|france|ireland|poland|israel|mexico|brazil", re.I)
+
+# Workday rate-limits (HTTP 429) every company's board together when asked in parallel, so its requests are spaced out.
+WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", "1.4"))    # seconds between Workday request starts (~1 request/s is tolerated)
+WORKDAY_LOCK = threading.Lock()
+WORKDAY_STATE = {"next": 0.0, "429s": 0}
+WORKDAY_FACETS = {}                                          # company -> {"facets": {...}, "checked": date}; saved in state/
 
 
-def fetch(url, data=None, headers=None, timeout=25):
+def fetch(url, data=None, headers=None, timeout=25, tries=2):
     h = {"User-Agent": UA, "Accept": "application/json, text/html;q=0.9, */*;q=0.8"}
     if headers: h.update(headers)
     body = None
@@ -29,8 +36,14 @@ def fetch(url, data=None, headers=None, timeout=25):
         body = json.dumps(data).encode()
         h["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=body, headers=h, method="POST" if body else "GET")
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 502, 503) or attempt == tries - 1: raise
+            ra = (e.headers.get("Retry-After") or "").strip()
+            time.sleep(min(float(ra), 6) if ra.isdigit() else 2 + random.random() * 2)
 
 
 def jfetch(url, data=None, headers=None):
@@ -53,7 +66,8 @@ def lever(company, slug):
     out = []
     for j in d:
         c = j.get("categories") or {}
-        loc = ", ".join(filter(None, [c.get("location", "")] + (c.get("allLocations") or []) + [j.get("country") or ""]))
+        country = "India" if (j.get("country") or "").upper() in ("IN", "IND") else (j.get("country") or "")
+        loc = ", ".join(filter(None, [c.get("location", "")] + (c.get("allLocations") or []) + [country]))
         out.append(P(company, j["text"], loc, j["hostedUrl"], datetime.fromtimestamp(j.get("createdAt", 0) / 1000, IST).date(), "Lever", j["id"]))
     return out
 
@@ -63,45 +77,114 @@ def ashby(company, slug):
     out = []
     for j in d.get("jobs", []):
         addr = ((j.get("address") or {}).get("postalAddress") or {})
-        loc = ", ".join(filter(None, [j.get("location", ""), addr.get("addressCountry", "")] + [s.get("location", "") for s in j.get("secondaryLocations") or []]))
+        country = addr.get("addressCountry", "")
+        if country.upper() in ("IN", "IND"): country = "India"
+        loc = ", ".join(filter(None, [j.get("location", ""), country] + [s.get("location", "") for s in j.get("secondaryLocations") or []]))
         out.append(P(company, j["title"], loc, j.get("jobUrl", ""), j.get("publishedAt", ""), "Ashby", j.get("id")))
     return out
 
 
 def smartrecruiters(company, slug):
-    d = jfetch(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?country=in&limit=100")
+    # country=in already limits this to India postings; page through all of them
     out = []
-    for j in d.get("content", []):
-        l = j.get("location") or {}
-        loc = ", ".join(filter(None, [l.get("city", ""), l.get("country", "")]))
-        out.append(P(company, j["name"], loc, f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", j.get("releasedDate", ""), "SmartRecruiters", j["id"]))
+    for offset in range(0, 1000, 100):
+        d = jfetch(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?country=in&limit=100&offset={offset}")
+        for j in d.get("content", []):
+            l = j.get("location") or {}
+            loc = ", ".join(filter(None, [l.get("city", ""), "India" if (l.get("country") or "").lower() == "in" else l.get("country", "")]))
+            out.append(P(company, j["name"], loc, f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", j.get("releasedDate", ""), "SmartRecruiters", j["id"]))
+        if offset + 100 >= (d.get("totalFound") or 0): break
     return out
+
+
+def workday_call(url, payload):
+    """Workday sits behind one rate limiter for all companies: space requests out, give up for this run after repeated 429s."""
+    if WORKDAY_STATE["429s"] >= 4:
+        raise RuntimeError("skipped: Workday rate-limited this run")
+    with WORKDAY_LOCK:
+        wait = WORKDAY_STATE["next"] - time.time()
+        if wait > 0: time.sleep(wait)
+        WORKDAY_STATE["next"] = time.time() + WORKDAY_GAP
+    try:
+        return jfetch(url, payload)
+    except urllib.error.HTTPError as e:
+        if e.code == 429: WORKDAY_STATE["429s"] += 1
+        raise
 
 
 def workday(company, host, tenant, site):
+    """Search "intern" narrowed to the board's own India location facet, so big boards don't bury India roles.
+    The facet id is looked up once and cached in state/workday_facets.json, so most boards need one request."""
+    url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    today = datetime.now(IST).strftime("%Y-%m-%d")
+
+    def page(offset, facets):
+        return workday_call(url, {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": "intern"})
+
+    cached = WORKDAY_FACETS.get(company) or {}
+    fresh = cached.get("checked", "") >= (datetime.now(IST) - timedelta(days=3)).strftime("%Y-%m-%d")
+    india, first = (cached.get("facets") or {}) if fresh else {}, None
+    if not india:
+        first = page(0, {})
+        india = workday_india_facets(first.get("facets") or [])
+        WORKDAY_FACETS[company] = {"facets": india, "checked": today}
     out, seen = [], set()
-    for q in ("intern", "intern India", "internship"):
-        for offset in (0, 20, 40):
-            d = jfetch(f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
-                       {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q})
-            posts = d.get("jobPostings", [])
-            for j in posts:
-                path = j.get("externalPath", "")
-                if path in seen: continue
-                seen.add(path)
-                loc = j.get("locationsText", "")
-                # "3 Locations" hides the cities: keep only when the job path names an Indian city
-                if re.match(r"\d+ Locations", loc):
-                    loc = loc + " " + path.replace("-", " ")
-                out.append(P(company, j.get("title", ""), loc, f"https://{host}/en-US/{site}{path}", j.get("postedOn", ""), "Workday", path))
-            if len(posts) < 20: break
+
+    def add(posts, in_india):
+        for j in posts:
+            path = j.get("externalPath", "")
+            if path in seen: continue
+            seen.add(path)
+            loc = j.get("locationsText", "")
+            if in_india and not INDIA.search(loc):
+                loc += " (India)"          # e.g. "3 Locations": the India facet says one of them is in India
+            out.append(P(company, j.get("title", ""), loc, f"https://{host}/en-US/{site}{path}", j.get("postedOn", ""), "Workday", path))
+
+    if not india:                           # no India location on this board right now
+        add(first.get("jobPostings", []), False)
+        return out
+    offset, total = 0, None
+    while offset < 40:                      # results are ranked by relevance, so real "Intern" titles come first
+        try:
+            d = page(offset, india)
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 422) and first is None:   # cached facet id no longer valid: look it up again next run
+                WORKDAY_FACETS.pop(company, None)
+            raise
+        if total is None: total = d.get("total") or 0
+        posts = d.get("jobPostings", [])
+        add(posts, True)
+        offset += 20
+        # ranked by relevance: only read on while the page still ends with intern titles
+        if len(posts) < 20 or offset >= total or not INTERN.search(posts[-1].get("title", "")): break
     return out
+
+
+def workday_india_facets(facets):
+    """Find the India value(s) in a Workday board's location facets: {facetParameter: [ids]}."""
+    found = {}
+
+    def walk(items):
+        for f in items:
+            param = f.get("facetParameter") or ""
+            for v in f.get("values") or []:
+                if v.get("values") is not None and v.get("facetParameter"):
+                    walk([v]); continue
+                desc = v.get("descriptor") or ""
+                if "location" in param.lower() or "country" in param.lower():
+                    if INDIA.search(desc):
+                        found.setdefault(param, []).append(v.get("id"))
+    walk(facets)
+    for p in found:                         # a country-level facet covers every Indian city at once
+        if "country" in p.lower():
+            return {p: found[p]}
+    return dict([next(iter(found.items()))]) if found else {}
 
 
 def oracle(company, host, site):
     url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
-           f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},facetsList=LOCATIONS,"
-           f"limit=200,keyword=intern,sortBy=POSTING_DATES_DESC")
+           f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},"
+           f"limit=200,keyword=intern,location=India,sortBy=POSTING_DATES_DESC")
     d = jfetch(url)
     out = []
     for item in d.get("items", []):
@@ -113,17 +196,18 @@ def oracle(company, host, site):
 
 
 def eightfold(company, host, domain):
-    out = []
-    for start in (0, 50):
-        d = jfetch(f"https://{host}/api/apply/v2/jobs?domain={domain}&query=intern&location=India&start={start}&num=50&sort_by=timestamp")
-        pos = d.get("positions", [])
+    # Eightfold's newer search API (the old /api/apply/v2/jobs now answers 403 "Not authorized for PCSX")
+    out, start = [], 0
+    while start < 100:
+        d = jfetch(f"https://{host}/api/pcsx/search?domain={domain}&query=intern&location=India&start={start}").get("data") or {}
+        pos = d.get("positions") or []
         for j in pos:
-            loc = ", ".join(j.get("locations") or [j.get("location", "")])
-            ts = j.get("t_create")
+            ts = j.get("postedTs") or j.get("creationTs")
             posted = datetime.fromtimestamp(ts, IST).date() if ts else ""
-            url = j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j.get('id')}"
-            out.append(P(company, j.get("name", ""), loc, url, posted, "Eightfold", j.get("id")))
-        if len(pos) < 50: break
+            out.append(P(company, j.get("name", ""), ", ".join(j.get("locations") or []),
+                         f"https://{host}{j.get('positionUrl') or '/careers/job/' + str(j.get('id'))}", posted, "Eightfold", j.get("id")))
+        start += len(pos)
+        if not pos or start >= (d.get("count") or 0): break
     return out
 
 
@@ -148,23 +232,19 @@ def google():
 
 
 def atlassian():
-    d = jfetch("https://www.atlassian.com/endpoint/careers/listings")
+    # The old JSON endpoint now returns []; the all-jobs page lists every opening as table rows.
+    html = fetch("https://www.atlassian.com/company/careers/all-jobs", headers={"Accept": "text/html"})
     out = []
-    for j in d:
-        loc = ", ".join(j.get("locations") or [])
-        out.append(P("Atlassian", j.get("title", ""), loc, f"https://www.atlassian.com/company/careers/details/{j.get('id')}", "", "Atlassian", j.get("id")))
+    for jid, title, loc in re.findall(r'href="/company/careers/details/(\d+)"[^>]*>([^<]+)</a>\s*</td>\s*<td[^>]*>([^<]*)</td>', html):
+        out.append(P("Atlassian", unescape(title), unescape(loc), f"https://www.atlassian.com/company/careers/details/{jid}", "", "Atlassian", jid))
+    if not out and "/company/careers/details/" in html:
+        raise ValueError("Atlassian page layout changed: job links found but rows not parsed")
     return out
 
 
-def uber():
-    d = jfetch("https://www.uber.com/api/loadSearchJobsResults?localeCode=en",
-               {"limit": 50, "page": 0, "params": {"query": "intern", "location": [{"country": "IND"}]}},
-               headers={"x-csrf-token": "x"})
-    out = []
-    for j in (d.get("data") or {}).get("results") or []:
-        locs = ", ".join(f"{l.get('city','')} {l.get('countryName','')}" for l in j.get("allLocations") or [j.get("location") or {}])
-        out.append(P("Uber", j.get("title", ""), locs, f"https://www.uber.com/global/en/careers/list/{j.get('id')}/", j.get("creationDate", ""), "Uber", j.get("id")))
-    return out
+def unescape(s):
+    import html as _h
+    return _h.unescape(s).strip()
 
 
 def sarthzk_feed():
@@ -183,11 +263,13 @@ def build_jobs(cfg):
     for c, s in cfg["lever"].items(): jobs.append((f"lever:{c}", lever, (c, s)))
     for c, s in cfg["ashby"].items(): jobs.append((f"ashby:{c}", ashby, (c, s)))
     for c, s in cfg["smartrecruiters"].items(): jobs.append((f"smartrecruiters:{c}", smartrecruiters, (c, s)))
-    for c, a in cfg["workday"].items(): jobs.append((f"workday:{c}", workday, (c, *a)))
     for c, a in cfg["oracle"].items(): jobs.append((f"oracle:{c}", oracle, (c, *a)))
     for c, a in cfg["eightfold"].items(): jobs.append((f"eightfold:{c}", eightfold, (c, *a)))
-    for name, fn in (("amazon", amazon), ("google", google), ("atlassian", atlassian), ("uber", uber), ("feed:sarthzk", sarthzk_feed)):
+    # Uber moved its careers site to Oracle HCM, so it is now listed under "oracle" in sources.json
+    for name, fn in (("amazon", amazon), ("google", google), ("atlassian", atlassian), ("feed:sarthzk", sarthzk_feed)):
         jobs.append((name, fn, ()))
+    # Workday last: its requests are spaced out one at a time, so they shouldn't hold up the other boards
+    for c, a in cfg["workday"].items(): jobs.append((f"workday:{c}", workday, (c, *a)))
     return jobs
 
 
@@ -206,10 +288,7 @@ def run_one(job):
 def keep(p):
     if not INTERN.search(p["title"]): return False
     if NONTECH.search(p["title"]): return False
-    loc = p["location"]
-    if INDIA.search(loc): return True
-    if not loc or NON_INDIA_HINT.search(loc): return False
-    return False
+    return bool(INDIA.search(p["location"]))
 
 
 def key(p):
@@ -217,10 +296,13 @@ def key(p):
 
 
 def main():
-    cfg = json.load(open(os.path.join(HERE, "sources.json")))
+    cfg = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
     seen_path = os.path.join(HERE, "state", "seen.json")
-    seen = json.load(open(seen_path)) if os.path.exists(seen_path) else {}
+    seen = json.load(open(seen_path, encoding="utf-8")) if os.path.exists(seen_path) else {}
     first_run = not seen
+    facets_path = os.path.join(HERE, "state", "workday_facets.json")
+    if os.path.exists(facets_path):
+        WORKDAY_FACETS.update(json.load(open(facets_path, encoding="utf-8")))
     now = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
 
     with ThreadPoolExecutor(max_workers=24) as ex:
@@ -248,9 +330,10 @@ def main():
         if not h["ok"]: print(f"  FAILED {n}: {h['error']}")
 
     os.makedirs(os.path.dirname(seen_path), exist_ok=True)
-    json.dump(seen, open(seen_path, "w"), indent=1, sort_keys=True)
-    json.dump({"checked": now, "sources": health}, open(os.path.join(HERE, "state", "health.json"), "w"), indent=1, sort_keys=True)
-    json.dump(sorted(uniq, key=lambda p: (p["company"], p["title"])), open(os.path.join(HERE, "state", "open_now.json"), "w"), indent=1)
+    json.dump(seen, open(seen_path, "w", encoding="utf-8"), indent=1, sort_keys=True, ensure_ascii=False)
+    json.dump(WORKDAY_FACETS, open(facets_path, "w", encoding="utf-8"), indent=1, sort_keys=True)
+    json.dump({"checked": now, "sources": health}, open(os.path.join(HERE, "state", "health.json"), "w", encoding="utf-8"), indent=1, sort_keys=True)
+    json.dump(sorted(uniq, key=lambda p: (p["company"], p["title"])), open(os.path.join(HERE, "state", "open_now.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
     if new:
         new.sort(key=lambda p: (p["source"].startswith("GitHub feed"), p["company"].lower()))
@@ -260,12 +343,13 @@ def main():
         lines.append("| Company | Role | Location | Posted | Board |\n|---|---|---|---|---|")
         for p in new:
             tag = " ⚠️ PhD/Masters?" if PHD.search(p["title"]) else ""
-            lines.append(f"| {p['company']} | [{p['title']}]({p['url']}){tag} | {p['location'][:60]} | {p['posted']} | {p['source']} |")
+            cell = lambda s: str(s).replace("|", "/")
+            lines.append(f"| {cell(p['company'])} | [{cell(p['title'])}]({p['url']}){tag} | {cell(p['location'][:60])} | {p['posted']} | {p['source']} |")
         lines.append("\nCheck eligibility (2028 batch) on each posting before applying. Close this issue once you've gone through it.")
-        open(os.path.join(HERE, "new_postings.md"), "w").write("\n".join(lines))
+        open(os.path.join(HERE, "new_postings.md"), "w", encoding="utf-8").write("\n".join(lines))
         title = ("All open India intern roles right now" if first_run else
                  f"{len(new)} new intern opening{'s' if len(new) > 1 else ''}: " + ", ".join(sorted({p['company'] for p in new}))[:150])
-        open(os.path.join(HERE, "new_title.txt"), "w").write(title)
+        open(os.path.join(HERE, "new_title.txt"), "w", encoding="utf-8").write(title)
 
 
 if __name__ == "__main__":
