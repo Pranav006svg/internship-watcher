@@ -27,15 +27,6 @@
   "id": "10627610"
  },
  {
-  "company": "American Express",
-  "title": "Apprentice",
-  "location": "Gurugram, HR, India",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017421",
-  "posted": "2026-12-18",
-  "source": "Oracle HCM",
-  "id": "26017421"
- },
- {
   "company": "Analog Devices",
   "title": "Design Evaluation Intern",
   "location": "India, Bangalore, Nova",
@@ -90,24 +81,6 @@
   "id": "6115382004"
  },
  {
-  "company": "Eaton",
-  "title": "Apprentice. IT. Development Program",
-  "location": "Pune, Maharashtra, IND, 411014",
-  "url": "https://eaton.eightfold.ai/careers/job/687240496341",
-  "posted": "2026-11-26",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://eaton.eightfold.ai/careers/job/687240496341"
- },
- {
-  "company": "Eaton",
-  "title": "Apprentice. IT. Infrastructure Admin Program",
-  "location": "Pune, Maharashtra, IND, 411014",
-  "url": "https://eaton.eightfold.ai/careers/job/687239705382",
-  "posted": "2026-12-03",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://eaton.eightfold.ai/careers/job/687239705382"
- },
- {
   "company": "Enterpret",
   "title": "Machine Learning Intern",
   "location": "Bengaluru",
@@ -133,15 +106,6 @@
   "posted": "2026-09-23",
   "source": "Lever",
   "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24"
- },
- {
-  "company": "Fiserv",
-  "title": "Technology Analyst Trainee (Apprentice)",
-  "location": "Pune, Mahārāshtra, India",
-  "url": "https://careers.fiserv.com/us/en/job/R-10406929",
-  "posted": "2026-12-20",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://careers.fiserv.com/us/en/job/R-10406929"
  },
  {
   "company": "GE Vernova",
@@ -271,24 +235,6 @@
  },
  {
   "company": "Juspay",
-  "title": "BD - Intern",
-  "location": "Bangalore",
-  "url": "https://joinus.juspay.in/?jobId=B-I01",
-  "posted": "2026-11-05",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://joinus.juspay.in/?jobId=B-I01"
- },
- {
-  "company": "Juspay",
-  "title": "Product Designer Intern",
-  "location": "Bangalore",
-  "url": "https://joinus.juspay.in/?jobId=PDE01",
-  "posted": "2026-10-28",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://joinus.juspay.in/?jobId=PDE01"
- },
- {
-  "company": "Juspay",
   "title": "Product Solution Engineer Intern",
   "location": "Bangalore",
   "url": "https://joinus.juspay.in/?jobId=PSE02",
@@ -370,21 +316,12 @@
  },
  {
   "company": "Microsoft",
-  "title": "AV Producer INTERN",
-  "location": "India, Multiple Locations, Multiple Locations",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
-  "posted": "2026-12-08",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
- },
- {
-  "company": "Microsoft",
   "title": "Applied Sciences INTERN",
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+  "source": "Eightfold",
+  "id": "1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -392,17 +329,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "Industrial Design Intern",
-  "location": "Bangalore, India",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591",
-  "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
+  "source": "Eightfold",
+  "id": "1970393556978896"
  },
  {
   "company": "NXP",
@@ -441,24 +369,6 @@
   "id": "https://paypal.eightfold.ai/careers/job/274924005687"
  },
  {
-  "company": "Paytm",
-  "title": "Intern - Business Growth(Broking) - Paytm Money",
-  "location": "Mumbai, Maharashtra, Mumbai, Maharashtra, Bangalore, Karnataka, India",
-  "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
-  "posted": "2026-12-18",
-  "source": "Lever",
-  "id": "e3c540e6-83f6-442e-a8ad-4943d0e49aba"
- },
- {
-  "company": "Paytm",
-  "title": "Product Design Intern - Growth & Communication",
-  "location": "Noida, Uttar Pradesh, Noida, Uttar Pradesh, India",
-  "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
-  "posted": "2026-12-09",
-  "source": "Lever",
-  "id": "c8082bf7-3201-492a-ac9e-dee0d1af7ed7"
- },
- {
   "company": "Philips",
   "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
   "location": "Pune",
@@ -466,24 +376,6 @@
   "posted": "2026-11-05",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
- },
- {
-  "company": "PhonePe",
-  "title": "Product Design Intern",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812",
-  "posted": "2026-12-17",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
- },
- {
-  "company": "PhonePe",
-  "title": "Visual Design Intern",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818",
-  "posted": "2026-12-17",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
  },
  {
   "company": "Quadeye",
@@ -558,24 +450,6 @@
   "id": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272"
  },
  {
-  "company": "Target",
-  "title": "Apprentice - Retail Ops",
-  "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065, Bangalore,India",
-  "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035",
-  "posted": "2026-12-07",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035"
- },
- {
-  "company": "Target",
-  "title": "Apprentice - Technology",
-  "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065, Bangalore,India",
-  "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1",
-  "posted": "2026-12-07",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
- },
- {
   "company": "Valeo",
   "title": "Intern",
   "location": "Chennai",
@@ -592,15 +466,6 @@
   "posted": "2026-12-15",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319"
- },
- {
-  "company": "Valeo",
-  "title": "Intern - HSE",
-  "location": "Ahmedabad",
-  "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657",
-  "posted": "2026-12-15",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657"
  },
  {
   "company": "Valeo",

@@ -49,6 +49,14 @@
     ]
    }
   },
+  "Nvidia": {
+   "checked": "2026-12-20",
+   "facets": {
+    "locationHierarchy1": [
+     "2fcb99c455831013ea52b82135ba3266"
+    ]
+   }
+  },
   "Salesforce": {
    "checked": "2026-12-20",
    "facets": {
