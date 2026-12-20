@@ -1,0 +1,74 @@
+{
+ "Barclays": {
+  "checked": "2026-12-20",
+  "facets": {
+   "locations": [
+    "1110a9ca6540100196e1f0c315e90000",
+    "112c0542820110016378a0a3e68d0000",
+    "112c05428201100163788a5627320000",
+    "253dfca5ccfc10016b1361f46cfe0000",
+    "1ab48a98eb7c1001634cf23b210c0000",
+    "b8f75d1cb9781000cd91027a85e30000",
+    "1ab48a98eb7c100163423aff71b80000",
+    "112c0542820110016377af553b050000",
+    "112c0542820110016377c02c6ef00000",
+    "112c05428201100163763bd6ad400000"
+   ]
+  }
+ },
+ "Citi": {
+  "checked": "2026-12-20",
+  "facets": {
+   "Country_and_Jurisdiction": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  }
+ },
+ "Intel": {
+  "checked": "2026-12-20",
+  "facets": {
+   "locations": [
+    "1e4a4eb3adf101f44070f976bf8184cf",
+    "fabab36f05f51000ba74e9448dc20000"
+   ]
+  }
+ },
+ "Micron": {
+  "checked": "2026-12-20",
+  "facets": {
+   "locations": [
+    "7797c68d45371000f1413adec9aa0000",
+    "bff7a31dbdd301629be4a1b46401e408",
+    "bff7a31dbdd301f4102c28b56401600a",
+    "bff7a31dbdd30184310850b464010808",
+    "2caad8548f761001335d2c9d04e60000",
+    "67142bd46d6d100141f9cff3fe940000",
+    "7797c68d45371000f16c9d425bcc0000"
+   ]
+  }
+ },
+ "Salesforce": {
+  "checked": "2026-12-20",
+  "facets": {
+   "CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  }
+ },
+ "Target": {
+  "checked": "2026-12-20",
+  "facets": {
+   "Location_Country": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  }
+ },
+ "Walmart Global Tech": {
+  "checked": "2026-12-20",
+  "facets": {
+   "locationCountry": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  }
+ }
+}

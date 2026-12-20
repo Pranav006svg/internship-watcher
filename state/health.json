@@ -1,89 +1,71 @@
 {
- "checked": "2026-12-20 14:19 IST",
+ "checked": "2026-12-20 14:46 IST",
  "sources": {
   "amazon": {
    "error": null,
    "ok": true,
    "postings": 104,
-   "secs": 0.7
+   "secs": 1.1
+  },
+  "ashby:Atlan": {
+   "error": null,
+   "ok": true,
+   "postings": 9,
+   "secs": 0.1
   },
   "ashby:Composio": {
    "error": null,
    "ok": true,
    "postings": 19,
-   "secs": 0.0
-  },
-  "ashby:Confluent": {
-   "error": null,
-   "ok": true,
-   "postings": 0,
    "secs": 0.1
-  },
-  "ashby:Krutrim": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.0
   },
   "ashby:Notion": {
    "error": null,
    "ok": true,
    "postings": 172,
-   "secs": 0.1
+   "secs": 0.2
   },
   "ashby:OpenAI": {
    "error": null,
    "ok": true,
    "postings": 904,
-   "secs": 0.2
+   "secs": 0.4
   },
   "ashby:Perplexity": {
    "error": null,
    "ok": true,
    "postings": 152,
-   "secs": 0.1
+   "secs": 0.2
   },
-  "ashby:Plivo": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.0
-  },
-  "ashby:Rippling": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
+  "ashby:Plaid": {
+   "error": null,
+   "ok": true,
+   "postings": 129,
+   "secs": 0.2
   },
   "ashby:Sarvam AI": {
    "error": null,
    "ok": true,
    "postings": 45,
-   "secs": 0.1
-  },
-  "ashby:Zepto": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "atlassian": {
    "error": null,
    "ok": true,
-   "postings": 0,
-   "secs": 0.1
+   "postings": 201,
+   "secs": 0.4
   },
   "eightfold:Microsoft": {
-   "error": "HTTP 403",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
+   "error": null,
+   "ok": true,
+   "postings": 4,
+   "secs": 0.3
   },
   "eightfold:Qualcomm": {
-   "error": "HTTP 403",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.3
+   "error": null,
+   "ok": true,
+   "postings": 3,
+   "secs": 0.4
   },
   "feed:sarthzk": {
    "error": null,
@@ -95,7 +77,7 @@
    "error": null,
    "ok": true,
    "postings": 4,
-   "secs": 0.4
+   "secs": 0.7
   },
   "greenhouse:Airbnb": {
    "error": null,
@@ -107,19 +89,13 @@
    "error": null,
    "ok": true,
    "postings": 16,
-   "secs": 0.2
+   "secs": 0.1
   },
   "greenhouse:Cloudflare": {
    "error": null,
    "ok": true,
    "postings": 560,
    "secs": 0.2
-  },
-  "greenhouse:Cohesity": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
   },
   "greenhouse:Coinbase": {
    "error": null,
@@ -131,19 +107,13 @@
    "error": null,
    "ok": true,
    "postings": 745,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:Datadog": {
    "error": null,
    "ok": true,
    "postings": 392,
-   "secs": 0.2
-  },
-  "greenhouse:Dream11": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:Druva": {
    "error": null,
@@ -161,7 +131,7 @@
    "error": null,
    "ok": true,
    "postings": 168,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:GitLab": {
    "error": null,
@@ -175,11 +145,17 @@
    "postings": 112,
    "secs": 0.1
   },
+  "greenhouse:Graviton": {
+   "error": null,
+   "ok": true,
+   "postings": 21,
+   "secs": 0.1
+  },
   "greenhouse:Groww": {
    "error": null,
    "ok": true,
    "postings": 10,
-   "secs": 0.2
+   "secs": 0.1
   },
   "greenhouse:HackerRank": {
    "error": null,
@@ -197,7 +173,7 @@
    "error": null,
    "ok": true,
    "postings": 135,
-   "secs": 0.2
+   "secs": 0.1
   },
   "greenhouse:InMobi": {
    "error": null,
@@ -205,59 +181,35 @@
    "postings": 56,
    "secs": 0.1
   },
-  "greenhouse:Lenskart": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
-  },
-  "greenhouse:Mindtickle": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
-  },
   "greenhouse:MongoDB": {
    "error": null,
    "ok": true,
    "postings": 455,
-   "secs": 0.2
-  },
-  "greenhouse:Nutanix": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
+   "secs": 0.3
   },
   "greenhouse:Okta": {
    "error": null,
    "ok": true,
    "postings": 331,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:Optiver": {
    "error": null,
    "ok": true,
-   "postings": 0,
+   "postings": 131,
    "secs": 0.1
-  },
-  "greenhouse:PhonePe": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.2
-  },
-  "greenhouse:Postman": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.2
   },
   "greenhouse:Pure Storage": {
    "error": null,
    "ok": true,
    "postings": 468,
    "secs": 0.2
+  },
+  "greenhouse:Razorpay": {
+   "error": null,
+   "ok": true,
+   "postings": 24,
+   "secs": 0.1
   },
   "greenhouse:Rubrik": {
    "error": null,
@@ -269,18 +221,12 @@
    "error": null,
    "ok": true,
    "postings": 97,
-   "secs": 0.2
+   "secs": 0.1
   },
   "greenhouse:Samsara": {
    "error": null,
    "ok": true,
    "postings": 312,
-   "secs": 0.1
-  },
-  "greenhouse:Sprinklr": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
    "secs": 0.1
   },
   "greenhouse:Stripe": {
@@ -301,29 +247,11 @@
    "postings": 103,
    "secs": 0.1
   },
-  "greenhouse:Uniphore": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
-  },
   "greenhouse:Zscaler": {
    "error": null,
    "ok": true,
    "postings": 344,
-   "secs": 0.1
-  },
-  "greenhouse:upGrad": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
-  },
-  "lever:Atlan": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   "lever:CRED": {
    "error": null,
@@ -331,224 +259,158 @@
    "postings": 14,
    "secs": 0.6
   },
-  "lever:Cars24": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
-  },
   "lever:FamPay": {
    "error": null,
    "ok": true,
    "postings": 9,
-   "secs": 4.1
-  },
-  "lever:Graviton": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.3
-  },
-  "lever:Jupiter": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 8.8
-  },
-  "lever:Juspay": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.7
+   "secs": 0.6
   },
   "lever:Meesho": {
    "error": null,
    "ok": true,
    "postings": 64,
-   "secs": 0.8
+   "secs": 0.9
   },
-  "lever:Navi": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
+  "lever:Mindtickle": {
+   "error": null,
+   "ok": true,
+   "postings": 18,
+   "secs": 0.7
   },
   "lever:Palantir": {
    "error": null,
    "ok": true,
    "postings": 315,
-   "secs": 1.0
+   "secs": 3.4
   },
   "lever:Paytm": {
    "error": null,
    "ok": true,
    "postings": 188,
-   "secs": 1.1
-  },
-  "lever:Plaid": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.3
-  },
-  "lever:Rapido": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
-  },
-  "lever:Razorpay": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.3
-  },
-  "lever:ShareChat": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.3
-  },
-  "lever:Spotify": {
-   "error": null,
-   "ok": true,
-   "postings": 0,
-   "secs": 0.3
-  },
-  "lever:Swiggy": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
-  },
-  "lever:Udaan": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
+   "secs": 2.0
   },
   "lever:Zeta": {
    "error": null,
    "ok": true,
    "postings": 32,
-   "secs": 5.6
-  },
-  "lever:Zoomcar": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.4
+   "secs": 0.9
   },
   "oracle:American Express": {
    "error": null,
    "ok": true,
-   "postings": 190,
-   "secs": 2.7
+   "postings": 37,
+   "secs": 1.1
+  },
+  "oracle:Dell": {
+   "error": null,
+   "ok": true,
+   "postings": 15,
+   "secs": 0.7
   },
   "oracle:JPMorgan Chase": {
    "error": null,
    "ok": true,
-   "postings": 200,
-   "secs": 2.1
+   "postings": 127,
+   "secs": 1.6
   },
   "oracle:Oracle": {
    "error": null,
    "ok": true,
-   "postings": 200,
-   "secs": 3.8
+   "postings": 120,
+   "secs": 3.0
+  },
+  "oracle:Uber": {
+   "error": null,
+   "ok": true,
+   "postings": 14,
+   "secs": 0.8
   },
   "smartrecruiters:Bosch": {
    "error": null,
    "ok": true,
-   "postings": 100,
+   "postings": 646,
+   "secs": 1.9
+  },
+  "smartrecruiters:Cars24": {
+   "error": null,
+   "ok": true,
+   "postings": 1,
    "secs": 0.3
   },
   "smartrecruiters:Freshworks": {
    "error": null,
    "ok": true,
    "postings": 25,
-   "secs": 0.3
+   "secs": 0.5
   },
-  "smartrecruiters:ServiceNow": {
+  "smartrecruiters:Swiggy": {
    "error": null,
    "ok": true,
-   "postings": 0,
-   "secs": 0.2
+   "postings": 136,
+   "secs": 0.6
   },
   "smartrecruiters:Ubisoft": {
    "error": null,
    "ok": true,
    "postings": 8,
-   "secs": 0.2
-  },
-  "smartrecruiters:Visa": {
-   "error": null,
-   "ok": true,
-   "postings": 0,
    "secs": 0.3
   },
   "smartrecruiters:Western Digital": {
    "error": null,
    "ok": true,
    "postings": 7,
-   "secs": 0.2
-  },
-  "uber": {
-   "error": "HTTP 404",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.1
+   "secs": 0.3
   },
   "workday:Adobe": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 10.5
   },
   "workday:Analog Devices": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 30.2
   },
   "workday:Autodesk": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 32.1
   },
   "workday:Barclays": {
-   "error": null,
-   "ok": true,
-   "postings": 102,
-   "secs": 3.3
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
+   "ok": false,
+   "postings": 0,
+   "secs": 19.6
   },
   "workday:Broadcom": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 28.5
   },
   "workday:Cadence": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
   },
   "workday:Citi": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
+   "ok": false,
+   "postings": 0,
+   "secs": 32.6
+  },
+  "workday:Cohesity": {
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
   },
   "workday:Comcast": {
-   "error": "HTTP 429",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.0
-  },
-  "workday:Dell": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
@@ -557,58 +419,58 @@
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 5.2
+   "secs": 21.1
   },
   "workday:GE Vernova": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 23.0
   },
   "workday:HP": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.1
+   "secs": 14.9
   },
   "workday:Intel": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 11.5
   },
   "workday:Marvell": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.1
+   "secs": 15.5
   },
   "workday:Mastercard": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 12.7
   },
   "workday:Micron": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 29.0
   },
   "workday:Morgan Stanley": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 18.6
   },
   "workday:Motorola Solutions": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 9.2
   },
   "workday:Nasdaq": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
@@ -617,10 +479,16 @@
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 5.3
   },
   "workday:PayPal": {
    "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 5.5
+  },
+  "workday:Postman": {
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
@@ -629,52 +497,52 @@
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.9
+   "secs": 16.0
   },
   "workday:Red Hat": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 17.9
   },
   "workday:Rolls-Royce": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 3.9
+   "secs": 26.1
   },
   "workday:Salesforce": {
    "error": null,
    "ok": true,
-   "postings": 154,
-   "secs": 5.9
+   "postings": 20,
+   "secs": 24.5
   },
   "workday:Samsung": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 2.7
+   "secs": 27.8
   },
-  "workday:Siemens Healthineers": {
-   "error": "HTTP 422",
+  "workday:Sprinklr": {
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
-   "secs": 0.5
+   "secs": 0.0
   },
   "workday:State Street": {
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
-  },
-  "workday:Synopsys": {
-   "error": "HTTP 429",
-   "ok": false,
-   "postings": 0,
-   "secs": 0.0
+   "secs": 32.4
   },
   "workday:Target": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
+   "ok": false,
+   "postings": 0,
+   "secs": 35.5
+  },
+  "workday:Uniphore": {
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
@@ -683,22 +551,28 @@
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 2.5
+   "secs": 34.2
+  },
+  "workday:Visa": {
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
   },
   "workday:Walmart Global Tech": {
    "error": null,
    "ok": true,
-   "postings": 148,
-   "secs": 10.8
+   "postings": 20,
+   "secs": 39.0
   },
   "workday:Warner Bros. Discovery": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
   },
   "workday:Wells Fargo": {
-   "error": "HTTP 429",
+   "error": "RuntimeError: skipped: Workday rate-limited this run",
    "ok": false,
    "postings": 0,
    "secs": 0.0
@@ -707,7 +581,7 @@
    "error": "HTTP 429",
    "ok": false,
    "postings": 0,
-   "secs": 0.0
+   "secs": 32.0
   }
  }
 }
