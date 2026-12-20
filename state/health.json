@@ -1,0 +1,713 @@
+{
+ "checked": "2026-12-20 14:19 IST",
+ "sources": {
+  "amazon": {
+   "error": null,
+   "ok": true,
+   "postings": 104,
+   "secs": 0.7
+  },
+  "ashby:Composio": {
+   "error": null,
+   "ok": true,
+   "postings": 19,
+   "secs": 0.0
+  },
+  "ashby:Confluent": {
+   "error": null,
+   "ok": true,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "ashby:Krutrim": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "ashby:Notion": {
+   "error": null,
+   "ok": true,
+   "postings": 172,
+   "secs": 0.1
+  },
+  "ashby:OpenAI": {
+   "error": null,
+   "ok": true,
+   "postings": 904,
+   "secs": 0.2
+  },
+  "ashby:Perplexity": {
+   "error": null,
+   "ok": true,
+   "postings": 152,
+   "secs": 0.1
+  },
+  "ashby:Plivo": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "ashby:Rippling": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "ashby:Sarvam AI": {
+   "error": null,
+   "ok": true,
+   "postings": 45,
+   "secs": 0.1
+  },
+  "ashby:Zepto": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "atlassian": {
+   "error": null,
+   "ok": true,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "eightfold:Microsoft": {
+   "error": "HTTP 403",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "eightfold:Qualcomm": {
+   "error": "HTTP 403",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "feed:sarthzk": {
+   "error": null,
+   "ok": true,
+   "postings": 75,
+   "secs": 0.1
+  },
+  "google": {
+   "error": null,
+   "ok": true,
+   "postings": 4,
+   "secs": 0.4
+  },
+  "greenhouse:Airbnb": {
+   "error": null,
+   "ok": true,
+   "postings": 189,
+   "secs": 0.1
+  },
+  "greenhouse:CloudSEK": {
+   "error": null,
+   "ok": true,
+   "postings": 16,
+   "secs": 0.2
+  },
+  "greenhouse:Cloudflare": {
+   "error": null,
+   "ok": true,
+   "postings": 560,
+   "secs": 0.2
+  },
+  "greenhouse:Cohesity": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:Coinbase": {
+   "error": null,
+   "ok": true,
+   "postings": 221,
+   "secs": 0.1
+  },
+  "greenhouse:Databricks": {
+   "error": null,
+   "ok": true,
+   "postings": 745,
+   "secs": 0.2
+  },
+  "greenhouse:Datadog": {
+   "error": null,
+   "ok": true,
+   "postings": 392,
+   "secs": 0.2
+  },
+  "greenhouse:Dream11": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.2
+  },
+  "greenhouse:Druva": {
+   "error": null,
+   "ok": true,
+   "postings": 18,
+   "secs": 0.1
+  },
+  "greenhouse:Enterpret": {
+   "error": null,
+   "ok": true,
+   "postings": 16,
+   "secs": 0.1
+  },
+  "greenhouse:Fivetran": {
+   "error": null,
+   "ok": true,
+   "postings": 168,
+   "secs": 0.1
+  },
+  "greenhouse:GitLab": {
+   "error": null,
+   "ok": true,
+   "postings": 228,
+   "secs": 0.2
+  },
+  "greenhouse:Glean": {
+   "error": null,
+   "ok": true,
+   "postings": 112,
+   "secs": 0.1
+  },
+  "greenhouse:Groww": {
+   "error": null,
+   "ok": true,
+   "postings": 10,
+   "secs": 0.2
+  },
+  "greenhouse:HackerRank": {
+   "error": null,
+   "ok": true,
+   "postings": 29,
+   "secs": 0.1
+  },
+  "greenhouse:Harness": {
+   "error": null,
+   "ok": true,
+   "postings": 58,
+   "secs": 0.1
+  },
+  "greenhouse:IMC": {
+   "error": null,
+   "ok": true,
+   "postings": 135,
+   "secs": 0.2
+  },
+  "greenhouse:InMobi": {
+   "error": null,
+   "ok": true,
+   "postings": 56,
+   "secs": 0.1
+  },
+  "greenhouse:Lenskart": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:Mindtickle": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:MongoDB": {
+   "error": null,
+   "ok": true,
+   "postings": 455,
+   "secs": 0.2
+  },
+  "greenhouse:Nutanix": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:Okta": {
+   "error": null,
+   "ok": true,
+   "postings": 331,
+   "secs": 0.2
+  },
+  "greenhouse:Optiver": {
+   "error": null,
+   "ok": true,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:PhonePe": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.2
+  },
+  "greenhouse:Postman": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.2
+  },
+  "greenhouse:Pure Storage": {
+   "error": null,
+   "ok": true,
+   "postings": 468,
+   "secs": 0.2
+  },
+  "greenhouse:Rubrik": {
+   "error": null,
+   "ok": true,
+   "postings": 240,
+   "secs": 0.2
+  },
+  "greenhouse:SambaNova": {
+   "error": null,
+   "ok": true,
+   "postings": 97,
+   "secs": 0.2
+  },
+  "greenhouse:Samsara": {
+   "error": null,
+   "ok": true,
+   "postings": 312,
+   "secs": 0.1
+  },
+  "greenhouse:Sprinklr": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:Stripe": {
+   "error": null,
+   "ok": true,
+   "postings": 741,
+   "secs": 0.2
+  },
+  "greenhouse:Tower Research": {
+   "error": null,
+   "ok": true,
+   "postings": 89,
+   "secs": 0.1
+  },
+  "greenhouse:Twilio": {
+   "error": null,
+   "ok": true,
+   "postings": 103,
+   "secs": 0.1
+  },
+  "greenhouse:Uniphore": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "greenhouse:Zscaler": {
+   "error": null,
+   "ok": true,
+   "postings": 344,
+   "secs": 0.1
+  },
+  "greenhouse:upGrad": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "lever:Atlan": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "lever:CRED": {
+   "error": null,
+   "ok": true,
+   "postings": 14,
+   "secs": 0.6
+  },
+  "lever:Cars24": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "lever:FamPay": {
+   "error": null,
+   "ok": true,
+   "postings": 9,
+   "secs": 4.1
+  },
+  "lever:Graviton": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "lever:Jupiter": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 8.8
+  },
+  "lever:Juspay": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.7
+  },
+  "lever:Meesho": {
+   "error": null,
+   "ok": true,
+   "postings": 64,
+   "secs": 0.8
+  },
+  "lever:Navi": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "lever:Palantir": {
+   "error": null,
+   "ok": true,
+   "postings": 315,
+   "secs": 1.0
+  },
+  "lever:Paytm": {
+   "error": null,
+   "ok": true,
+   "postings": 188,
+   "secs": 1.1
+  },
+  "lever:Plaid": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "lever:Rapido": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "lever:Razorpay": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "lever:ShareChat": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "lever:Spotify": {
+   "error": null,
+   "ok": true,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "lever:Swiggy": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "lever:Udaan": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "lever:Zeta": {
+   "error": null,
+   "ok": true,
+   "postings": 32,
+   "secs": 5.6
+  },
+  "lever:Zoomcar": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.4
+  },
+  "oracle:American Express": {
+   "error": null,
+   "ok": true,
+   "postings": 190,
+   "secs": 2.7
+  },
+  "oracle:JPMorgan Chase": {
+   "error": null,
+   "ok": true,
+   "postings": 200,
+   "secs": 2.1
+  },
+  "oracle:Oracle": {
+   "error": null,
+   "ok": true,
+   "postings": 200,
+   "secs": 3.8
+  },
+  "smartrecruiters:Bosch": {
+   "error": null,
+   "ok": true,
+   "postings": 100,
+   "secs": 0.3
+  },
+  "smartrecruiters:Freshworks": {
+   "error": null,
+   "ok": true,
+   "postings": 25,
+   "secs": 0.3
+  },
+  "smartrecruiters:ServiceNow": {
+   "error": null,
+   "ok": true,
+   "postings": 0,
+   "secs": 0.2
+  },
+  "smartrecruiters:Ubisoft": {
+   "error": null,
+   "ok": true,
+   "postings": 8,
+   "secs": 0.2
+  },
+  "smartrecruiters:Visa": {
+   "error": null,
+   "ok": true,
+   "postings": 0,
+   "secs": 0.3
+  },
+  "smartrecruiters:Western Digital": {
+   "error": null,
+   "ok": true,
+   "postings": 7,
+   "secs": 0.2
+  },
+  "uber": {
+   "error": "HTTP 404",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "workday:Adobe": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Analog Devices": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Autodesk": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Barclays": {
+   "error": null,
+   "ok": true,
+   "postings": 102,
+   "secs": 3.3
+  },
+  "workday:Broadcom": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Cadence": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Citi": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Comcast": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Dell": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Deutsche Bank": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 5.2
+  },
+  "workday:GE Vernova": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:HP": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "workday:Intel": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Marvell": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.1
+  },
+  "workday:Mastercard": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Micron": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Morgan Stanley": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Motorola Solutions": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Nasdaq": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Nvidia": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:PayPal": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Proofpoint": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.9
+  },
+  "workday:Red Hat": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Rolls-Royce": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 3.9
+  },
+  "workday:Salesforce": {
+   "error": null,
+   "ok": true,
+   "postings": 154,
+   "secs": 5.9
+  },
+  "workday:Samsung": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 2.7
+  },
+  "workday:Siemens Healthineers": {
+   "error": "HTTP 422",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.5
+  },
+  "workday:State Street": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Synopsys": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Target": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Valeo": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 2.5
+  },
+  "workday:Walmart Global Tech": {
+   "error": null,
+   "ok": true,
+   "postings": 148,
+   "secs": 10.8
+  },
+  "workday:Warner Bros. Discovery": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Wells Fargo": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  },
+  "workday:Workday": {
+   "error": "HTTP 429",
+   "ok": false,
+   "postings": 0,
+   "secs": 0.0
+  }
+ }
+}
