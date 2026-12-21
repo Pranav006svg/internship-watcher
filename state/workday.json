@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 13,
  "facets": {
   "Adobe": {
    "checked": "2026-12-20",
@@ -34,12 +34,37 @@
     ]
    }
   },
+  "HP": {
+   "checked": "2026-12-21",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
+  },
   "Intel": {
    "checked": "2026-12-20",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
      "fabab36f05f51000ba74e9448dc20000"
+    ]
+   }
+  },
+  "Marvell": {
+   "checked": "2026-12-21",
+   "facets": {
+    "Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
+  },
+  "Mastercard": {
+   "checked": "2026-12-21",
+   "facets": {
+    "locations": [
+     "8eab563831bf10acb97b7fba5feff76e",
+     "8eab563831bf10acbc722e4859721571"
     ]
    }
   },
@@ -54,6 +79,14 @@
      "2caad8548f761001335d2c9d04e60000",
      "67142bd46d6d100141f9cff3fe940000",
      "7797c68d45371000f16c9d425bcc0000"
+    ]
+   }
+  },
+  "Morgan Stanley": {
+   "checked": "2026-12-21",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    }
   },
@@ -81,6 +114,18 @@
      "bcdc9518960a01a46ac477aa2d240c99"
     ]
    }
+  },
+  "Proofpoint": {
+   "checked": "2026-12-21",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
+  },
+  "Red Hat": {
+   "checked": "2026-12-21",
+   "facets": {}
   },
   "Salesforce": {
    "checked": "2026-12-20",
