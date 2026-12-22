@@ -1031,8 +1031,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1040,8 +1040,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1217,11 +1217,29 @@
  {
   "company": "Philips",
   "title": "Apprentice Software Intern",
-  "location": "Bangalore",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896",
+  "location": "Bangalore · Hybrid",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896",
   "posted": "2026-12-21",
+  "source": "GitHub feed (akshat)",
+  "id": "philips-apprentice-software-intern-4504060416"
+ },
+ {
+  "company": "Philips",
+  "title": "Data Engeering - Interns",
+  "location": "Chennai (ex Madras)",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Data-Engeering---Interns_590725",
+  "posted": "2026-12-22",
   "source": "GitHub feed (Sarthzk)",
-  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896"
+  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Data-Engeering---Interns_590725"
+ },
+ {
+  "company": "Philips",
+  "title": "Intern Opex",
+  "location": "Chennai (ex Madras)",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern-Opex_591082",
+  "posted": "2026-12-22",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern-Opex_591082"
  },
  {
   "company": "Planys Technologies",
