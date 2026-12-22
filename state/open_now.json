@@ -10,6 +10,15 @@
  },
  {
   "company": "Adobe",
+  "title": "Adobe Intern FY27",
+  "location": "Bangalore, Karnātaka, India",
+  "url": "https://careers.adobe.com/us/en/job/R173562",
+  "posted": "2026-12-22",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.adobe.com/us/en/job/R173562"
+ },
+ {
+  "company": "Adobe",
   "title": "Research PhD Intern",
   "location": "Greater Kolkata Area",
   "url": "https://careers.adobe.com/us/en/job/ADOBUSR173016EXTERNALENUS/2027-Intern-Research-PhD-Intern?source=interndoor",
@@ -351,6 +360,15 @@
   "id": "electronic-arts-ea-software-engineering-intern-4492386861"
  },
  {
+  "company": "Emerson",
+  "title": "Intern or Co op",
+  "location": "PUNE, MAHARASHTRA, India",
+  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729",
+  "posted": "2026-12-08",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729"
+ },
+ {
   "company": "Enterpret",
   "title": "Machine Learning Intern",
   "location": "Bengaluru",
@@ -430,15 +448,6 @@
   "posted": "2026-09-23",
   "source": "GitHub feed (akshat)",
   "id": "fam-security-engineer-intern-ats-lever-fampay-bbbbbfd2-1855-4991-82d5-84ef57607c24"
- },
- {
-  "company": "FamPay",
-  "title": "Security Engineer Intern",
-  "location": "Bengaluru, Bengaluru, India",
-  "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-  "posted": "2026-09-23",
-  "source": "Lever",
-  "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24"
  },
  {
   "company": "Forge Software Technologies Pvt Ltd",
@@ -612,6 +621,15 @@
   "id": "harman-india-intern-system-test-and-validation-4485079650"
  },
  {
+  "company": "HP",
+  "title": "Application Service Delivery Management Intern",
+  "location": "Bengaluru, Karnātaka, India",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1",
+  "posted": "2026-12-22",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1"
+ },
+ {
   "company": "HPE",
   "title": "College Intern",
   "location": "Bengaluru · Remote",
@@ -754,6 +772,15 @@
   "posted": "2026-12-03",
   "source": "GitHub feed (akshat)",
   "id": "johnson-controls-it-intern-4494558472"
+ },
+ {
+  "company": "Johnson Controls",
+  "title": "Intern",
+  "location": "Pune-Maharashtra-India",
+  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
  },
  {
   "company": "Johnson Controls",
@@ -1008,15 +1035,6 @@
   "id": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
  },
  {
-  "company": "Micron",
-  "title": "Intern , DRAM PE",
-  "location": "Sanand - 303A - AT/SSD/MOD, India",
-  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321",
-  "posted": "2026-12-16",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
- },
- {
   "company": "Micron Technology",
   "title": "Automation Intern",
   "location": "Sanand - 303A - AT/SSD/MOD (India)",
@@ -1031,8 +1049,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+  "source": "Eightfold",
+  "id": "1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1040,8 +1058,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+  "source": "Eightfold",
+  "id": "1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1100,11 +1118,11 @@
  {
   "company": "Motorola Solutions",
   "title": "AI Native Experience Design Intern",
-  "location": "Bangalore, India (ZIN114)",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
+  "location": "Bangalore",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/JAVA-Developer--Java-Springboot-Microservices-_R69449",
   "posted": "2026-12-21",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
+  "source": "GitHub feed (akshat)",
+  "id": "motorola-solutions-ai-native-experience-design-intern-ats-workday-motorolasolutions-wd5-careers-bangalore-india-zin114"
  },
  {
   "company": "Motorola Solutions",
@@ -1207,12 +1225,39 @@
  },
  {
   "company": "PayPal",
+  "title": "Cyber Security Engineer – Intern",
+  "location": "Bangalore, Karnataka, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274924182109",
+  "posted": "2026-12-22",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://paypal.eightfold.ai/careers/job/274924182109"
+ },
+ {
+  "company": "PayPal",
   "title": "Data Science Intern",
   "location": "Chennai, Tamil Nadu, India",
   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
   "posted": "Posted 5 D",
   "source": "Workday",
   "id": "/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
+ },
+ {
+  "company": "PayPal",
+  "title": "Machine Learning, AI Intern",
+  "location": "Bangalore, Karnataka, India, Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274924213809",
+  "posted": "2026-12-22",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://paypal.eightfold.ai/careers/job/274924213809"
+ },
+ {
+  "company": "PayPal",
+  "title": "Software Engineer Intern",
+  "location": "Bangalore, Karnataka, India, Chennai, Tamil Nadu, India",
+  "url": "https://paypal.eightfold.ai/careers/job/274923210258",
+  "posted": "2026-12-22",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://paypal.eightfold.ai/careers/job/274923210258"
  },
  {
   "company": "Philips",
@@ -1231,6 +1276,15 @@
   "posted": "2026-12-22",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Data-Engeering---Interns_590725"
+ },
+ {
+  "company": "Philips",
+  "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
+  "location": "Pune",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018",
+  "posted": "2026-11-05",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
  },
  {
   "company": "Philips",
@@ -1279,21 +1333,21 @@
  },
  {
   "company": "Quadeye",
-  "title": "2027 Intern - Quant Researcher",
-  "location": "Gurgaon",
-  "url": "https://quadeye.zohorecruit.in/jobs/Careers/12",
-  "posted": "2026-12-10",
+  "title": "Intern - Quant Researcher",
+  "location": "Gurgaon, Haryana, India",
+  "url": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371",
+  "posted": "2026-06-29",
   "source": "GitHub feed (Sarthzk)",
-  "id": "https://quadeye.zohorecruit.in/jobs/Careers/12"
+  "id": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371"
  },
  {
   "company": "Quadeye",
-  "title": "2027 Intern - Software Developer (Product)",
-  "location": "Gurgaon",
-  "url": "https://quadeye.zohorecruit.in/jobs/Careers/10",
-  "posted": "2026-12-10",
+  "title": "Intern - Systems Engineer",
+  "location": "Gurgaon, Haryana, India",
+  "url": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430",
+  "posted": "2026-06-29",
   "source": "GitHub feed (Sarthzk)",
-  "id": "https://quadeye.zohorecruit.in/jobs/Careers/10"
+  "id": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430"
  },
  {
   "company": "Qualcomm",
@@ -1404,6 +1458,15 @@
   "id": "slb-student-intern-4481464939"
  },
  {
+  "company": "Salesforce",
+  "title": "Summer 2027 Intern- Technical Support",
+  "location": "India - Bangalore",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+  "posted": "2026-12-12",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
+ },
+ {
   "company": "SambaNova",
   "title": "Cloud Platform Engineer Intern (India)",
   "location": "Bengaluru, Karnataka, India",
@@ -1496,29 +1559,38 @@
  {
   "company": "Thales",
   "title": "Embedded Software Intern",
-  "location": "Bengaluru · Hybrid",
-  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347902EXTERNALENGLOBAL/Embedded-Software-Intern?source=interndoor",
+  "location": "Bangalore, 560027",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347902",
   "posted": "2026-11-10",
-  "source": "GitHub feed (akshat)",
-  "id": "thales-embedded-software-intern-4489623386"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.thalesgroup.com/global/en/job/R0347902"
  },
  {
   "company": "Thales",
   "title": "Hardware Intern",
-  "location": "Bengaluru · Hybrid",
-  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347897EXTERNALENGLOBAL/Hardware-Intern?source=interndoor",
+  "location": "Bangalore, 560027",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347897",
   "posted": "2026-11-10",
-  "source": "GitHub feed (akshat)",
-  "id": "thales-hardware-intern-4489614796"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.thalesgroup.com/global/en/job/R0347897"
  },
  {
   "company": "Thales",
   "title": "Software Intern",
-  "location": "Bengaluru · Hybrid",
-  "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347867EXTERNALENGLOBAL/Software-Intern?source=interndoor",
+  "location": "Bangalore, 560027",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347867",
   "posted": "2026-11-10",
-  "source": "GitHub feed (akshat)",
-  "id": "thales-software-intern-4489615629"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.thalesgroup.com/global/en/job/R0347867"
+ },
+ {
+  "company": "Thales",
+  "title": "TechPub Intern",
+  "location": "Bangalore, 560027",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347993",
+  "posted": "2026-11-10",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.thalesgroup.com/global/en/job/R0347993"
  },
  {
   "company": "Think41",

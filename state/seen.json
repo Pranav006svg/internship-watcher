@@ -17,6 +17,12 @@
   "title": "2027 Intern - Research PhD Intern",
   "url": "https://careers.adobe.com/us/en/job/R173016"
  },
+ "adobe|https://careers.adobe.com/us/en/job/R173562": {
+  "company": "Adobe",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Adobe Intern FY27",
+  "url": "https://careers.adobe.com/us/en/job/R173562"
+ },
  "aftershoot|aftershoot-machine-learning-intern-ats-recruitee-aftershoot-2584084": {
   "company": "Aftershoot",
   "first_seen": "2026-12-20 15:07 IST",
@@ -256,6 +262,12 @@
   "first_seen": "2026-12-20 15:07 IST",
   "title": "Software Engineering Intern",
   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Intern/216554?source=interndoor"
+ },
+ "emerson|https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729": {
+  "company": "Emerson",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Intern or Co op",
+  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729"
  },
  "enterpret|7723230003": {
   "company": "Enterpret",
@@ -515,6 +527,12 @@
   "title": "College Intern - Technical",
   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
  },
+ "hp|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1": {
+  "company": "HP",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Application Service Delivery Management Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1"
+ },
  "ibm|ibm-hardware-engineer-intern-4500714249": {
   "company": "IBM",
   "first_seen": "2026-12-20 15:07 IST",
@@ -562,6 +580,12 @@
   "first_seen": "2026-12-21 01:03 IST",
   "title": "Business Analytics Internship",
   "url": "https://internshala.com/internship/detail/business-analytics-internship-in-dwarka-at-isourse1797664985/"
+ },
+ "johnson controls|https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1": {
+  "company": "Johnson Controls",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Intern",
+  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
  },
  "johnson controls|johnson-controls-it-intern-4494558472": {
   "company": "Johnson Controls",
@@ -851,6 +875,12 @@
   "title": "AI Native Experience Design Intern",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
  },
+ "motorola solutions|motorola-solutions-ai-native-experience-design-intern-ats-workday-motorolasolutions-wd5-careers-bangalore-india-zin114": {
+  "company": "Motorola Solutions",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "AI Native Experience Design Intern",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/JAVA-Developer--Java-Springboot-Microservices-_R69449"
+ },
  "motorola solutions|motorola-solutions-internship-trainee-data-infrastructure-4502696654": {
   "company": "Motorola Solutions",
   "first_seen": "2026-12-20 15:07 IST",
@@ -941,11 +971,29 @@
   "title": "Data Science Intern",
   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
  },
+ "paypal|https://paypal.eightfold.ai/careers/job/274923210258": {
+  "company": "PayPal",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Software Engineer Intern",
+  "url": "https://paypal.eightfold.ai/careers/job/274923210258"
+ },
  "paypal|https://paypal.eightfold.ai/careers/job/274924005687": {
   "company": "PayPal",
   "first_seen": "2026-12-20 14:54 IST",
   "title": "Data Science Intern",
   "url": "https://paypal.eightfold.ai/careers/job/274924005687"
+ },
+ "paypal|https://paypal.eightfold.ai/careers/job/274924182109": {
+  "company": "PayPal",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Cyber Security Engineer – Intern",
+  "url": "https://paypal.eightfold.ai/careers/job/274924182109"
+ },
+ "paypal|https://paypal.eightfold.ai/careers/job/274924213809": {
+  "company": "PayPal",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Machine Learning, AI Intern",
+  "url": "https://paypal.eightfold.ai/careers/job/274924213809"
  },
  "paytm|b5603813-c0a1-443a-8905-580b81b74afc": {
   "company": "Paytm",
@@ -1036,6 +1084,18 @@
   "first_seen": "2026-12-20 14:54 IST",
   "title": "2027 Intern - Quant Researcher",
   "url": "https://quadeye.zohorecruit.in/jobs/Careers/12"
+ },
+ "quadeye|https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371": {
+  "company": "Quadeye",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Intern - Quant Researcher",
+  "url": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371"
+ },
+ "quadeye|https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430": {
+  "company": "Quadeye",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Intern - Systems Engineer",
+  "url": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430"
  },
  "qualcomm|446719784824": {
   "company": "Qualcomm",
@@ -1139,6 +1199,12 @@
   "title": "Software Engineer - Winter Intern",
   "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523&gh_src=2e352a8a1us"
  },
+ "salesforce|https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932": {
+  "company": "Salesforce",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Summer 2027 Intern- Technical Support",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
+ },
  "sambanova systems|sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004": {
   "company": "SambaNova Systems",
   "first_seen": "2026-12-20 15:07 IST",
@@ -1210,6 +1276,30 @@
   "first_seen": "2026-12-20 15:07 IST",
   "title": "Innovation and Automation Intern",
   "url": "https://www.linkedin.com/jobs/view/4502968415/"
+ },
+ "thales|https://careers.thalesgroup.com/global/en/job/R0347867": {
+  "company": "Thales",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Software Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347867"
+ },
+ "thales|https://careers.thalesgroup.com/global/en/job/R0347897": {
+  "company": "Thales",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Hardware Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347897"
+ },
+ "thales|https://careers.thalesgroup.com/global/en/job/R0347902": {
+  "company": "Thales",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "Embedded Software Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347902"
+ },
+ "thales|https://careers.thalesgroup.com/global/en/job/R0347993": {
+  "company": "Thales",
+  "first_seen": "2026-12-22 21:17 IST",
+  "title": "TechPub Intern",
+  "url": "https://careers.thalesgroup.com/global/en/job/R0347993"
  },
  "thales|thales-embedded-software-intern-4489623386": {
   "company": "Thales",
