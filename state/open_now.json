@@ -72,6 +72,15 @@
   "id": "amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572"
  },
  {
+  "company": "Amazon",
+  "title": "SDE I Intern",
+  "location": "Pune/Pimpri-Chinchwad Area",
+  "url": "https://www.amazon.jobs/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition?cmpid=SPLICX0248M&ss=paid",
+  "posted": "2026-12-15",
+  "source": "GitHub feed (akshat)",
+  "id": "amazon-sde-i-intern-amazon-university-talent-acquisition-4502218531"
+ },
+ {
   "company": "American Express",
   "title": "Software Engineering Intern",
   "location": "Bengaluru · Hybrid",
@@ -92,11 +101,11 @@
  {
   "company": "Analog Devices",
   "title": "Embedded Intern",
-  "location": "Nova (India)",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore-Nova/Embedded-Intern_R269117",
-  "posted": "2026-12-18",
-  "source": "GitHub feed (akshat)",
-  "id": "analog-devices-embedded-intern-ats-workday-analogdevices-wd1-external-r269117"
+  "location": "India, Bangalore, Nova",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123",
+  "posted": "2026-12-21",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
  },
  {
   "company": "Arthrex",
@@ -324,6 +333,15 @@
   "id": "edmo-software-engineer-intern-ats-keka-edmo-149434"
  },
  {
+  "company": "ETS",
+  "title": "Data Analytics Internship",
+  "location": "Gurugram · Hybrid",
+  "url": "https://etscareers-global.submit4jobs.com/",
+  "posted": "2026-12-21",
+  "source": "GitHub feed (akshat)",
+  "id": "ets-global-data-analytics-internship-4504589492"
+ },
+ {
   "company": "Electronic Arts (EA)",
   "title": "Software Engineering Intern",
   "location": "Hyderabad · Hybrid",
@@ -400,7 +418,7 @@
   "title": "Hardware Development Intern",
   "location": "Bangalore Rural · On-site",
   "url": "https://zimyo.work/recruit/career/details/Mjk1MzA%3D/NDA3Ng%3D%3D",
-  "posted": "2026-12-18",
+  "posted": "2026-12-12",
   "source": "GitHub feed (akshat)",
   "id": "evolute-group-intern-hardware-development-4497678684"
  },
@@ -484,15 +502,6 @@
   "posted": "2026-12-21",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1"
- },
- {
-  "company": "GE Vernova",
-  "title": "Software Intern",
-  "location": "Chennai",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2",
-  "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2"
  },
  {
   "company": "Genpact",
@@ -1008,13 +1017,22 @@
   "id": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
  },
  {
+  "company": "Micron Technology",
+  "title": "Automation Intern",
+  "location": "Sanand - 303A - AT/SSD/MOD (India)",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
+  "posted": "2026-12-21",
+  "source": "GitHub feed (akshat)",
+  "id": "micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412"
+ },
+ {
   "company": "Microsoft",
   "title": "Applied Sciences INTERN",
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+  "source": "Eightfold",
+  "id": "1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1022,8 +1040,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+  "source": "Eightfold",
+  "id": "1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1152,15 +1170,6 @@
   "id": "newspace-research-intern-software-development-ats-keka-newspace-144497"
  },
  {
-  "company": "Noise",
-  "title": "QA Intern",
-  "location": "Gurugram · On-site",
-  "url": "https://gonoise.freshteam.com/jobs/-hs4EpEaiVCR/intern-qa?ft_source=2000003042&ft_medium=2000008269",
-  "posted": "2026-09-22",
-  "source": "GitHub feed (akshat)",
-  "id": "noise-intern-qa-4468769854"
- },
- {
   "company": "Nvidia",
   "title": "AI ML Intern Fall 2026",
   "location": "Bengaluru",
@@ -1195,15 +1204,6 @@
   "posted": "2026-12-15",
   "source": "GitHub feed (akshat)",
   "id": "ola-electric-intern-vehicle-engineering-4500714968"
- },
- {
-  "company": "Park Place Technologies",
-  "title": "Software Development Intern",
-  "location": "Hyderabad · On-site",
-  "url": "https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=bade43a3-270f-49fa-b9c5-e2dd8d17c8d7&source=interndoor",
-  "posted": "2026-11-21",
-  "source": "GitHub feed (akshat)",
-  "id": "park-place-technologies-software-development-intern-4477101779"
  },
  {
   "company": "PayPal",
@@ -1283,8 +1283,8 @@
   "location": "Bangalore, India, Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719784824",
   "posted": "2026-09-09",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://careers.qualcomm.com/careers/job/446719784824"
+  "source": "Eightfold",
+  "id": "446719784824"
  },
  {
   "company": "Qualcomm",
@@ -1292,8 +1292,8 @@
   "location": "Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719785836",
   "posted": "2026-12-10",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://careers.qualcomm.com/careers/job/446719785836"
+  "source": "Eightfold",
+  "id": "446719785836"
  },
  {
   "company": "Qualcomm",
@@ -1330,15 +1330,6 @@
   "posted": "2026-12-21",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://careers.rtx.com/global/en/job/01895442"
- },
- {
-  "company": "RTX",
-  "title": "Workday Integration Intern",
-  "location": "bengaluru, Karnātaka, India",
-  "url": "https://careers.rtx.com/global/en/job/01895177",
-  "posted": "2026-12-21",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://careers.rtx.com/global/en/job/01895177"
  },
  {
   "company": "Refyne India",
@@ -1384,6 +1375,15 @@
   "posted": "2026-11-26",
   "source": "GitHub feed (akshat)",
   "id": "rubrik-software-engineer-ui-winter-intern-ats-greenhouse-rubrik-8413157"
+ },
+ {
+  "company": "SLB",
+  "title": "Student Intern",
+  "location": "Pune Division · On-site",
+  "url": "https://careers.slb.com/jobdescription.aspx?id=EF24833-en_US+1",
+  "posted": "2026-12-21",
+  "source": "GitHub feed (akshat)",
+  "id": "slb-student-intern-4481464939"
  },
  {
   "company": "SambaNova",
