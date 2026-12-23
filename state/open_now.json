@@ -92,11 +92,11 @@
  {
   "company": "Analog Devices",
   "title": "Embedded Intern",
-  "location": "India, Bangalore, Nova",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123",
-  "posted": "2026-12-21",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
+  "location": "Nova (India)",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore-Nova/Embedded-Intern_R269123",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (akshat)",
+  "id": "analog-devices-embedded-intern-ats-workday-analogdevices-wd1-external-r269117"
  },
  {
   "company": "Arthrex",
@@ -173,11 +173,11 @@
  {
   "company": "Cadence",
   "title": "Intern-CST",
-  "location": "BANGALORE",
-  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629",
+  "location": "Bengaluru",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629?source=interndoor",
   "posted": "2026-12-07",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
+  "source": "GitHub feed (akshat)",
+  "id": "cadence-intern-cst-4498428281"
  },
  {
   "company": "Carelon Global Solutions India",
@@ -585,6 +585,15 @@
   "id": "harman-india-intern-system-test-and-validation-4485079650"
  },
  {
+  "company": "HP",
+  "title": "College Intern",
+  "location": "Bengaluru, Karnataka, India",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1",
+  "posted": "2026-12-23",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
+ },
+ {
   "company": "HPE",
   "title": "College Intern",
   "location": "Bengaluru · Remote",
@@ -633,10 +642,19 @@
   "company": "Honeywell",
   "title": "Intern (Bachelor's)",
   "location": "Bengaluru, Karnataka, India",
-  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282",
-  "posted": "2026-11-20",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545",
+  "posted": "2026-12-17",
   "source": "GitHub feed (Sarthzk)",
-  "id": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282"
+  "id": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545"
+ },
+ {
+  "company": "Honeywell",
+  "title": "Intern Masters Embedded Eng",
+  "location": "Bengaluru, Karnataka, India",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128",
+  "posted": "2026-12-23",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128"
  },
  {
   "company": "IBM",
@@ -695,11 +713,20 @@
  {
   "company": "Johnson Controls",
   "title": "IT Intern",
-  "location": "Pune/Pimpri-Chinchwad Area · On-site",
-  "url": "https://click.appcast.io/t/siOsZOm5sbAqGtfjWshgXnuNxIWpkUMgsmPaKgFxfTTZiTaWyWr-HoFlgDvorcGN?source=interndoor",
-  "posted": "2026-12-03",
-  "source": "GitHub feed (akshat)",
-  "id": "johnson-controls-it-intern-4494558472"
+  "location": "Bengaluru-Karnataka-India",
+  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286320",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286320"
+ },
+ {
+  "company": "Johnson Controls",
+  "title": "Intern",
+  "location": "Pune-Maharashtra-India",
+  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1",
+  "posted": "2026-12-18",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
  },
  {
   "company": "Johnson Controls",
@@ -977,8 +1004,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+  "source": "Eightfold",
+  "id": "1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -986,8 +1013,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+  "source": "Eightfold",
+  "id": "1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1125,6 +1152,15 @@
   "id": "ola-electric-intern-vehicle-engineering-4500714968"
  },
  {
+  "company": "Oracle",
+  "title": "Student / Intern",
+  "location": "BENGALURU, KARNATAKA, India, HYDERABAD, TELANGANA, India, NOIDA, UTTAR PRADESH, India",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116",
+  "posted": "2026-12-23",
+  "source": "Oracle HCM",
+  "id": "355116"
+ },
+ {
   "company": "PayPal",
   "title": "Cyber Security Engineer – Intern",
   "location": "Bangalore, Karnataka, India",
@@ -1220,8 +1256,8 @@
   "location": "Bangalore, India, Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719784824",
   "posted": "2026-09-09",
-  "source": "Eightfold",
-  "id": "446719784824"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719784824"
  },
  {
   "company": "Qualcomm",
@@ -1229,8 +1265,8 @@
   "location": "Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719785836",
   "posted": "2026-12-10",
-  "source": "Eightfold",
-  "id": "446719785836"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719785836"
  },
  {
   "company": "Qualcomm",
@@ -1314,6 +1350,15 @@
   "id": "slb-student-intern-4481464939"
  },
  {
+  "company": "Salesforce",
+  "title": "Summer 2027 Intern- Technical Support",
+  "location": "India - Bangalore",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+  "posted": "2026-12-12",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
+ },
+ {
   "company": "SambaNova",
   "title": "Cloud Platform Engineer Intern (India)",
   "location": "Bengaluru, Karnataka, India",
@@ -1348,6 +1393,15 @@
   "posted": "2026-11-02",
   "source": "GitHub feed (akshat)",
   "id": "spyne-product-builder-intern-4485413847"
+ },
+ {
+  "company": "Stryker",
+  "title": "Intern",
+  "location": "Gurugram, India",
+  "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197",
+  "posted": "2026-11-18",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197"
  },
  {
   "company": "Stryker",
