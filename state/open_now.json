@@ -64,15 +64,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Data Scientist I Intern",
-  "location": "Chennai",
-  "url": "https://www.amazon.jobs/jobs/10443572/data-scientist-i-m-intern?cmpid=SPLICX0248M&ss=paid",
-  "posted": "2026-11-24",
-  "source": "GitHub feed (akshat)",
-  "id": "amazon-data-scientist-i-6m-intern-ats-amazon-ind-10443572"
- },
- {
-  "company": "Amazon",
   "title": "SDE I Intern",
   "location": "Pune/Pimpri-Chinchwad Area",
   "url": "https://www.amazon.jobs/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition?cmpid=SPLICX0248M&ss=paid",
@@ -144,24 +135,6 @@
   "id": "cast-full-stack-intern-4498523641"
  },
  {
-  "company": "CGI",
-  "title": "AI & ML Intern",
-  "location": "Bengaluru",
-  "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?clid=21001&page=jobdetails&jobid=J1126-2044&BRID=1351788&SBDID=943&lang=1",
-  "posted": "2026-11-24",
-  "source": "GitHub feed (akshat)",
-  "id": "cgi-graduate-trainee-ai-and-ml-technologies-4494162671"
- },
- {
-  "company": "Cadence",
-  "title": "Intern-CST",
-  "location": "Bengaluru",
-  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629?source=interndoor",
-  "posted": "2026-12-07",
-  "source": "GitHub feed (akshat)",
-  "id": "cadence-intern-cst-4498428281"
- },
- {
   "company": "Certinal",
   "title": "Quality Control Intern",
   "location": "Bengaluru · On-site",
@@ -169,15 +142,6 @@
   "posted": "2026-11-26",
   "source": "GitHub feed (akshat)",
   "id": "certinal-quality-control-intern-software-testing-4495203157"
- },
- {
-  "company": "Cigna",
-  "title": "HIH - Co-Op/Intern (Non-US Only)",
-  "location": "Hyderabad, India",
-  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015536",
-  "posted": "2026-12-24",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015536"
  },
  {
   "company": "CloudSEK",
@@ -316,6 +280,15 @@
  },
  {
   "company": "ETS",
+  "title": "Advanced Analytics Intern",
+  "location": "Gurugram · On-site",
+  "url": "https://etscareers-global.submit4jobs.com/",
+  "posted": "2026-12-24",
+  "source": "GitHub feed (akshat)",
+  "id": "ets-internship-advanced-analytics-4506175123"
+ },
+ {
+  "company": "ETS",
   "title": "Data Analytics Internship",
   "location": "Gurugram · Hybrid",
   "url": "https://etscareers-global.submit4jobs.com/",
@@ -396,15 +369,6 @@
   "id": "equifax-trainee-data-scientist-4496913562"
  },
  {
-  "company": "Forge Software Technologies Pvt Ltd",
-  "title": "Quality Assurance Intern",
-  "location": "Hyderabad · On-site",
-  "url": "https://www.linkedin.com/jobs/view/4493008379/",
-  "posted": "2026-11-24",
-  "source": "GitHub feed (akshat)",
-  "id": "forge-software-technologies-pvt-ltd-quality-assurance-tester-intern-4493008379"
- },
- {
   "company": "Fujitsu",
   "title": "PhD Research Intern",
   "location": "Bangalore Rural · On-site",
@@ -461,8 +425,8 @@
  {
   "company": "GE Vernova",
   "title": "Technical Application Engineering Intern",
-  "location": "Pallavaram (India)",
-  "url": "https://careers.gevernova.com/intern-technical-application-engineering/job/R5034253",
+  "location": "India",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Pallavaram/Intern--Technical-Application-Engineering_R5034253-1",
   "posted": "2026-12-23",
   "source": "GitHub feed (akshat)",
   "id": "ge-vernova-intern-technical-application-engineering-4504910438"
@@ -538,15 +502,6 @@
   "posted": "2026-12-15",
   "source": "GitHub feed (akshat)",
   "id": "harman-india-dsp-embedded-intern-4500744897"
- },
- {
-  "company": "HARMAN India",
-  "title": "Embedded - Intern",
-  "location": "Bengaluru · Hybrid",
-  "url": "https://jobsearch.harman.com/careers/searchjobs/R-57493-2026?source=interndoor",
-  "posted": "2026-11-24",
-  "source": "GitHub feed (akshat)",
-  "id": "harman-india-embedded-intern-4492699807"
  },
  {
   "company": "HARMAN India",
@@ -631,15 +586,6 @@
  },
  {
   "company": "Honeywell",
-  "title": "AI Intern",
-  "location": "Pune · On-site",
-  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/164588",
-  "posted": "2026-12-23",
-  "source": "GitHub feed (akshat)",
-  "id": "honeywell-technologies-intern-bachelors-ai-4484050988"
- },
- {
-  "company": "Honeywell",
   "title": "Intern (Bachelor's)",
   "location": "Bengaluru, Karnataka, India",
   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545",
@@ -704,18 +650,18 @@
  {
   "company": "Johnson Controls",
   "title": "IT Intern",
-  "location": "Pune-Maharashtra-India",
-  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370",
-  "posted": "2026-11-30",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370"
+  "location": "Bengaluru · On-site",
+  "url": "https://click.appcast.io/t/fdq8Py1M7CtKDz9ueWpQCYyhBe2IWXZRBqyPAzJ-fH0yyAeXSFM6M-LsiFUgZZ9V?source=interndoor",
+  "posted": "2026-12-23",
+  "source": "GitHub feed (akshat)",
+  "id": "johnson-controls-it-intern-4493848501"
  },
  {
   "company": "Johnson Controls",
   "title": "Intern",
   "location": "Pune/Pimpri-Chinchwad Area · On-site",
-  "url": "https://click.appcast.io/t/hoedJJdj-tiSgyRmzSkmy4BUHmZxVnQ8I8g43DsNoULYHu31JRLUKHimfhyTZ-NQ?source=interndoor",
-  "posted": "2026-12-23",
+  "url": "https://click.appcast.io/t/uSnXTAI2VEgn0Zga5jqBaX3HI2H3xS42EA0P7lKvDaURl2JwdseW2TAmFPbk_RgA?source=interndoor",
+  "posted": "2026-12-24",
   "source": "GitHub feed (akshat)",
   "id": "johnson-controls-intern-4503558214"
  },
@@ -995,8 +941,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1004,8 +950,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1033,15 +979,6 @@
   "posted": "2026-08-24",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://minfy.keka.com/careers/jobdetails/157984"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "AI Native Experience Design Intern",
-  "location": "Bangalore, India (ZIN114)",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
-  "posted": "2026-12-21",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
  },
  {
   "company": "Motorola Solutions",
@@ -1281,10 +1218,10 @@
   "company": "Rubrik",
   "title": "Product Management Intern",
   "location": "Bangalore",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-  "posted": "2026-12-14",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+  "posted": "2026-12-24",
   "source": "Greenhouse",
-  "id": "8345283"
+  "id": "8506024"
  },
  {
   "company": "Rubrik",
@@ -1341,13 +1278,31 @@
   "id": "sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004"
  },
  {
-  "company": "Spiralogics, Inc.",
-  "title": "Software Quality Assurance Intern",
-  "location": "India",
-  "url": "https://www.linkedin.com/jobs/view/4494314418/",
-  "posted": "2026-11-24",
+  "company": "Silicon Labs",
+  "title": "Design Validation Intern",
+  "location": "Hyderabad · On-site",
+  "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconlabsCareers/job/Hyderabad/Intern---Design-Validation_21179-1",
+  "posted": "2026-12-24",
   "source": "GitHub feed (akshat)",
-  "id": "spiralogics-inc-software-quality-assurance-intern-4494314418"
+  "id": "silicon-labs-intern-design-validation-4503899709"
+ },
+ {
+  "company": "Silicon Labs",
+  "title": "IC Design Intern",
+  "location": "Hyderabad · On-site",
+  "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconlabsCareers/job/Hyderabad/Intern---IC-Design_21132-1",
+  "posted": "2026-12-24",
+  "source": "GitHub feed (akshat)",
+  "id": "silicon-labs-intern-ic-design-ats-workday-silabs-wd1-siliconlabscareers-20955"
+ },
+ {
+  "company": "Silicon Labs",
+  "title": "SQA Intern",
+  "location": "Hyderabad · On-site",
+  "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconlabsCareers/job/Hyderabad/Intern---SQA_21145-1",
+  "posted": "2026-12-24",
+  "source": "GitHub feed (akshat)",
+  "id": "silicon-labs-intern-sqa-4495441259"
  },
  {
   "company": "Stryker",
@@ -1497,7 +1452,7 @@
   "company": "Visa",
   "title": "Software Engineer Intern",
   "location": "IN - Bengaluru · Hybrid",
-  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084514W",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084526W",
   "posted": "2026-10-06",
   "source": "GitHub feed (akshat)",
   "id": "visa-sw-engineer-intern-ats-workday-visa-wd5-visa-talent-portal-ref084029w"
@@ -1519,6 +1474,15 @@
   "posted": "2026-12-14",
   "source": "GitHub feed (akshat)",
   "id": "volody-qa-intern-mumbai-based-only-4500978614"
+ },
+ {
+  "company": "Volvo Group",
+  "title": "SDE Intern",
+  "location": "Hoskote (India)",
+  "url": "https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1382296655/?feedId=361555",
+  "posted": "2026-12-24",
+  "source": "GitHub feed (akshat)",
+  "id": "volvo-group-graduate-apprentice-trainee-4506150166"
  },
  {
   "company": "Walmart Global Tech",
