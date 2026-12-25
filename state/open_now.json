@@ -81,15 +81,6 @@
   "id": "arthrex-india-data-engineer-intern-4495014878"
  },
  {
-  "company": "Avendus",
-  "title": "Technology Intern",
-  "location": "Mumbai Metropolitan Region · On-site",
-  "url": "https://avendus.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b0fa4531400f?job_portal_name=a65c9f1d570c0d",
-  "posted": "2026-12-02",
-  "source": "GitHub feed (akshat)",
-  "id": "avendus-technology-intern-4497296077"
- },
- {
   "company": "Baker Tilly US",
   "title": "IT Asset Management Intern",
   "location": "Bengaluru East",
@@ -559,15 +550,6 @@
  },
  {
   "company": "Hewlett Packard Enterprise",
-  "title": "External Intern",
-  "location": "Bengaluru, Karnātaka, India",
-  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3",
-  "posted": "2026-11-18",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3"
- },
- {
-  "company": "Hewlett Packard Enterprise",
   "title": "Intern",
   "location": "Bengaluru, Karnātaka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844",
@@ -613,10 +595,10 @@
  },
  {
   "company": "Instawork",
-  "title": "Hardware Intern Robotics AI",
+  "title": "Hardware Intern",
   "location": "Bengaluru · On-site",
-  "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
-  "posted": "2026-08-27",
+  "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006?gh_src=gvj7sfwj6us",
+  "posted": "2026-09-09",
   "source": "GitHub feed (akshat)",
   "id": "instawork-hardware-intern-robotics-and-ai-4456198009"
  },
@@ -648,6 +630,15 @@
   "id": "isourse-business-analytics-internship-in-dwarka-4487090182"
  },
  {
+  "company": "JLL",
+  "title": "AI Automation Intern",
+  "location": "Gurugram · On-site",
+  "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
+  "posted": "2026-12-25",
+  "source": "GitHub feed (akshat)",
+  "id": "jll-intern-tech-and-ai-automation-ats-workday-jll-wd1-jllcareers-req557251"
+ },
+ {
   "company": "Johnson Controls",
   "title": "IT Intern",
   "location": "Bengaluru · On-site",
@@ -655,15 +646,6 @@
   "posted": "2026-12-23",
   "source": "GitHub feed (akshat)",
   "id": "johnson-controls-it-intern-4493848501"
- },
- {
-  "company": "Johnson Controls",
-  "title": "Intern",
-  "location": "Pune/Pimpri-Chinchwad Area · On-site",
-  "url": "https://click.appcast.io/t/uSnXTAI2VEgn0Zga5jqBaX3HI2H3xS42EA0P7lKvDaURl2JwdseW2TAmFPbk_RgA?source=interndoor",
-  "posted": "2026-12-24",
-  "source": "GitHub feed (akshat)",
-  "id": "johnson-controls-intern-4503558214"
  },
  {
   "company": "Johnson Controls",
@@ -681,7 +663,7 @@
   "url": "https://click.appcast.io/t/zOmJacDPOnzamH4x70iK3Isr9sqyQz-DwnnFT9Hso0i-qQnGnPH-49nog6DjTqt0?source=interndoor",
   "posted": "2026-12-23",
   "source": "GitHub feed (akshat)",
-  "id": "johnson-controls-sde-intern-4503558214"
+  "id": "johnson-controls-intern-4503558214"
  },
  {
   "company": "JungleWorks",
@@ -810,15 +792,6 @@
   "id": "lexsi-labs-ai-research-internship-4479199838"
  },
  {
-  "company": "Magna International",
-  "title": "IT Infrastructure Intern",
-  "location": "Bengaluru · On-site",
-  "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228?source=interndoor",
-  "posted": "2026-12-15",
-  "source": "GitHub feed (akshat)",
-  "id": "magna-international-intern-it-infrastructure-and-engineering-4502632080"
- },
- {
   "company": "Marbles Health",
   "title": "Embedded Systems R&D Intern",
   "location": "Gurugram",
@@ -941,8 +914,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -950,8 +923,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -961,15 +934,6 @@
   "posted": "2026-11-23",
   "source": "GitHub feed (akshat)",
   "id": "microsoft-software-engineer-apprenticeship-ats-microsoft-india-1970393557022190"
- },
- {
-  "company": "Milliman India",
-  "title": "Healthcare Data Analyst Intern",
-  "location": "Gurgaon · On-site",
-  "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=cfd542df-dc70-416e-be0c-5bf9eb977d0d&source=interndoor",
-  "posted": "2026-11-20",
-  "source": "GitHub feed (akshat)",
-  "id": "milliman-india-healthcare-data-analyst-intern-4491604625"
  },
  {
   "company": "Minfy",
@@ -1166,8 +1130,8 @@
   "location": "Bangalore, India, Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719784824",
   "posted": "2026-09-09",
-  "source": "Eightfold",
-  "id": "446719784824"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719784824"
  },
  {
   "company": "Qualcomm",
@@ -1175,8 +1139,8 @@
   "location": "Hyderabad, Telangāna, India",
   "url": "https://careers.qualcomm.com/careers/job/446719785836",
   "posted": "2026-12-10",
-  "source": "Eightfold",
-  "id": "446719785836"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://careers.qualcomm.com/careers/job/446719785836"
  },
  {
   "company": "Qualcomm",
@@ -1276,24 +1240,6 @@
   "posted": "2026-12-04",
   "source": "GitHub feed (akshat)",
   "id": "sambanova-systems-cloud-platform-engineer-intern-india-ats-greenhouse-sambanovasystems-6271382004"
- },
- {
-  "company": "Silicon Labs",
-  "title": "Design Validation Intern",
-  "location": "Hyderabad · On-site",
-  "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconlabsCareers/job/Hyderabad/Intern---Design-Validation_21179-1",
-  "posted": "2026-12-24",
-  "source": "GitHub feed (akshat)",
-  "id": "silicon-labs-intern-design-validation-4503899709"
- },
- {
-  "company": "Silicon Labs",
-  "title": "IC Design Intern",
-  "location": "Hyderabad · On-site",
-  "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconlabsCareers/job/Hyderabad/Intern---IC-Design_21132-1",
-  "posted": "2026-12-24",
-  "source": "GitHub feed (akshat)",
-  "id": "silicon-labs-intern-ic-design-ats-workday-silabs-wd1-siliconlabscareers-20955"
  },
  {
   "company": "Silicon Labs",
@@ -1402,15 +1348,6 @@
   "posted": "2026-12-03",
   "source": "GitHub feed (akshat)",
   "id": "tracelink-qa-intern-4495455509"
- },
- {
-  "company": "Truemeds",
-  "title": "Security Engineer Intern",
-  "location": "Mumbai · On-site",
-  "url": "https://hikara.ai/J1g8HU3a",
-  "posted": "2026-11-04",
-  "source": "GitHub feed (akshat)",
-  "id": "truemeds-security-engineer-intern-4485080115"
  },
  {
   "company": "UNMANND",
@@ -1537,14 +1474,5 @@
   "posted": "2026-11-30",
   "source": "GitHub feed (akshat)",
   "id": "zypp-electric-search-engine-optimization-intern-4495964757"
- },
- {
-  "company": "eSec Forte® Technologies",
-  "title": "IAM Intern",
-  "location": "Gurugram · On-site",
-  "url": "https://www.linkedin.com/jobs/view/4504431444/",
-  "posted": "2026-12-22",
-  "source": "GitHub feed (akshat)",
-  "id": "esec-forte-technologies-intern-iam-4504431444"
  }
 ]
