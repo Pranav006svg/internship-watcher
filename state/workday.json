@@ -1,5 +1,5 @@
 {
- "cursor": 16,
+ "cursor": 17,
  "facets": {
   "Adobe": {
    "checked": "2026-12-20",
@@ -158,6 +158,14 @@
   "Red Hat": {
    "checked": "2026-12-21",
    "facets": {}
+  },
+  "Rolls-Royce": {
+   "checked": "2026-12-25",
+   "facets": {
+    "Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
   },
   "Salesforce": {
    "checked": "2026-12-20",
