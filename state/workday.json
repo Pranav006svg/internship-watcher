@@ -175,6 +175,14 @@
     ]
    }
   },
+  "Samsung": {
+   "checked": "2026-12-27",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   }
+  },
   "Target": {
    "checked": "2026-12-20",
    "facets": {
