@@ -1,432 +1,432 @@
 {
- "checked": "2026-12-28 02:53 IST",
+ "checked": "2026-12-28 07:08 IST",
  "sources": {
   "amazon": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 103,
-   "secs": 1.1
+   "secs": 1.5
   },
   "ashby:Atlan": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 6,
    "secs": 0.1
   },
   "ashby:Composio": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 18,
    "secs": 0.1
   },
   "ashby:Notion": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 174,
-   "secs": 0.1
+   "secs": 0.2
   },
   "ashby:OpenAI": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 877,
    "secs": 0.2
   },
   "ashby:Perplexity": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 153,
    "secs": 0.1
   },
   "ashby:Plaid": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 126,
-   "secs": 0.1
+   "secs": 0.2
   },
   "ashby:Sarvam AI": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 47,
    "secs": 0.1
   },
   "atlassian": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 201,
    "secs": 0.4
   },
   "eightfold:Microsoft": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 4,
-   "secs": 0.5
+   "secs": 0.4
   },
   "eightfold:Qualcomm": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 3,
-   "secs": 0.4
+   "secs": 0.5
   },
   "feed:akshat": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 186,
-   "secs": 0.1
+   "secs": 0.2
   },
   "feed:sarthzk": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
-   "postings": 161,
-   "secs": 0.1
+   "postings": 159,
+   "secs": 0.2
   },
   "google": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 3,
    "secs": 0.5
   },
   "greenhouse:Airbnb": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 198,
    "secs": 0.2
   },
   "greenhouse:CloudSEK": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 17,
    "secs": 0.1
   },
   "greenhouse:Cloudflare": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 540,
    "secs": 0.2
   },
   "greenhouse:Coinbase": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 214,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:Databricks": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 716,
    "secs": 0.2
   },
   "greenhouse:Datadog": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 375,
    "secs": 0.2
   },
   "greenhouse:Druva": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 17,
    "secs": 0.1
   },
   "greenhouse:Enterpret": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 16,
    "secs": 0.1
   },
   "greenhouse:Fivetran": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 170,
    "secs": 0.1
   },
   "greenhouse:GitLab": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 246,
    "secs": 0.1
   },
   "greenhouse:Glean": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 111,
    "secs": 0.1
   },
   "greenhouse:Graviton": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 18,
    "secs": 0.1
   },
   "greenhouse:Groww": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 8,
    "secs": 0.1
   },
   "greenhouse:HackerRank": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 30,
    "secs": 0.1
   },
   "greenhouse:Harness": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 60,
    "secs": 0.1
   },
   "greenhouse:IMC": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 141,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:InMobi": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 55,
    "secs": 0.1
   },
   "greenhouse:MongoDB": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 441,
    "secs": 0.2
   },
   "greenhouse:Okta": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
-   "postings": 313,
+   "postings": 312,
    "secs": 0.2
   },
   "greenhouse:Optiver": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 131,
    "secs": 0.1
   },
   "greenhouse:Pure Storage": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 456,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:Razorpay": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 19,
    "secs": 0.1
   },
   "greenhouse:Rubrik": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 234,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:SambaNova": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 98,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:Samsara": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
-   "postings": 321,
+   "postings": 319,
    "secs": 0.1
   },
   "greenhouse:Stripe": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 722,
    "secs": 0.2
   },
   "greenhouse:Tower Research": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 89,
    "secs": 0.1
   },
   "greenhouse:Twilio": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 111,
    "secs": 0.1
   },
   "greenhouse:Zscaler": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 319,
    "secs": 0.1
   },
   "lever:CRED": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 15,
-   "secs": 0.6
+   "secs": 0.4
   },
   "lever:FamPay": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 9,
-   "secs": 0.7
+   "secs": 0.5
   },
   "lever:Meesho": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 63,
-   "secs": 0.9
+   "secs": 0.7
   },
   "lever:Mindtickle": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 17,
-   "secs": 1.1
+   "secs": 0.6
   },
   "lever:Palantir": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 315,
-   "secs": 1.1
+   "secs": 0.8
   },
   "lever:Paytm": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 187,
-   "secs": 2.1
+   "secs": 0.8
   },
   "lever:Zeta": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 31,
-   "secs": 0.9
+   "secs": 0.8
   },
   "oracle:American Express": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 27,
-   "secs": 1.0
+   "secs": 0.9
   },
   "oracle:Dell": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 18,
    "secs": 0.8
   },
   "oracle:JPMorgan Chase": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": "HTTP 302",
    "ok": false,
    "postings": 0,
    "secs": 0.3
   },
   "oracle:Oracle": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 113,
-   "secs": 2.7
+   "secs": 2.8
   },
   "oracle:Uber": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 13,
-   "secs": 0.7
+   "secs": 0.8
   },
   "smartrecruiters:Bosch": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 564,
-   "secs": 1.6
+   "secs": 2.2
   },
   "smartrecruiters:Cars24": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 1,
    "secs": 0.3
   },
   "smartrecruiters:Freshworks": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 26,
-   "secs": 0.2
+   "secs": 0.3
   },
   "smartrecruiters:Swiggy": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 121,
-   "secs": 0.6
+   "secs": 0.7
   },
   "smartrecruiters:Ubisoft": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 6,
    "secs": 0.2
   },
   "smartrecruiters:Western Digital": {
-   "checked": "2026-12-28 02:53 IST",
+   "checked": "2026-12-28 07:08 IST",
    "error": null,
    "ok": true,
    "postings": 7,
-   "secs": 0.2
+   "secs": 0.4
   },
   "workday:Adobe": {
    "checked": "2026-12-20 20:42 IST",
