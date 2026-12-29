@@ -39,7 +39,7 @@
     "Deutsche Bank": ["db.wd3.myworkdayjobs.com", "db", "DBWebsite"],
     "Barclays": ["barclays.wd3.myworkdayjobs.com", "barclays", "External_Career_Site_Barclays"],
     "GE Vernova": ["gevernova.wd5.myworkdayjobs.com", "gevernova", "Vernova_ExternalSite"],
-    "Rolls-Royce": ["rollsroyce.wd3.myworkdayjobs.com", "rollsroyce", "professional"],
+    "Rolls-Royce": ["rollsroyce.wd3.myworkdayjobs.com", "rollsroyce", "Intern_Graduate"],
     "Samsung": ["sec.wd3.myworkdayjobs.com", "sec", "Samsung_Careers"],
     "Broadcom": ["broadcom.wd1.myworkdayjobs.com", "broadcom", "External_Career"],
     "Micron": ["micron.wd1.myworkdayjobs.com", "micron", "External"],
@@ -59,7 +59,7 @@
     "Postman": ["postman.wd108.myworkdayjobs.com", "postman", "careers"],
     "Sprinklr": ["sprinklr.wd1.myworkdayjobs.com", "sprinklr", "careers"],
     "Uniphore": ["uniphore.wd503.myworkdayjobs.com", "uniphore", "uniphore"],
-    "Visa": ["visa.wd5.myworkdayjobs.com", "visa", "Visa"]
+    "Visa": ["visa.wd5.myworkdayjobs.com", "visa", "Visa_Talent_Portal"]
   },
   "oracle": {
     "American Express": ["egug.fa.us2.oraclecloud.com", "CX_1"],
