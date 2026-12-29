@@ -1,0 +1,729 @@
+{
+ "boards": {
+  "Adobe": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "Adobe",
+     "id": "/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016",
+     "location": "Bangalore",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "2027 Intern - Research PhD Intern",
+     "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016"
+    }
+   ]
+  },
+  "Analog Devices": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 8,
+   "postings": []
+  },
+  "Autodesk": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 1,
+   "postings": []
+  },
+  "Barclays": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Broadcom": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 15,
+   "postings": []
+  },
+  "Cadence": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Citi": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Cohesity": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 5,
+   "postings": []
+  },
+  "Comcast": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 7,
+   "postings": []
+  },
+  "Deutsche Bank": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "Deutsche Bank",
+     "id": "/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916",
+     "location": "2 Locations (India)",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "CFO Intern",
+     "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916"
+    }
+   ]
+  },
+  "GE Vernova": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "GE Vernova",
+     "id": "/job/Bengaluru/Intern_R5050740",
+     "location": "Bengaluru",
+     "posted": "Posted 3 D",
+     "source": "Workday",
+     "title": "Intern",
+     "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
+    }
+   ]
+  },
+  "HP": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "HP",
+     "id": "/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1",
+     "location": "Bengaluru, Karnataka, India",
+     "posted": "Posted 7 D",
+     "source": "Workday",
+     "title": "College Intern",
+     "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
+    }
+   ]
+  },
+  "Intel": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 14,
+   "postings": []
+  },
+  "Marvell": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 13,
+   "postings": [
+    {
+     "company": "Marvell",
+     "id": "/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
+     "location": "Hyderabad",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Research Intern, Physical AI and Robotics Systems (PhD)",
+     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
+    },
+    {
+     "company": "Marvell",
+     "id": "/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254",
+     "location": "Hyderabad",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Research Intern (PhD), FPGA & Silicon Prototyping",
+     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254"
+    },
+    {
+     "company": "Marvell",
+     "id": "/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
+     "location": "Hyderabad",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Research Intern (PhD), Autonomous Infrastructure and Telemetry",
+     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
+    },
+    {
+     "company": "Marvell",
+     "id": "/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
+     "location": "Hyderabad",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Research Intern (PhD), Storage Systems for AI",
+     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
+    },
+    {
+     "company": "Marvell",
+     "id": "/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
+     "location": "Hyderabad",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Research Intern (PhD), AI-Scale Protocols & Simulation",
+     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
+    }
+   ]
+  },
+  "Mastercard": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Micron": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "Micron",
+     "id": "/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
+     "location": "Sanand - 303A - AT/SSD/MOD, India",
+     "posted": "Posted 8 D",
+     "source": "Workday",
+     "title": "Automation Intern/Engineer",
+     "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+    }
+   ]
+  },
+  "Morgan Stanley": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Motorola Solutions": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 9,
+   "postings": []
+  },
+  "Nasdaq": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 1,
+   "postings": []
+  },
+  "Nvidia": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "Nvidia",
+     "id": "/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
+     "location": "India, Bengaluru",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
+     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
+    }
+   ]
+  },
+  "PayPal": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "PayPal",
+     "id": "/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+     "location": "Chennai, Tamil Nadu, India",
+     "posted": "Posted 14 ",
+     "source": "Workday",
+     "title": "Data Science Intern",
+     "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
+    },
+    {
+     "company": "PayPal",
+     "id": "/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
+     "location": "Bangalore, Karnataka, India",
+     "posted": "Posted 7 D",
+     "source": "Workday",
+     "title": "Cyber Security Engineer – Intern",
+     "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912"
+    },
+    {
+     "company": "PayPal",
+     "id": "/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
+     "location": "2 Locations (India)",
+     "posted": "Posted 7 D",
+     "source": "Workday",
+     "title": "Machine Learning, AI Intern",
+     "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940"
+    }
+   ]
+  },
+  "Postman": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 8,
+   "postings": []
+  },
+  "Proofpoint": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 2,
+   "postings": [
+    {
+     "company": "Proofpoint",
+     "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
+     "location": "Hyderabad, India",
+     "posted": "Posted 26 ",
+     "source": "Workday",
+     "title": "AI Research Intern",
+     "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
+    }
+   ]
+  },
+  "Red Hat": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Rolls-Royce": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 19,
+   "postings": []
+  },
+  "Salesforce": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Samsung": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 1,
+   "postings": []
+  },
+  "Sprinklr": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 11,
+   "postings": []
+  },
+  "State Street": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Target": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Uniphore": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 1,
+   "postings": []
+  },
+  "Valeo": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "Valeo",
+     "id": "/job/Chennai/Intern---AI_REQ2025061319",
+     "location": "Chennai",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Intern - AI",
+     "url": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319"
+    },
+    {
+     "company": "Valeo",
+     "id": "/job/Chennai/Intern---System-Contributor_REQ2024048083",
+     "location": "Chennai",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "Intern - System Contributor",
+     "url": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083"
+    }
+   ]
+  },
+  "Visa": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Walmart Global Tech": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": [
+    {
+     "company": "Walmart Global Tech",
+     "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
+     "location": "IN KA BANGALORE Home Office Building 10",
+     "posted": "Posted 30+",
+     "source": "Workday",
+     "title": "(IND) Grad Intern - No Work Experience",
+     "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+    }
+   ]
+  },
+  "Warner Bros. Discovery": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Wells Fargo": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 20,
+   "postings": []
+  },
+  "Workday": {
+   "checked": "2026-12-29 13:33 IST",
+   "found": 9,
+   "postings": []
+  }
+ },
+ "checked": "2026-12-29 13:33 IST",
+ "cursor": 0,
+ "facets": {
+  "Adobe": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "adobe.wd5.myworkdayjobs.com/external_experienced"
+  },
+  "Analog Devices": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "analogdevices.wd1.myworkdayjobs.com/External"
+  },
+  "Autodesk": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "autodesk.wd1.myworkdayjobs.com/Ext"
+  },
+  "Barclays": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "1110a9ca6540100196e1f0c315e90000",
+     "112c0542820110016378a0a3e68d0000",
+     "112c05428201100163788a5627320000",
+     "253dfca5ccfc10016b1361f46cfe0000",
+     "1ab48a98eb7c1001634cf23b210c0000",
+     "b8f75d1cb9781000cd91027a85e30000",
+     "1ab48a98eb7c100163423aff71b80000",
+     "112c0542820110016377af553b050000",
+     "112c0542820110016377c02c6ef00000",
+     "112c05428201100163763bd6ad400000"
+    ]
+   },
+   "site": "barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays"
+  },
+  "Broadcom": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "2a204116f85f01189cd964af936b70fb",
+     "877d747df71910021363ea290d900000",
+     "2d466ab4e6e0013cf503069082349dd2"
+    ]
+   },
+   "site": "broadcom.wd1.myworkdayjobs.com/External_Career"
+  },
+  "Cadence": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "cadence.wd1.myworkdayjobs.com/External_Careers"
+  },
+  "Citi": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Country_and_Jurisdiction": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "citi.wd5.myworkdayjobs.com/2"
+  },
+  "Cohesity": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "cohesity.wd5.myworkdayjobs.com/Cohesity_Careers"
+  },
+  "Comcast": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "38d640cf23a801a77c75bc4e7e27460c"
+    ]
+   },
+   "site": "comcast.wd115.myworkdayjobs.com/Comcast_Careers"
+  },
+  "Deutsche Bank": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "db.wd3.myworkdayjobs.com/DBWebsite"
+  },
+  "GE Vernova": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "864337d87169100160cd537047ea0000",
+     "4bbb63dfb11f10016153612c2ede0000",
+     "4bbb63dfb11f10016163533952a90000",
+     "4bbb63dfb11f1001617002f4eab10000",
+     "4bbb63dfb11f10016152765fd1960000",
+     "4bbb63dfb11f1001616b542440cc0000",
+     "4bbb63dfb11f100161687df865180000",
+     "864337d87169100160dadf1cc2120000",
+     "e22d931a9cea10010899f780cf980000",
+     "4bbb63dfb11f1001615f3bbb5b420000",
+     "4bbb63dfb11f10016169ecabe6350000",
+     "4bbb63dfb11f100161668b0884700000",
+     "4bbb63dfb11f10016161ed48ee6c0000",
+     "4bbb63dfb11f1001615d6f9864c90000",
+     "4bbb63dfb11f1001616db753eb120000",
+     "4bbb63dfb11f1001615287d298720000"
+    ]
+   },
+   "site": "gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
+  },
+  "HP": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "hp.wd5.myworkdayjobs.com/ExternalCareerSite"
+  },
+  "Intel": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "1e4a4eb3adf101f44070f976bf8184cf",
+     "fabab36f05f51000ba74e9448dc20000"
+    ]
+   },
+   "site": "intel.wd1.myworkdayjobs.com/External"
+  },
+  "Marvell": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "marvell.wd1.myworkdayjobs.com/MarvellCareers"
+  },
+  "Mastercard": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "8eab563831bf10acb97b7fba5feff76e",
+     "8eab563831bf10acbc722e4859721571"
+    ]
+   },
+   "site": "mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+  },
+  "Micron": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "7797c68d45371000f1413adec9aa0000",
+     "bff7a31dbdd301629be4a1b46401e408",
+     "bff7a31dbdd301f4102c28b56401600a",
+     "bff7a31dbdd30184310850b464010808",
+     "2caad8548f761001335d2c9d04e60000",
+     "67142bd46d6d100141f9cff3fe940000",
+     "7797c68d45371000f16c9d425bcc0000"
+    ]
+   },
+   "site": "micron.wd1.myworkdayjobs.com/External"
+  },
+  "Morgan Stanley": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "ms.wd5.myworkdayjobs.com/External"
+  },
+  "Motorola Solutions": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "motorolasolutions.wd5.myworkdayjobs.com/Careers"
+  },
+  "Nasdaq": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "nasdaq.wd1.myworkdayjobs.com/Global_External_Site"
+  },
+  "Nvidia": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationHierarchy1": [
+     "2fcb99c455831013ea52b82135ba3266"
+    ]
+   },
+   "site": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  },
+  "PayPal": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "bcdc9518960a0115db738aaa2d241899",
+     "bcdc9518960a01a46ac477aa2d240c99",
+     "2466b7fa189410011000e024ac270000",
+     "bcdc9518960a017b72a683aa2d241499",
+     "2466b7fa189410011041835447d70000"
+    ]
+   },
+   "site": "paypal.wd1.myworkdayjobs.com/jobs"
+  },
+  "Postman": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "7760d87eb31d1000b5b6a68f8e750000"
+    ]
+   },
+   "site": "postman.wd108.myworkdayjobs.com/careers"
+  },
+  "Proofpoint": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "proofpoint.wd5.myworkdayjobs.com/ProofpointCareers"
+  },
+  "Red Hat": {
+   "checked": "2026-12-29",
+   "facets": {},
+   "site": "redhat.wd5.myworkdayjobs.com/Jobs"
+  },
+  "Rolls-Royce": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "rollsroyce.wd3.myworkdayjobs.com/professional"
+  },
+  "Salesforce": {
+   "checked": "2026-12-29",
+   "facets": {
+    "CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+  },
+  "Samsung": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "sec.wd3.myworkdayjobs.com/Samsung_Careers"
+  },
+  "Sprinklr": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "sprinklr.wd1.myworkdayjobs.com/careers"
+  },
+  "State Street": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "statestreet.wd1.myworkdayjobs.com/Global"
+  },
+  "Target": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "target.wd5.myworkdayjobs.com/targetcareers"
+  },
+  "Uniphore": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "a9915d38cb07100cb34d01e7ecbe0000"
+    ]
+   },
+   "site": "uniphore.wd503.myworkdayjobs.com/uniphore"
+  },
+  "Valeo": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "valeo.wd3.myworkdayjobs.com/valeo_jobs"
+  },
+  "Visa": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "visa.wd5.myworkdayjobs.com/Visa"
+  },
+  "Walmart Global Tech": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "walmart.wd504.myworkdayjobs.com/WalmartExternal"
+  },
+  "Warner Bros. Discovery": {
+   "checked": "2026-12-29",
+   "facets": {},
+   "site": "warnerbros.wd5.myworkdayjobs.com/global"
+  },
+  "Wells Fargo": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "wf.wd1.myworkdayjobs.com/WellsFargoJobs"
+  },
+  "Workday": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "workday.wd5.myworkdayjobs.com/Workday"
+  }
+ }
+}
