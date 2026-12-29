@@ -178,12 +178,13 @@ def workday(company, host, tenant, site):
         return workday_call(url, {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": "intern"})
 
     cached = WORKDAY_FACETS.get(company) or {}
-    fresh = cached.get("checked", "") >= (datetime.now(IST) - timedelta(days=14)).strftime("%Y-%m-%d")
+    # a filter found on another site is ignored by Workday, which then returns jobs worldwide: only reuse it for the same site
+    fresh = cached.get("site") == f"{host}/{site}" and cached.get("checked", "") >= (datetime.now(IST) - timedelta(days=14)).strftime("%Y-%m-%d")
     india, first = (cached.get("facets") or {}) if fresh else {}, None
     if not india:
         first = page(0, {})
         india = workday_india_facets(first.get("facets") or [])
-        WORKDAY_FACETS[company] = {"facets": india, "checked": today}
+        WORKDAY_FACETS[company] = {"facets": india, "checked": today, "site": f"{host}/{site}"}
     out, seen = [], set()
 
     def add(posts, in_india):
