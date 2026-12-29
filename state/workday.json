@@ -1,5 +1,5 @@
 {
- "cursor": 17,
+ "cursor": 27,
  "facets": {
   "Adobe": {
    "checked": "2026-12-20",
@@ -8,6 +8,24 @@
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    }
+  },
+  "Analog Devices": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "analogdevices.wd1.myworkdayjobs.com/External"
+  },
+  "Autodesk": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "autodesk.wd1.myworkdayjobs.com/Ext"
   },
   "Barclays": {
    "checked": "2026-12-20",
@@ -26,13 +44,25 @@
     ]
    }
   },
+  "Broadcom": {
+   "checked": "2026-12-29",
+   "facets": {
+    "locations": [
+     "2a204116f85f01189cd964af936b70fb",
+     "877d747df71910021363ea290d900000",
+     "2d466ab4e6e0013cf503069082349dd2"
+    ]
+   },
+   "site": "broadcom.wd1.myworkdayjobs.com/External_Career"
+  },
   "Citi": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-29",
    "facets": {
     "Country_and_Jurisdiction": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "citi.wd5.myworkdayjobs.com/2"
   },
   "Deutsche Bank": {
    "checked": "2026-12-22",
@@ -101,7 +131,7 @@
    }
   },
   "Micron": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-29",
    "facets": {
     "locations": [
      "7797c68d45371000f1413adec9aa0000",
@@ -112,7 +142,8 @@
      "67142bd46d6d100141f9cff3fe940000",
      "7797c68d45371000f16c9d425bcc0000"
     ]
-   }
+   },
+   "site": "micron.wd1.myworkdayjobs.com/External"
   },
   "Morgan Stanley": {
    "checked": "2026-12-21",
@@ -184,12 +215,13 @@
    }
   },
   "Target": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-29",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "target.wd5.myworkdayjobs.com/targetcareers"
   },
   "Walmart Global Tech": {
    "checked": "2026-12-20",
@@ -198,6 +230,15 @@
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    }
+  },
+  "Workday": {
+   "checked": "2026-12-29",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "workday.wd5.myworkdayjobs.com/Workday"
   }
  }
 }
