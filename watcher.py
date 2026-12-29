@@ -2,7 +2,7 @@
 
 Run by GitHub Actions on a schedule (see .github/workflows/watch.yml). Writes:
   state/seen.json    - every intern posting already reported (key -> first seen time)
-  state/health.json  - which sources worked on the last run
+  state/health.json  - which sources worked on the last run, and when each last worked
   new_postings.md    - the issue body when something new was found (absent otherwise)
 Standard library only, so the workflow needs no installs.
 """
@@ -31,12 +31,17 @@ NONTECH = re.compile(
     r"mechanical|civil|chemical", re.I)
 PHD = re.compile(r"ph\.?\s?d|doctoral|\bms\b only|masters? only|\bm\.?tech\b|post.?grad", re.I)
 
-# Workday answers only a handful of requests per run from GitHub's servers before replying HTTP 429 (rate limited).
-# So Workday boards are checked one at a time in a rotating order, for a fixed time per run; the next run carries on
-# where this one stopped, and boards not reached keep their last results. See run_workday().
+# Workday refuses most requests from GitHub's servers with HTTP 429 (rate limited). So:
+#  - workday_local.py, run on a home computer, checks every Workday board and pushes state/workday_local.json;
+#  - this script uses those results, and itself tries only boards that file has not covered recently, one at a time
+#    in a rotating order. A board that is refused is passed over, so it cannot hold up the ones behind it.
+# A board nobody could check keeps its last roles; they are marked "stale" after WORKDAY_STALE_HOURS.
 WORKDAY_GAP = float(os.environ.get("WORKDAY_GAP", "0.5"))          # pause between Workday requests
 WORKDAY_SECONDS = float(os.environ.get("WORKDAY_SECONDS", "22"))   # time spent on Workday per run
-WORKDAY_STATE = {"stopped": None, "deadline": 0.0}
+WORKDAY_REFUSALS = int(os.environ.get("WORKDAY_REFUSALS", "3"))    # refusals in a row before giving up for this run
+WORKDAY_LOCAL_HOURS = 3                                            # home results younger than this need no check from here
+WORKDAY_STALE_HOURS = 48
+WORKDAY_STATE = {"stopped": None, "deadline": 0.0, "refused": 0}
 WORKDAY_FACETS = {}                                                # company -> {"facets": {...}, "checked": date}
 
 
@@ -114,36 +119,53 @@ def smartrecruiters(company, slug):
 
 
 def workday_call(url, payload):
-    """One Workday request at a time (only run_workday's thread calls this); stop for this run on 429 or when time is up."""
+    """One Workday request at a time (only run_workday calls this); stop after several refusals in a row or when time is up."""
     if WORKDAY_STATE["stopped"]:
         raise WorkdayStopped(WORKDAY_STATE["stopped"])
     if time.time() > WORKDAY_STATE["deadline"]:
         WORKDAY_STATE["stopped"] = "Workday time for this run used up"
         raise WorkdayStopped(WORKDAY_STATE["stopped"])
     try:
-        return jfetch(url, payload, tries=1)
+        d = jfetch(url, payload, tries=1)
+        WORKDAY_STATE["refused"] = 0
+        return d
     except urllib.error.HTTPError as e:
-        if e.code == 429: WORKDAY_STATE["stopped"] = "Workday rate-limited (HTTP 429)"
+        if e.code == 429:
+            WORKDAY_STATE["refused"] += 1
+            if WORKDAY_STATE["refused"] >= WORKDAY_REFUSALS:
+                WORKDAY_STATE["stopped"] = f"Workday refused {WORKDAY_REFUSALS} requests in a row (HTTP 429)"
         raise
     finally:
         time.sleep(WORKDAY_GAP)
 
 
-def run_workday(boards, cursor):
-    """Check Workday boards in order starting at `cursor` until Workday stops answering or time is up.
-    Returns (results for boards checked, cursor for the next run)."""
+def run_workday(boards, cursor, skip=(), seconds=None):
+    """Check Workday boards in order starting at `cursor`, leaving out those in `skip`.
+    Returns (results for boards tried, cursor for the next run). The cursor always moves past a refused board."""
     names = list(boards)
     if not names: return [], 0
     start = cursor % len(names)
-    order = names[start:] + names[:start]
-    WORKDAY_STATE["deadline"] = time.time() + WORKDAY_SECONDS
+    WORKDAY_STATE.update(stopped=None, refused=0, deadline=time.time() + (WORKDAY_SECONDS if seconds is None else seconds))
     results = []
-    for i, c in enumerate(order):
+    for i, c in enumerate(names[start:] + names[:start]):
+        if c in skip: continue
+        if WORKDAY_STATE["stopped"]:
+            return results, (start + i) % len(names)
         r = run_one((f"workday:{c}", workday, (c, *boards[c])))
-        if r[2] is not None and WORKDAY_STATE["stopped"]:
-            return results, (start + i) % len(names)      # cut off: start with this board next run
+        if r[2] is not None and r[2].startswith("WorkdayStopped"):
+            return results, (start + i) % len(names)      # time ran out part-way: start with this board next run
         results.append(r)
     return results, start
+
+
+def parse_ist(s):
+    try: return datetime.strptime(s, "%Y-%m-%d %H:%M IST").replace(tzinfo=IST)
+    except (TypeError, ValueError): return None
+
+
+def hours_since(s, now):
+    t = parse_ist(s)
+    return (now - t).total_seconds() / 3600 if t else float("inf")
 
 
 def workday(company, host, tenant, site):
@@ -374,12 +396,15 @@ def main():
     prev_open = load("open_now.json", [])
     wd_state = load("workday.json", {})
     WORKDAY_FACETS.update(wd_state.get("facets") or load("workday_facets.json", {}))   # older name of the facet cache
-    now = datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
+    clock = datetime.now(IST)
+    now = clock.strftime("%Y-%m-%d %H:%M IST")
 
     # Workday boards are checked one at a time in their own thread while the other boards are fetched in parallel
     wd_boards = cfg.get("workday", {})
+    local = {c: b for c, b in load("workday_local.json", {}).get("boards", {}).items() if c in wd_boards and parse_ist(b.get("checked"))}
+    covered = {c for c, b in local.items() if hours_since(b["checked"], clock) < WORKDAY_LOCAL_HOURS}
     wd_out = {}
-    wd_thread = threading.Thread(target=lambda: wd_out.update(zip(("results", "cursor"), run_workday(wd_boards, wd_state.get("cursor", 0)))))
+    wd_thread = threading.Thread(target=lambda: wd_out.update(zip(("results", "cursor"), run_workday(wd_boards, wd_state.get("cursor", 0), covered))))
     wd_thread.start()
     with ThreadPoolExecutor(max_workers=24) as ex:
         results = list(ex.map(run_one, build_jobs(cfg)))
@@ -388,13 +413,31 @@ def main():
 
     health, found = {}, []
     for name, res, err, secs in results:
-        health[name] = {"ok": err is None, "error": err, "postings": len(res), "secs": secs, "checked": now}
+        prev = prev_health.get(name) or {}
+        health[name] = {"ok": err is None, "error": err, "postings": len(res), "secs": secs, "checked": now,
+                        "last_ok": now if err is None else prev.get("last_ok") or (prev.get("checked") if prev.get("ok") else None)}
         found.extend(res)
-    # Workday boards not reached this run: keep their last status and their roles from the last check
-    waiting = [c for c in wd_boards if f"workday:{c}" not in health]
-    for c in waiting:
-        health[f"workday:{c}"] = prev_health.get(f"workday:{c}") or {"ok": None, "error": "not checked yet", "postings": 0, "secs": 0, "checked": None}
-    carried = [p for p in prev_open if p.get("source") == "Workday" and p.get("company") in waiting]
+    # Workday boards not read just now: use the home computer's results if they are newer than ours, else keep the last roles
+    carried = []
+    for c in wd_boards:
+        name = f"workday:{c}"
+        if (health.get(name) or {}).get("ok"): continue
+        prev = prev_health.get(name) or {}
+        last_ok = prev.get("last_ok") or (prev.get("checked") if prev.get("ok") else None)
+        home = local.get(c)
+        if home and hours_since(home["checked"], clock) <= hours_since(last_ok, clock):
+            rows, last_ok = home.get("postings", []), home["checked"]
+            health[name] = {"ok": True, "error": None, "postings": home.get("found", len(rows)), "secs": 0,
+                            "checked": last_ok, "last_ok": last_ok, "via": "home computer"}
+        else:
+            rows = [p for p in prev_open if p.get("source") == "Workday" and p.get("company") == c]
+            health.setdefault(name, {**(prev or {"ok": None, "error": "not checked yet", "postings": 0, "secs": 0, "checked": None}), "last_ok": last_ok})
+        stale = hours_since(last_ok, clock) > WORKDAY_STALE_HOURS
+        for p in rows:
+            p = {k: v for k, v in p.items() if k not in ("stale", "last_checked")}
+            carried.append({**p, "stale": True, "last_checked": last_ok} if stale else p)
+        if stale: health[name]["stale"] = True
+        else: health[name].pop("stale", None)
 
     kept = [p for p in found + carried if keep(p)]
     # de-duplicate the feed against company boards by company+title
@@ -409,10 +452,11 @@ def main():
         seen[key(p)] = {"first_seen": now, "company": p["company"], "title": p["title"], "url": p["url"]}
 
     ok = sum(1 for h in health.values() if h["ok"])
-    wd_done = len(wd_out["results"])
+    wd_ok = sum(1 for r in wd_out["results"] if r[2] is None)
+    wd_stale = [c for c in wd_boards if health[f"workday:{c}"].get("stale")]
     print(f"{now}: {ok}/{len(health)} sources ok, {len(found)} postings, {len(uniq)} India intern roles, {len(new)} new")
-    print(f"  Workday: {wd_done}/{len(wd_boards)} boards checked this run"
-          + (f" ({WORKDAY_STATE['stopped']}); the rest keep their last results and are checked in the next runs" if waiting else ""))
+    print(f"  Workday: {wd_ok} of {len(wd_out['results'])} boards tried here answered, {len(covered)} recently covered by the home computer, "
+          f"{len(wd_stale)} of {len(wd_boards)} stale" + (f" ({WORKDAY_STATE['stopped']})" if WORKDAY_STATE["stopped"] else ""))
     for n, h in sorted(health.items()):
         if h["ok"] is False and h.get("checked") == now: print(f"  FAILED {n}: {h['error']}")
 

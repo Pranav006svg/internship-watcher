@@ -11,6 +11,19 @@ you (and pushes to the GitHub mobile app if you have it).
 - `state/workday.json`: where the Workday rotation stopped, and each Workday board's cached India filter.
 - Run it now: Actions tab -> "Watch for new intern openings" -> Run workflow. Untick "Open an issue" for a test run.
 
-Workday answers only a few requests per run from GitHub's servers before refusing (HTTP 429), so Workday
-boards are checked a few at a time in rotation: each run spends about 20 seconds on them and the next run
-carries on where it stopped. Boards not reached keep their last results in `open_now.json`.
+- `state/workday_local.json`: Workday results pushed from the home computer.
+
+## Workday
+
+Workday refuses most requests from GitHub's servers (HTTP 429), so `workday_local.py` checks the Workday boards
+from a home computer every hour and pushes the results; the next GitHub run merges them and reports new roles.
+GitHub still tries boards the home computer hasn't covered in the last 3 hours, passing over any that refuse.
+Roles from a board nobody could check for 48 hours stay in `open_now.json` marked `"stale": true` with `last_checked`.
+
+Set it up on Windows (needs Git and Python 3), in PowerShell:
+
+    git clone https://github.com/Pranav006svg/internship-watcher "$HOME\internship-watcher"
+    powershell -ExecutionPolicy Bypass -File "$HOME\internship-watcher\setup_laptop.ps1"
+
+- Test without pushing: `python workday_local.py --no-push`
+- Log: `workday_local.log`. Remove it: `Unregister-ScheduledTask "Internship watcher - Workday"`
