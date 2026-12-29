@@ -156,10 +156,10 @@
   "company": "Cigna",
   "title": "HIH - Co-Op/Intern (Non-US Only)",
   "location": "Hyderabad, India",
-  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013777",
-  "posted": "2026-11-09",
+  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795",
+  "posted": "2026-12-29",
   "source": "GitHub feed (Sarthzk)",
-  "id": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013777"
+  "id": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795"
  },
  {
   "company": "Clinikally",
@@ -613,15 +613,6 @@
  },
  {
   "company": "Hewlett Packard Enterprise",
-  "title": "External Intern",
-  "location": "Bengaluru, Karnātaka, India",
-  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1",
-  "posted": "2026-11-19",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1"
- },
- {
-  "company": "Hewlett Packard Enterprise",
   "title": "Intern",
   "location": "Bengaluru, Karnātaka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844",
@@ -713,11 +704,11 @@
  {
   "company": "Johnson Controls",
   "title": "IT Intern",
-  "location": "Bengaluru · On-site",
-  "url": "https://click.appcast.io/t/fdq8Py1M7CtKDz9ueWpQCYyhBe2IWXZRBqyPAzJ-fH0yyAeXSFM6M-LsiFUgZZ9V?source=interndoor",
-  "posted": "2026-12-23",
-  "source": "GitHub feed (akshat)",
-  "id": "johnson-controls-it-intern-4493848501"
+  "location": "Bengaluru-Karnataka-India",
+  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321",
+  "posted": "2026-11-26",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321"
  },
  {
   "company": "Johnson Controls",
@@ -1036,12 +1027,12 @@
  },
  {
   "company": "Micron",
-  "title": "Automation Intern/Engineer",
+  "id": "/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
   "posted": "Posted 8 D",
   "source": "Workday",
-  "id": "/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+  "title": "Automation Intern/Engineer",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
  },
  {
   "company": "Micron Technology",
@@ -1058,8 +1049,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1067,8 +1058,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1233,15 +1224,6 @@
   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940"
  },
  {
-  "company": "Philips",
-  "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
-  "location": "Pune",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018",
-  "posted": "2026-11-05",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
- },
- {
   "company": "Planys Technologies",
   "title": "C++ Intern",
   "location": "Chennai",
@@ -1357,6 +1339,15 @@
   "posted": "2026-12-01",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://apply.workable.com/richpanel-1/j/A77CD637AC/"
+ },
+ {
+  "company": "Rolls-Royce",
+  "id": "/job/Pune/Intern---Product-Cost-Work_JR6164908-2",
+  "location": "Pune",
+  "posted": "Posted Yes",
+  "source": "Workday",
+  "title": "Intern - Product Cost Work",
+  "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern---Product-Cost-Work_JR6164908-2"
  },
  {
   "company": "Rolls-Royce",
@@ -1585,12 +1576,30 @@
  },
  {
   "company": "Visa",
+  "id": "/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084568W",
+  "location": "IN - Bengaluru, India",
+  "posted": "Posted 30+",
+  "source": "Workday",
+  "title": "SW Engineer Intern",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084568W"
+ },
+ {
+  "company": "Visa",
   "title": "Software Engineer Intern",
   "location": "IN - Bengaluru · Hybrid",
   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/SW-Engineer-Intern_REF084526W",
   "posted": "2026-10-06",
   "source": "GitHub feed (akshat)",
   "id": "visa-sw-engineer-intern-ats-workday-visa-wd5-visa-talent-portal-ref084029w"
+ },
+ {
+  "company": "Visa",
+  "id": "/job/IN---Bengaluru-India/Software-Engineering-Intern_REF087685W",
+  "location": "IN - Bengaluru, India",
+  "posted": "Posted 30+",
+  "source": "Workday",
+  "title": "Software Engineering Intern",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Talent_Portal/job/IN---Bengaluru-India/Software-Engineering-Intern_REF087685W"
  },
  {
   "company": "Volody",
