@@ -567,15 +567,6 @@
   "id": "harman-india-intern-system-test-and-validation-4485079650"
  },
  {
-  "company": "HP",
-  "id": "/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1",
-  "location": "Bengaluru, Karnataka, India",
-  "posted": "Posted 8 D",
-  "source": "Workday",
-  "title": "College Intern",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
- },
- {
   "company": "HPE",
   "title": "College Intern",
   "location": "Bengaluru · Remote",
@@ -1040,8 +1031,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1049,8 +1040,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
