@@ -153,15 +153,6 @@
   "id": "cast-full-stack-intern-4498523641"
  },
  {
-  "company": "Cigna",
-  "title": "HIH - Co-Op/Intern (Non-US Only)",
-  "location": "Hyderabad, India",
-  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795",
-  "posted": "2026-12-29",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795"
- },
- {
   "company": "Clinikally",
   "title": "Catalogue Intern",
   "location": "Gurugram, Gurugram, India",
@@ -460,15 +451,6 @@
  },
  {
   "company": "GE Vernova",
-  "title": "Research Intern - Electrical Systems",
-  "location": "Bengaluru",
-  "url": "https://careers.gevernova.com/research-intern-electrical-systems/job/R5053913",
-  "posted": "2026-12-21",
-  "source": "GitHub feed (akshat)",
-  "id": "ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913"
- },
- {
-  "company": "GE Vernova",
   "title": "Technical Application Engineering Intern",
   "location": "India",
   "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Pallavaram/Intern--Technical-Application-Engineering_R5034253-1",
@@ -704,11 +686,11 @@
  {
   "company": "Johnson Controls",
   "title": "IT Intern",
-  "location": "Bengaluru-Karnataka-India",
-  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321",
-  "posted": "2026-11-26",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321"
+  "location": "Bengaluru · On-site",
+  "url": "https://click.appcast.io/t/fdq8Py1M7CtKDz9ueWpQCYyhBe2IWXZRBqyPAzJ-fH0yyAeXSFM6M-LsiFUgZZ9V?source=interndoor",
+  "posted": "2026-12-23",
+  "source": "GitHub feed (akshat)",
+  "id": "johnson-controls-it-intern-4493848501"
  },
  {
   "company": "Johnson Controls",
@@ -1049,8 +1031,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
+  "source": "Eightfold",
+  "id": "1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1058,8 +1040,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
+  "source": "Eightfold",
+  "id": "1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1116,15 +1098,6 @@
   "id": "https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434"
  },
  {
-  "company": "Nected",
-  "title": "Solution Engineer Intern \\| 2027 Batch",
-  "location": "Gurgaon · On-site",
-  "url": "https://forms.gle/MbGE1XghBwAFuDVa7",
-  "posted": "2026-12-22",
-  "source": "GitHub feed (akshat)",
-  "id": "nected-solution-engineer-intern-2027-batch-4504408989"
- },
- {
   "company": "NewSpace Research",
   "title": "GNSS Navigation Systems Research Intern",
   "location": "Bangalore",
@@ -1153,21 +1126,12 @@
  },
  {
   "company": "Nvidia",
-  "title": "AI ML Intern Fall 2026",
-  "location": "Bengaluru",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
-  "posted": "2026-08-31",
-  "source": "GitHub feed (akshat)",
-  "id": "nvidia-phd-intern-ai-ml-in-wireless-l1-l2-fall-2026-ats-workday-nvidia-wd5-nvidiaexternalcareersite-jr2024423"
- },
- {
-  "company": "Nvidia",
-  "id": "/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
+  "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
   "location": "India, Bengaluru",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
   "posted": "Posted 30+",
   "source": "Workday",
-  "title": "PhD Intern, AI ML in Wireless L1/L2 - Fall 2026",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
+  "id": "/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
  },
  {
   "company": "O2 Intel",
@@ -1621,12 +1585,12 @@
  },
  {
   "company": "Walmart Global Tech",
-  "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
+  "title": "(IND) Grad Intern - No Work Experience",
   "location": "IN KA BANGALORE Home Office Building 10",
+  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
   "posted": "Posted 30+",
   "source": "Workday",
-  "title": "(IND) Grad Intern - No Work Experience",
-  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+  "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
  },
  {
   "company": "West Pharmaceutical Services",

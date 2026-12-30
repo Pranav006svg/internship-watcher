@@ -1,5 +1,5 @@
 {
- "cursor": 27,
+ "cursor": 5,
  "facets": {
   "Adobe": {
    "checked": "2026-12-20",
@@ -55,6 +55,15 @@
    },
    "site": "broadcom.wd1.myworkdayjobs.com/External_Career"
   },
+  "Cadence": {
+   "checked": "2026-12-30",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "cadence.wd1.myworkdayjobs.com/External_Careers"
+  },
   "Citi": {
    "checked": "2026-12-29",
    "facets": {
@@ -63,6 +72,15 @@
     ]
    },
    "site": "citi.wd5.myworkdayjobs.com/2"
+  },
+  "Comcast": {
+   "checked": "2026-12-30",
+   "facets": {
+    "locations": [
+     "38d640cf23a801a77c75bc4e7e27460c"
+    ]
+   },
+   "site": "comcast.wd115.myworkdayjobs.com/Comcast_Careers"
   },
   "Deutsche Bank": {
    "checked": "2026-12-22",
@@ -161,13 +179,23 @@
     ]
    }
   },
+  "Nasdaq": {
+   "checked": "2026-12-30",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "nasdaq.wd1.myworkdayjobs.com/Global_External_Site"
+  },
   "Nvidia": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "facets": {
     "locationHierarchy1": [
      "2fcb99c455831013ea52b82135ba3266"
     ]
-   }
+   },
+   "site": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
   },
   "PayPal": {
    "checked": "2026-12-20",
@@ -177,6 +205,15 @@
      "bcdc9518960a01a46ac477aa2d240c99"
     ]
    }
+  },
+  "Postman": {
+   "checked": "2026-12-30",
+   "facets": {
+    "locations": [
+     "7760d87eb31d1000b5b6a68f8e750000"
+    ]
+   },
+   "site": "postman.wd108.myworkdayjobs.com/careers"
   },
   "Proofpoint": {
    "checked": "2026-12-21",
@@ -199,12 +236,13 @@
    }
   },
   "Salesforce": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "facets": {
     "CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "salesforce.wd12.myworkdayjobs.com/External_Career_Site"
   },
   "Samsung": {
    "checked": "2026-12-27",
@@ -213,6 +251,15 @@
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    }
+  },
+  "Sprinklr": {
+   "checked": "2026-12-30",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "sprinklr.wd1.myworkdayjobs.com/careers"
   },
   "Target": {
    "checked": "2026-12-29",
@@ -223,13 +270,23 @@
    },
    "site": "target.wd5.myworkdayjobs.com/targetcareers"
   },
+  "Uniphore": {
+   "checked": "2026-12-30",
+   "facets": {
+    "locations": [
+     "a9915d38cb07100cb34d01e7ecbe0000"
+    ]
+   },
+   "site": "uniphore.wd503.myworkdayjobs.com/uniphore"
+  },
   "Walmart Global Tech": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "walmart.wd504.myworkdayjobs.com/WalmartExternal"
   },
   "Workday": {
    "checked": "2026-12-29",
