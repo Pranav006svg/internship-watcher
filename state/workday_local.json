@@ -26,7 +26,7 @@
    "postings": []
   },
   "Barclays": {
-   "checked": "2026-12-31 12:36 IST",
+   "checked": "2026-12-31 14:34 IST",
    "found": 20,
    "postings": []
   },
@@ -86,7 +86,7 @@
    ]
   },
   "HP": {
-   "checked": "2026-12-31 12:36 IST",
+   "checked": "2026-12-31 14:34 IST",
    "found": 20,
    "postings": []
   },
@@ -216,14 +216,14 @@
    "postings": []
   },
   "Proofpoint": {
-   "checked": "2026-12-31 12:36 IST",
+   "checked": "2026-12-31 14:34 IST",
    "found": 2,
    "postings": [
     {
      "company": "Proofpoint",
      "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
      "location": "Hyderabad, India",
-     "posted": "Posted 27 ",
+     "posted": "Posted 28 ",
      "source": "Workday",
      "title": "AI Research Intern",
      "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
@@ -231,7 +231,7 @@
    ]
   },
   "Red Hat": {
-   "checked": "2026-12-31 12:36 IST",
+   "checked": "2026-12-31 14:34 IST",
    "found": 20,
    "postings": []
   },
@@ -385,8 +385,8 @@
    "postings": []
   }
  },
- "checked": "2026-12-31 13:34 IST",
- "cursor": 7,
+ "checked": "2026-12-31 14:34 IST",
+ "cursor": 18,
  "facets": {
   "Adobe": {
    "checked": "2026-12-29",
