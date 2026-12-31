@@ -1,5 +1,5 @@
 {
- "cursor": 15,
+ "cursor": 32,
  "facets": {
   "Adobe": {
    "checked": "2026-12-20",
@@ -73,6 +73,15 @@
    },
    "site": "citi.wd5.myworkdayjobs.com/2"
   },
+  "Cohesity": {
+   "checked": "2027-01-01",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "cohesity.wd5.myworkdayjobs.com/Cohesity_Careers"
+  },
   "Comcast": {
    "checked": "2026-12-30",
    "facets": {
@@ -91,7 +100,7 @@
    }
   },
   "GE Vernova": {
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "facets": {
     "locations": [
      "864337d87169100160cd537047ea0000",
@@ -100,19 +109,17 @@
      "4bbb63dfb11f1001617002f4eab10000",
      "4bbb63dfb11f10016152765fd1960000",
      "4bbb63dfb11f1001616b542440cc0000",
-     "4bbb63dfb11f100161687df865180000",
-     "864337d87169100160e24c3ebcc30000",
      "864337d87169100160dadf1cc2120000",
      "e22d931a9cea10010899f780cf980000",
-     "4bbb63dfb11f1001615f3bbb5b420000",
      "4bbb63dfb11f10016169ecabe6350000",
      "4bbb63dfb11f100161668b0884700000",
      "4bbb63dfb11f10016161ed48ee6c0000",
      "4bbb63dfb11f1001615d6f9864c90000",
-     "4bbb63dfb11f1001616db753eb120000",
-     "4bbb63dfb11f1001615287d298720000"
+     "4bbb63dfb11f1001615287d298720000",
+     "4bbb63dfb11f1001616db753eb120000"
     ]
-   }
+   },
+   "site": "gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
   },
   "HP": {
    "checked": "2026-12-31",
@@ -265,6 +272,15 @@
    },
    "site": "sprinklr.wd1.myworkdayjobs.com/careers"
   },
+  "State Street": {
+   "checked": "2027-01-01",
+   "facets": {
+    "Location_Country": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "statestreet.wd1.myworkdayjobs.com/Global"
+  },
   "Target": {
    "checked": "2026-12-29",
    "facets": {
@@ -291,6 +307,20 @@
     ]
    },
    "site": "walmart.wd504.myworkdayjobs.com/WalmartExternal"
+  },
+  "Warner Bros. Discovery": {
+   "checked": "2027-01-01",
+   "facets": {},
+   "site": "warnerbros.wd5.myworkdayjobs.com/global"
+  },
+  "Wells Fargo": {
+   "checked": "2027-01-01",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "site": "wf.wd1.myworkdayjobs.com/WellsFargoJobs"
   },
   "Workday": {
    "checked": "2026-12-29",

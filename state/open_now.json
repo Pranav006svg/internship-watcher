@@ -163,15 +163,6 @@
  },
  {
   "company": "Cigna",
-  "title": "HIH - Co-Op/Intern (Non-US Only)",
-  "location": "Hyderabad, India",
-  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795",
-  "posted": "2026-12-29",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795"
- },
- {
-  "company": "Cigna",
   "title": "User Experience Design -Co-Op/Intern (Non-US Only)- HIH",
   "location": "Hyderabad, India",
   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/User-Experience-Design--Co-Op-Intern--Non-US-Only---HIH_26013786",
@@ -387,24 +378,6 @@
   "id": "enveu-devops-intern-4492112488"
  },
  {
-  "company": "Enveu",
-  "title": "Full-Stack Developer Intern",
-  "location": "Noida · On-site",
-  "url": "https://enveu.keka.com/careers/jobdetails/169958",
-  "posted": "2026-11-12",
-  "source": "GitHub feed (akshat)",
-  "id": "enveu-full-stack-developer-intern-ats-keka-enveu-169958"
- },
- {
-  "company": "Enveu",
-  "title": "Full-Stack Software Engineering Intern",
-  "location": "Noida · On-site",
-  "url": "https://enveu.keka.com/careers/jobdetails/169958?source=interndoor",
-  "posted": "2026-11-12",
-  "source": "GitHub feed (akshat)",
-  "id": "enveu-full-stack-software-engineering-intern-4489239670"
- },
- {
   "company": "Equifax",
   "title": "Data Engineer Intern",
   "location": "Mumbai Metropolitan Region · Hybrid",
@@ -469,12 +442,12 @@
  },
  {
   "company": "GE Vernova",
-  "id": "/job/Bengaluru/Intern_R5050740",
+  "title": "Intern",
   "location": "Bengaluru",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740",
   "posted": "Posted 5 D",
   "source": "Workday",
-  "title": "Intern",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
+  "id": "/job/Bengaluru/Intern_R5050740"
  },
  {
   "company": "GeeksforGeeks",
@@ -621,6 +594,15 @@
   "id": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423"
  },
  {
+  "company": "Hitachi Digital Services",
+  "title": "Software Development Intern",
+  "location": "Pune Division · On-site",
+  "url": "https://www.hitachids.com/job-description/?jid=R0154825&source=interndoor",
+  "posted": "2026-12-31",
+  "source": "GitHub feed (akshat)",
+  "id": "hitachi-digital-services-intern-b-and-a-70564-4506592557"
+ },
+ {
   "company": "Honeywell",
   "title": "Intern (Bachelor's)",
   "location": "Bengaluru, Karnataka, India",
@@ -682,15 +664,6 @@
   "posted": "2026-12-30",
   "source": "GitHub feed (akshat)",
   "id": "johnson-controls-it-intern-4493848501"
- },
- {
-  "company": "Johnson Controls",
-  "title": "Lead Generation Platform Engineering Intern",
-  "location": "Bengaluru East · On-site",
-  "url": "https://click.appcast.io/t/9w_VZ-FwWQUNFvjF-Ccd2ADUwJodiDPkW1FBdfw7315_TKV6_JfochyJ2HE8rIgK?source=interndoor",
-  "posted": "2026-12-01",
-  "source": "GitHub feed (akshat)",
-  "id": "johnson-controls-lead-generation-platform-engineering-intern-4494874705"
  },
  {
   "company": "Johnson Controls",
@@ -847,7 +820,7 @@
  },
  {
   "company": "Labcorp",
-  "title": "Intern – IT operation",
+  "title": "SDE Intern",
   "location": "Mumbai Metropolitan Region",
   "url": "https://careers.labcorp.com/intern-it-operation/job/2638094?source=interndoor",
   "posted": "2026-12-30",
@@ -907,15 +880,6 @@
   "posted": "2026-12-21",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://apply.workable.com/lokal-app/j/5BCB305DD1/"
- },
- {
-  "company": "Marbles Health",
-  "title": "Embedded Systems R&D Intern",
-  "location": "Gurugram",
-  "url": "https://www.linkedin.com/jobs/view/4496728559/",
-  "posted": "2026-12-01",
-  "source": "GitHub feed (akshat)",
-  "id": "marbles-health-embedded-systems-r-and-d-intern-4496728559"
  },
  {
   "company": "Marvell",
@@ -1018,21 +982,21 @@
  },
  {
   "company": "Micron",
-  "id": "/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
-  "location": "Sanand - 303A - AT/SSD/MOD, India",
-  "posted": "Posted 10 ",
-  "source": "Workday",
   "title": "Automation Intern/Engineer",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+  "location": "Sanand - 303A - AT/SSD/MOD, India",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
+  "posted": "2026-12-21",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
  },
  {
   "company": "Micron",
-  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
+  "title": "Intern,Manufacturing",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
   "posted": "Posted Tod",
   "source": "Workday",
-  "title": "Intern,Manufacturing",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
+  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
  },
  {
   "company": "Micron Technology",
@@ -1161,24 +1125,6 @@
   "id": "ola-electric-intern-vehicle-engineering-4500714968"
  },
  {
-  "company": "PayPal",
-  "title": "Cybersecurity Intern",
-  "location": "Bangalore · On-site",
-  "url": "https://paypal.eightfold.ai/careers/job/274924182109",
-  "posted": "2026-12-30",
-  "source": "GitHub feed (akshat)",
-  "id": "paypal-cybersecurity-intern-product-and-ai-security-ats-eightfold-paypal-eightfold-ai-274924182109"
- },
- {
-  "company": "PayPal",
-  "title": "Machine Learning AI Intern",
-  "location": "Bangalore · On-site",
-  "url": "https://paypal.eightfold.ai/careers/job/274924213809",
-  "posted": "2026-12-30",
-  "source": "GitHub feed (akshat)",
-  "id": "paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809"
- },
- {
   "company": "Philips",
   "title": "Intern - Software developer",
   "location": "Chennai (ex Madras)",
@@ -1188,22 +1134,13 @@
   "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774"
  },
  {
-  "company": "Planys Technologies",
-  "title": "C++ Intern",
-  "location": "Chennai",
-  "url": "https://www.linkedin.com/jobs/view/4496268276/",
-  "posted": "2026-12-01",
+  "company": "Philips",
+  "title": "Software developer Intern",
+  "location": "Chennai (ex Madras) · Hybrid",
+  "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774",
+  "posted": "2026-12-31",
   "source": "GitHub feed (akshat)",
-  "id": "planys-technologies-c-intern-4481649999"
- },
- {
-  "company": "Plum",
-  "title": "Backend & AI Engineering Intern",
-  "location": "Bengaluru",
-  "url": "https://www.linkedin.com/jobs/view/4505385304/",
-  "posted": "2026-12-30",
-  "source": "GitHub feed (akshat)",
-  "id": "plum-sde-intern-backend-and-ai-engineering-4505385304"
+  "id": "philips-intern-software-developer-4506725283"
  },
  {
   "company": "Procter & Gamble",
@@ -1308,10 +1245,10 @@
   "company": "Rubrik",
   "title": "Product Management Intern",
   "location": "Bangalore",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-  "posted": "2026-12-24",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+  "posted": "2026-12-14",
   "source": "Greenhouse",
-  "id": "8506024"
+  "id": "8345283"
  },
  {
   "company": "Rubrik",
