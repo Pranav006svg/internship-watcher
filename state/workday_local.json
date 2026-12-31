@@ -16,12 +16,12 @@
    ]
   },
   "Analog Devices": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 00:34 IST",
    "found": 8,
    "postings": []
   },
   "Autodesk": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 00:34 IST",
    "found": 1,
    "postings": []
   },
@@ -41,7 +41,7 @@
    "postings": []
   },
   "Citi": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 00:34 IST",
    "found": 20,
    "postings": []
   },
@@ -271,7 +271,7 @@
    "postings": []
   },
   "Valeo": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 00:34 IST",
    "found": 20,
    "postings": [
     {
@@ -385,8 +385,8 @@
    "postings": []
   }
  },
- "checked": "2026-12-31 22:36 IST",
- "cursor": 18,
+ "checked": "2027-01-01 00:34 IST",
+ "cursor": 30,
  "facets": {
   "Adobe": {
    "checked": "2026-12-29",
