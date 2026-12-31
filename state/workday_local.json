@@ -241,7 +241,7 @@
    "postings": []
   },
   "Salesforce": {
-   "checked": "2026-12-31 12:36 IST",
+   "checked": "2026-12-31 13:34 IST",
    "found": 20,
    "postings": []
   },
@@ -355,7 +355,7 @@
    ]
   },
   "Walmart Global Tech": {
-   "checked": "2026-12-31 12:36 IST",
+   "checked": "2026-12-31 13:34 IST",
    "found": 20,
    "postings": [
     {
@@ -385,8 +385,8 @@
    "postings": []
   }
  },
- "checked": "2026-12-31 12:36 IST",
- "cursor": 0,
+ "checked": "2026-12-31 13:34 IST",
+ "cursor": 7,
  "facets": {
   "Adobe": {
    "checked": "2026-12-29",
