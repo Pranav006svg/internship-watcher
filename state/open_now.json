@@ -342,6 +342,15 @@
   "id": "https://ekacare.keka.com/careers/jobdetails/126828"
  },
  {
+  "company": "Emerson",
+  "title": "Intern",
+  "location": "PUNE, MAHARASHTRA, India",
+  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016097",
+  "posted": "2026-12-31",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016097"
+ },
+ {
   "company": "Enterpret",
   "title": "Machine Learning Intern",
   "location": "Bengaluru",
@@ -371,11 +380,11 @@
  {
   "company": "Enveu",
   "title": "Devops Intern",
-  "location": "Noida, India",
+  "location": "Noida",
   "url": "https://enveu.keka.com/careers/jobdetails/170726",
   "posted": "2026-11-18",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://enveu.keka.com/careers/jobdetails/170726"
+  "source": "GitHub feed (akshat)",
+  "id": "enveu-devops-intern-4492112488"
  },
  {
   "company": "Enveu",
@@ -462,7 +471,7 @@
   "company": "GE Vernova",
   "id": "/job/Bengaluru/Intern_R5050740",
   "location": "Bengaluru",
-  "posted": "Posted 4 D",
+  "posted": "Posted 5 D",
   "source": "Workday",
   "title": "Intern",
   "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
@@ -655,15 +664,6 @@
   "posted": "2026-12-20",
   "source": "GitHub feed (akshat)",
   "id": "isourse-business-analytics-internship-in-dwarka-4487090182"
- },
- {
-  "company": "Ixigo",
-  "title": "Product Analyst - Intern",
-  "location": "Gurugram, HARYANA, India",
-  "url": "https://jobs.smartrecruiters.com/ixigo/744000169097389",
-  "posted": "2026-12-28",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://jobs.smartrecruiters.com/ixigo/744000169097389"
  },
  {
   "company": "JLL",
@@ -919,48 +919,48 @@
  },
  {
   "company": "Marvell",
+  "id": "/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
+  "location": "Hyderabad",
+  "posted": "Posted 30+",
+  "source": "Workday",
   "title": "Research Intern (PhD), AI-Scale Protocols & Simulation",
-  "location": "Hyderabad",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
-  "posted": "Posted 30+",
-  "source": "Workday",
-  "id": "/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255"
  },
  {
   "company": "Marvell",
+  "id": "/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
+  "location": "Hyderabad",
+  "posted": "Posted 30+",
+  "source": "Workday",
   "title": "Research Intern (PhD), Autonomous Infrastructure and Telemetry",
-  "location": "Hyderabad",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
-  "posted": "Posted 30+",
-  "source": "Workday",
-  "id": "/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
  },
  {
   "company": "Marvell",
+  "id": "/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254",
+  "location": "Hyderabad",
+  "posted": "Posted 30+",
+  "source": "Workday",
   "title": "Research Intern (PhD), FPGA & Silicon Prototyping",
-  "location": "Hyderabad",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254",
-  "posted": "Posted 30+",
-  "source": "Workday",
-  "id": "/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254"
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254"
  },
  {
   "company": "Marvell",
+  "id": "/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
+  "location": "Hyderabad",
+  "posted": "Posted 30+",
+  "source": "Workday",
   "title": "Research Intern (PhD), Storage Systems for AI",
-  "location": "Hyderabad",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
-  "posted": "Posted 30+",
-  "source": "Workday",
-  "id": "/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
  },
  {
   "company": "Marvell",
-  "title": "Research Intern, Physical AI and Robotics Systems (PhD)",
+  "id": "/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
   "location": "Hyderabad",
-  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
   "posted": "Posted 30+",
   "source": "Workday",
-  "id": "/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
+  "title": "Research Intern, Physical AI and Robotics Systems (PhD)",
+  "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253"
  },
  {
   "company": "Marvell Technology",
@@ -1020,10 +1020,19 @@
   "company": "Micron",
   "id": "/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
-  "posted": "Posted 9 D",
+  "posted": "Posted 10 ",
   "source": "Workday",
   "title": "Automation Intern/Engineer",
   "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+ },
+ {
+  "company": "Micron",
+  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
+  "location": "Sanand - 303A - AT/SSD/MOD, India",
+  "posted": "Posted Tod",
+  "source": "Workday",
+  "title": "Intern,Manufacturing",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
  },
  {
   "company": "Micron Technology",
@@ -1092,19 +1101,10 @@
   "company": "NXP",
   "title": "Technical Internship (2026)",
   "location": "Noida, Bangalore",
-  "url": "https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538",
   "posted": "2025-08-14",
   "source": "GitHub feed (Sarthzk)",
-  "id": "https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538"
- },
- {
-  "company": "NXP",
-  "title": "Technical Internship 2027",
-  "location": "Bangalore, Noida",
-  "url": "https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434",
-  "posted": "2026-09-07",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434"
+  "id": "https://nxp.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538"
  },
  {
   "company": "NewSpace Research",
@@ -1162,15 +1162,6 @@
  },
  {
   "company": "PayPal",
-  "id": "/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
-  "location": "Bangalore, Karnataka, India",
-  "posted": "Posted Tod",
-  "source": "Workday",
-  "title": "Cyber Security Engineer – Intern",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912"
- },
- {
-  "company": "PayPal",
   "title": "Cybersecurity Intern",
   "location": "Bangalore · On-site",
   "url": "https://paypal.eightfold.ai/careers/job/274924182109",
@@ -1180,12 +1171,12 @@
  },
  {
   "company": "PayPal",
-  "id": "/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
-  "location": "2 Locations (India)",
-  "posted": "Posted Tod",
-  "source": "Workday",
-  "title": "Machine Learning, AI Intern",
-  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940"
+  "title": "Machine Learning AI Intern",
+  "location": "Bangalore · On-site",
+  "url": "https://paypal.eightfold.ai/careers/job/274924213809",
+  "posted": "2026-12-30",
+  "source": "GitHub feed (akshat)",
+  "id": "paypal-machine-learning-ai-intern-ats-eightfold-paypal-eightfold-ai-274924213809"
  },
  {
   "company": "Planys Technologies",
@@ -1216,12 +1207,12 @@
  },
  {
   "company": "Proofpoint",
-  "title": "AI Research Intern",
+  "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
   "location": "Hyderabad, India",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075",
-  "posted": "Posted 27 ",
+  "posted": "Posted 28 ",
   "source": "Workday",
-  "id": "/job/Hyderabad-India/AI-Research-Intern_R15075"
+  "title": "AI Research Intern",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
  },
  {
   "company": "Proximity Works",
@@ -1312,15 +1303,6 @@
   "posted": "2026-12-01",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://apply.workable.com/richpanel-1/j/A77CD637AC/"
- },
- {
-  "company": "Rolls-Royce",
-  "id": "/job/Pune/Intern---Product-Cost-Work_JR6164908-2",
-  "location": "Pune",
-  "posted": "Posted 2 D",
-  "source": "Workday",
-  "title": "Intern - Product Cost Work",
-  "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Pune/Intern---Product-Cost-Work_JR6164908-2"
  },
  {
   "company": "Rubrik",
@@ -1492,6 +1474,15 @@
   "posted": "2026-12-03",
   "source": "GitHub feed (akshat)",
   "id": "tracelink-qa-intern-4495455509"
+ },
+ {
+  "company": "Unbox Robotics",
+  "title": "CS Management Trainee (Intern)",
+  "location": "Pune, India",
+  "url": "https://unboxrobotics.keka.com/careers/jobdetails/151361",
+  "posted": "2026-12-31",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://unboxrobotics.keka.com/careers/jobdetails/151361"
  },
  {
   "company": "Valeo",
