@@ -444,7 +444,7 @@
   "company": "GE Vernova",
   "id": "/job/Bengaluru/Intern_R5050740",
   "location": "Bengaluru",
-  "posted": "Posted 5 D",
+  "posted": "Posted 6 D",
   "source": "Workday",
   "title": "Intern",
   "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
@@ -993,7 +993,7 @@
   "company": "Micron",
   "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
-  "posted": "Posted Tod",
+  "posted": "Posted Yes",
   "source": "Workday",
   "title": "Intern,Manufacturing",
   "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
@@ -1155,7 +1155,7 @@
   "company": "Proofpoint",
   "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
   "location": "Hyderabad, India",
-  "posted": "Posted 28 ",
+  "posted": "Posted 29 ",
   "source": "Workday",
   "title": "AI Research Intern",
   "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
@@ -1245,10 +1245,10 @@
   "company": "Rubrik",
   "title": "Product Management Intern",
   "location": "Bangalore",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-  "posted": "2026-12-14",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+  "posted": "2026-12-24",
   "source": "Greenhouse",
-  "id": "8345283"
+  "id": "8506024"
  },
  {
   "company": "Rubrik",
@@ -1495,12 +1495,12 @@
  },
  {
   "company": "Walmart Global Tech",
-  "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
+  "title": "(IND) Grad Intern - No Work Experience",
   "location": "IN KA BANGALORE Home Office Building 10",
+  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
   "posted": "Posted 30+",
   "source": "Workday",
-  "title": "(IND) Grad Intern - No Work Experience",
-  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+  "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
  },
  {
   "company": "West Pharmaceutical Services",
