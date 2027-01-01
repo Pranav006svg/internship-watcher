@@ -1,7 +1,7 @@
 {
  "boards": {
   "Adobe": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -16,47 +16,47 @@
    ]
   },
   "Analog Devices": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 8,
    "postings": []
   },
   "Autodesk": {
-   "checked": "2027-01-01 00:34 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 1,
    "postings": []
   },
   "Barclays": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Broadcom": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 15,
    "postings": []
   },
   "Cadence": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Citi": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Cohesity": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 3,
    "postings": []
   },
   "Comcast": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 6,
    "postings": []
   },
   "Deutsche Bank": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -71,7 +71,7 @@
    ]
   },
   "GE Vernova": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -86,17 +86,17 @@
    ]
   },
   "HP": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Intel": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 13,
    "postings": []
   },
   "Marvell": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 13,
    "postings": [
     {
@@ -147,12 +147,12 @@
    ]
   },
   "Mastercard": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 19,
    "postings": []
   },
   "Micron": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -167,22 +167,22 @@
    ]
   },
   "Morgan Stanley": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 19,
    "postings": []
   },
   "Motorola Solutions": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 9,
    "postings": []
   },
   "Nasdaq": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 1,
    "postings": []
   },
   "Nvidia": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -197,17 +197,17 @@
    ]
   },
   "PayPal": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Postman": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 8,
    "postings": []
   },
   "Proofpoint": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 2,
    "postings": [
     {
@@ -222,47 +222,47 @@
    ]
   },
   "Red Hat": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Rolls-Royce": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 1,
    "postings": []
   },
   "Salesforce": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Samsung": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 1,
    "postings": []
   },
   "Sprinklr": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 11,
    "postings": []
   },
   "State Street": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Target": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Uniphore": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 1,
    "postings": []
   },
   "Valeo": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -286,7 +286,7 @@
    ]
   },
   "Visa": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 12,
    "postings": [
     {
@@ -346,7 +346,7 @@
    ]
   },
   "Walmart Global Tech": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": [
     {
@@ -361,22 +361,22 @@
    ]
   },
   "Warner Bros. Discovery": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Wells Fargo": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 20,
    "postings": []
   },
   "Workday": {
-   "checked": "2027-01-01 09:36 IST",
+   "checked": "2027-01-01 10:36 IST",
    "found": 8,
    "postings": []
   }
  },
- "checked": "2027-01-01 09:36 IST",
+ "checked": "2027-01-01 10:36 IST",
  "cursor": 7,
  "facets": {
   "Adobe": {
