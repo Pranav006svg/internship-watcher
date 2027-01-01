@@ -244,15 +244,6 @@
  },
  {
   "company": "Deutsche Bank",
-  "title": "BITS Intern Pune 2027",
-  "location": "Pune Division · Hybrid",
-  "url": "https://careers.db.com/professionals/search-roles/?test.html%3Fkid%3D=interndoor",
-  "posted": "2026-12-02",
-  "source": "GitHub feed (akshat)",
-  "id": "deutsche-bank-bits-intern-pune-2027-4497658008"
- },
- {
-  "company": "Deutsche Bank",
   "id": "/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916",
   "location": "2 Locations (India)",
   "posted": "Posted 30+",
@@ -378,15 +369,6 @@
   "id": "enveu-devops-intern-4492112488"
  },
  {
-  "company": "Equifax",
-  "title": "Data Engineer Intern",
-  "location": "Mumbai Metropolitan Region · Hybrid",
-  "url": "https://careers.equifax.com/en/jobs/j00180405/trainee-data-scientist/?source=interndoor",
-  "posted": "2026-12-02",
-  "source": "GitHub feed (akshat)",
-  "id": "equifax-trainee-data-scientist-4496913562"
- },
- {
   "company": "Fujitsu",
   "title": "PhD Research Intern",
   "location": "Bangalore Rural · On-site",
@@ -433,21 +415,12 @@
  },
  {
   "company": "GE Vernova",
-  "title": "Gas Power Intern",
-  "location": "Bengaluru",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2",
-  "posted": "2026-12-28",
-  "source": "GitHub feed (akshat)",
-  "id": "ge-vernova-gas-power-practicum-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5060897"
- },
- {
-  "company": "GE Vernova",
-  "id": "/job/Bengaluru/Intern_R5050740",
-  "location": "Bengaluru",
-  "posted": "Posted 6 D",
-  "source": "Workday",
   "title": "Intern",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
+  "location": "Bengaluru",
+  "url": "https://careers.gevernova.com/intern/job/R5050740",
+  "posted": "2026-12-27",
+  "source": "GitHub feed (akshat)",
+  "id": "ge-vernova-intern-ats-workday-gevernova-wd5-vernova-externalsite-r5050740"
  },
  {
   "company": "GeeksforGeeks",
@@ -758,7 +731,7 @@
  {
   "company": "Kaleris",
   "title": "Transport Analytics Engineering Intern",
-  "location": "Chennai · On-site",
+  "location": "Chennai",
   "url": "https://kaleris.wd501.myworkdayjobs.com/en-US/kaleris_careers/job/Chennai/Engineering-Intern---Transport-Analytics_R-100656",
   "posted": "2026-09-28",
   "source": "GitHub feed (akshat)",
@@ -790,15 +763,6 @@
   "posted": "2026-04-22",
   "source": "GitHub feed (Sarthzk)",
   "id": "https://kukufm.keka.com/careers/jobdetails/67664"
- },
- {
-  "company": "L&T Semiconductor Technologies",
-  "title": "Structural Engineering Intern",
-  "location": "Bengaluru",
-  "url": "https://www.linkedin.com/jobs/view/4491945359/",
-  "posted": "2026-11-20",
-  "source": "GitHub feed (akshat)",
-  "id": "l-and-t-semiconductor-technologies-mechanical-structural-engineering-intern-semiconductor-packaging-4491945359"
  },
  {
   "company": "LSEG",
@@ -991,12 +955,12 @@
  },
  {
   "company": "Micron",
-  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
+  "title": "Intern,Manufacturing",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
   "posted": "Posted Yes",
   "source": "Workday",
-  "title": "Intern,Manufacturing",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
+  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
  },
  {
   "company": "Micron Technology",
@@ -1013,8 +977,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -1022,8 +986,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1126,15 +1090,6 @@
  },
  {
   "company": "Philips",
-  "title": "Intern - Software developer",
-  "location": "Chennai (ex Madras)",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774",
-  "posted": "2026-12-21",
-  "source": "GitHub feed (Sarthzk)",
-  "id": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774"
- },
- {
-  "company": "Philips",
   "title": "Software developer Intern",
   "location": "Chennai (ex Madras) · Hybrid",
   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774",
@@ -1153,12 +1108,12 @@
  },
  {
   "company": "Proofpoint",
-  "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
+  "title": "AI Research Intern",
   "location": "Hyderabad, India",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075",
   "posted": "Posted 29 ",
   "source": "Workday",
-  "title": "AI Research Intern",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
+  "id": "/job/Hyderabad-India/AI-Research-Intern_R15075"
  },
  {
   "company": "Proximity Works",
@@ -1195,15 +1150,6 @@
   "posted": "2026-09-09",
   "source": "Eightfold",
   "id": "446719784824"
- },
- {
-  "company": "Qualcomm",
-  "title": "Software Engineering Intern",
-  "location": "Greater Hyderabad Area",
-  "url": "https://careers.qualcomm.com/careers/job/446719785836?hl=en-US&domain=qualcomm.com&source=APPLICANT_SOURCE-6-2",
-  "posted": "2026-12-10",
-  "source": "GitHub feed (akshat)",
-  "id": "qualcomm-interim-engineering-intern-2027-sw-4499713453"
  },
  {
   "company": "Quantiphi",
@@ -1245,10 +1191,10 @@
   "company": "Rubrik",
   "title": "Product Management Intern",
   "location": "Bangalore",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-  "posted": "2026-12-24",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+  "posted": "2026-12-14",
   "source": "Greenhouse",
-  "id": "8506024"
+  "id": "8345283"
  },
  {
   "company": "Rubrik",
@@ -1386,15 +1332,6 @@
   "id": "https://careers.thalesgroup.com/global/en/job/R0347993"
  },
  {
-  "company": "Think41",
-  "title": "Full Stack Development Internship",
-  "location": "Bengaluru · On-site",
-  "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-think411797329473/",
-  "posted": "2026-12-16",
-  "source": "GitHub feed (akshat)",
-  "id": "think41-full-stack-development-internship-in-bangalore-4503005233"
- },
- {
   "company": "Tower Research Capital",
   "title": "Intern",
   "location": "Gift City · Hybrid (India)",
@@ -1501,32 +1438,5 @@
   "posted": "Posted 30+",
   "source": "Workday",
   "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
- },
- {
-  "company": "West Pharmaceutical Services",
-  "title": "Graduate Intern, D&T, SAP Technical",
-  "location": "Bengaluru · Hybrid",
-  "url": "https://www.linkedin.com/jobs/view/4497676756/",
-  "posted": "2026-12-02",
-  "source": "GitHub feed (akshat)",
-  "id": "west-pharmaceutical-services-graduate-intern-d-and-t-sap-technical-4485293385"
- },
- {
-  "company": "West Pharmaceutical Services",
-  "title": "SAP ABAP Graduate Intern",
-  "location": "Bengaluru",
-  "url": "https://www.linkedin.com/jobs/view/4497680722/",
-  "posted": "2026-12-02",
-  "source": "GitHub feed (akshat)",
-  "id": "west-pharmaceutical-services-graduate-intern-d-and-t-sap-abap-4477664061"
- },
- {
-  "company": "West Pharmaceutical Services",
-  "title": "SAP Functional Intern",
-  "location": "Bengaluru · Hybrid",
-  "url": "https://www.linkedin.com/jobs/view/4497681652/",
-  "posted": "2026-12-02",
-  "source": "GitHub feed (akshat)",
-  "id": "west-pharmaceutical-services-graduate-intern-d-and-t-sap-functional-4477641966"
  }
 ]

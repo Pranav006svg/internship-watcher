@@ -1,5 +1,5 @@
 {
- "cursor": 10,
+ "cursor": 25,
  "facets": {
   "Adobe": {
    "checked": "2027-01-01",
@@ -175,12 +175,13 @@
    "site": "micron.wd1.myworkdayjobs.com/External"
   },
   "Morgan Stanley": {
-   "checked": "2026-12-21",
+   "checked": "2027-01-02",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "ms.wd5.myworkdayjobs.com/External"
   },
   "Motorola Solutions": {
    "checked": "2026-12-20",
@@ -236,17 +237,18 @@
    "site": "proofpoint.wd5.myworkdayjobs.com/ProofpointCareers"
   },
   "Red Hat": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "facets": {},
    "site": "redhat.wd5.myworkdayjobs.com/Jobs"
   },
   "Rolls-Royce": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "facets": {
     "Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate"
   },
   "Salesforce": {
    "checked": "2026-12-30",
@@ -258,12 +260,13 @@
    "site": "salesforce.wd12.myworkdayjobs.com/External_Career_Site"
   },
   "Samsung": {
-   "checked": "2026-12-27",
+   "checked": "2027-01-02",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
-   }
+   },
+   "site": "sec.wd3.myworkdayjobs.com/Samsung_Careers"
   },
   "Sprinklr": {
    "checked": "2026-12-30",
