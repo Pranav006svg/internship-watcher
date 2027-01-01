@@ -1,7 +1,7 @@
 {
  "boards": {
   "Adobe": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
@@ -16,47 +16,47 @@
    ]
   },
   "Analog Devices": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 8,
    "postings": []
   },
   "Autodesk": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 1,
    "postings": []
   },
   "Barclays": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Broadcom": {
-   "checked": "2027-01-01 12:36 IST",
-   "found": 15,
+   "checked": "2027-01-01 16:30 IST",
+   "found": 16,
    "postings": []
   },
   "Cadence": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Citi": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Cohesity": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 3,
    "postings": []
   },
   "Comcast": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 6,
    "postings": []
   },
   "Deutsche Bank": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
@@ -71,14 +71,14 @@
    ]
   },
   "GE Vernova": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
      "company": "GE Vernova",
      "id": "/job/Bengaluru/Intern_R5050740",
      "location": "Bengaluru",
-     "posted": "Posted 5 D",
+     "posted": "Posted 6 D",
      "source": "Workday",
      "title": "Intern",
      "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
@@ -86,17 +86,17 @@
    ]
   },
   "HP": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Intel": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 13,
    "postings": []
   },
   "Marvell": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 13,
    "postings": [
     {
@@ -147,19 +147,19 @@
    ]
   },
   "Mastercard": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 19,
    "postings": []
   },
   "Micron": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
      "company": "Micron",
      "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
      "location": "Sanand - 303A - AT/SSD/MOD, India",
-     "posted": "Posted Tod",
+     "posted": "Posted Yes",
      "source": "Workday",
      "title": "Intern,Manufacturing",
      "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
@@ -167,22 +167,22 @@
    ]
   },
   "Morgan Stanley": {
-   "checked": "2027-01-01 12:36 IST",
-   "found": 19,
+   "checked": "2027-01-01 16:30 IST",
+   "found": 20,
    "postings": []
   },
   "Motorola Solutions": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 9,
    "postings": []
   },
   "Nasdaq": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 1,
    "postings": []
   },
   "Nvidia": {
-   "checked": "2027-01-01 11:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
@@ -197,24 +197,24 @@
    ]
   },
   "PayPal": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Postman": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 8,
    "postings": []
   },
   "Proofpoint": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 2,
    "postings": [
     {
      "company": "Proofpoint",
      "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
      "location": "Hyderabad, India",
-     "posted": "Posted 28 ",
+     "posted": "Posted 29 ",
      "source": "Workday",
      "title": "AI Research Intern",
      "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
@@ -222,47 +222,47 @@
    ]
   },
   "Red Hat": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Rolls-Royce": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 1,
    "postings": []
   },
   "Salesforce": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Samsung": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 1,
    "postings": []
   },
   "Sprinklr": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 11,
    "postings": []
   },
   "State Street": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Target": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Uniphore": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 1,
    "postings": []
   },
   "Valeo": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
@@ -286,7 +286,7 @@
    ]
   },
   "Visa": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 12,
    "postings": [
     {
@@ -346,7 +346,7 @@
    ]
   },
   "Walmart Global Tech": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": [
     {
@@ -361,22 +361,22 @@
    ]
   },
   "Warner Bros. Discovery": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Wells Fargo": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 20,
    "postings": []
   },
   "Workday": {
-   "checked": "2027-01-01 12:36 IST",
+   "checked": "2027-01-01 16:30 IST",
    "found": 8,
    "postings": []
   }
  },
- "checked": "2027-01-01 12:36 IST",
+ "checked": "2027-01-01 16:30 IST",
  "cursor": 7,
  "facets": {
   "Adobe": {
