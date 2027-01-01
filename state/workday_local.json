@@ -1,7 +1,7 @@
 {
  "boards": {
   "Adobe": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": [
     {
@@ -16,7 +16,7 @@
    ]
   },
   "Analog Devices": {
-   "checked": "2027-01-01 00:34 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 8,
    "postings": []
   },
@@ -26,37 +26,37 @@
    "postings": []
   },
   "Barclays": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Broadcom": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 15,
    "postings": []
   },
   "Cadence": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Citi": {
-   "checked": "2027-01-01 00:34 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Cohesity": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 3,
    "postings": []
   },
   "Comcast": {
-   "checked": "2027-01-01 09:24 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 6,
    "postings": []
   },
   "Deutsche Bank": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": [
     {
@@ -71,7 +71,7 @@
    ]
   },
   "GE Vernova": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": [
     {
@@ -86,17 +86,17 @@
    ]
   },
   "HP": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Intel": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 13,
    "postings": []
   },
   "Marvell": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 13,
    "postings": [
     {
@@ -147,13 +147,13 @@
    ]
   },
   "Mastercard": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 19,
    "postings": []
   },
   "Micron": {
-   "checked": "2026-12-31 22:36 IST",
-   "found": 40,
+   "checked": "2027-01-01 09:36 IST",
+   "found": 20,
    "postings": [
     {
      "company": "Micron",
@@ -163,35 +163,26 @@
      "source": "Workday",
      "title": "Intern,Manufacturing",
      "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
-    },
-    {
-     "company": "Micron",
-     "id": "/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
-     "location": "Sanand - 303A - AT/SSD/MOD, India",
-     "posted": "Posted 10 ",
-     "source": "Workday",
-     "title": "Automation Intern/Engineer",
-     "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
     }
    ]
   },
   "Morgan Stanley": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 19,
    "postings": []
   },
   "Motorola Solutions": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 9,
    "postings": []
   },
   "Nasdaq": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 1,
    "postings": []
   },
   "Nvidia": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": [
     {
@@ -206,17 +197,17 @@
    ]
   },
   "PayPal": {
-   "checked": "2027-01-01 09:24 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Postman": {
-   "checked": "2027-01-01 09:24 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 8,
    "postings": []
   },
   "Proofpoint": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 2,
    "postings": [
     {
@@ -231,47 +222,47 @@
    ]
   },
   "Red Hat": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Rolls-Royce": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 1,
    "postings": []
   },
   "Salesforce": {
-   "checked": "2027-01-01 09:24 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Samsung": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 1,
    "postings": []
   },
   "Sprinklr": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 11,
    "postings": []
   },
   "State Street": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Target": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Uniphore": {
-   "checked": "2027-01-01 09:24 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 1,
    "postings": []
   },
   "Valeo": {
-   "checked": "2027-01-01 00:34 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": [
     {
@@ -295,7 +286,7 @@
    ]
   },
   "Visa": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 12,
    "postings": [
     {
@@ -355,7 +346,7 @@
    ]
   },
   "Walmart Global Tech": {
-   "checked": "2027-01-01 09:24 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": [
     {
@@ -370,22 +361,22 @@
    ]
   },
   "Warner Bros. Discovery": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Wells Fargo": {
-   "checked": "2026-12-31 22:36 IST",
+   "checked": "2027-01-01 09:36 IST",
    "found": 20,
    "postings": []
   },
   "Workday": {
-   "checked": "2026-12-31 22:36 IST",
-   "found": 9,
+   "checked": "2027-01-01 09:36 IST",
+   "found": 8,
    "postings": []
   }
  },
- "checked": "2027-01-01 09:24 IST",
+ "checked": "2027-01-01 09:36 IST",
  "cursor": 7,
  "facets": {
   "Adobe": {
@@ -634,7 +625,7 @@
    "site": "proofpoint.wd5.myworkdayjobs.com/ProofpointCareers"
   },
   "Red Hat": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "facets": {},
    "site": "redhat.wd5.myworkdayjobs.com/Jobs"
   },
@@ -730,7 +721,7 @@
    "site": "walmart.wd504.myworkdayjobs.com/WalmartExternal"
   },
   "Warner Bros. Discovery": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "facets": {},
    "site": "warnerbros.wd5.myworkdayjobs.com/global"
   },
