@@ -86,7 +86,7 @@
    ]
   },
   "HP": {
-   "checked": "2027-01-01 17:36 IST",
+   "checked": "2027-01-02 09:27 IST",
    "found": 20,
    "postings": []
   },
@@ -376,8 +376,8 @@
    "postings": []
   }
  },
- "checked": "2027-01-01 17:36 IST",
- "cursor": 7,
+ "checked": "2027-01-02 09:27 IST",
+ "cursor": 12,
  "facets": {
   "Adobe": {
    "checked": "2026-12-29",
