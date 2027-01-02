@@ -16,7 +16,7 @@
    ]
   },
   "Analog Devices": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 8,
    "postings": []
   },
@@ -31,7 +31,7 @@
    "postings": []
   },
   "Broadcom": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 16,
    "postings": []
   },
@@ -41,7 +41,7 @@
    "postings": []
   },
   "Citi": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": []
   },
@@ -56,7 +56,7 @@
    "postings": []
   },
   "Deutsche Bank": {
-   "checked": "2027-01-02 17:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": [
     {
@@ -71,7 +71,7 @@
    ]
   },
   "GE Vernova": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": []
   },
@@ -142,7 +142,7 @@
    "postings": []
   },
   "Micron": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": [
     {
@@ -157,7 +157,7 @@
    ]
   },
   "Morgan Stanley": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": []
   },
@@ -217,7 +217,7 @@
    "postings": []
   },
   "Rolls-Royce": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 1,
    "postings": []
   },
@@ -242,7 +242,7 @@
    "postings": []
   },
   "Target": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": []
   },
@@ -252,7 +252,7 @@
    "postings": []
   },
   "Valeo": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 20,
    "postings": [
     {
@@ -361,13 +361,13 @@
    "postings": []
   },
   "Workday": {
-   "checked": "2027-01-02 18:36 IST",
+   "checked": "2027-01-02 20:35 IST",
    "found": 8,
    "postings": []
   }
  },
- "checked": "2027-01-02 18:36 IST",
- "cursor": 12,
+ "checked": "2027-01-02 20:35 IST",
+ "cursor": 30,
  "facets": {
   "Adobe": {
    "checked": "2026-12-29",
