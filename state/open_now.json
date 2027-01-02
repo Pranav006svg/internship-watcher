@@ -337,9 +337,9 @@
   "title": "Machine Learning Intern",
   "location": "Bengaluru",
   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
-  "posted": "2026-12-29",
-  "source": "Greenhouse",
-  "id": "7723230003"
+  "posted": "2026-05-04",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003"
  },
  {
   "company": "Enterpret",
@@ -355,9 +355,9 @@
   "title": "[Backend, Onsite] Software Engineering Intern",
   "location": "Bengaluru, Onsite",
   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003",
-  "posted": "2026-12-29",
-  "source": "Greenhouse",
-  "id": "7847134003"
+  "posted": "2026-08-10",
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003"
  },
  {
   "company": "Enveu",
@@ -955,12 +955,12 @@
  },
  {
   "company": "Micron",
-  "title": "Intern,Manufacturing",
+  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
   "location": "Sanand - 303A - AT/SSD/MOD, India",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257",
   "posted": "Posted Yes",
   "source": "Workday",
-  "id": "/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
+  "title": "Intern,Manufacturing",
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
  },
  {
   "company": "Micron Technology",
@@ -977,8 +977,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted": "2026-12-14",
-  "source": "Eightfold",
-  "id": "1970393556917519"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556917519"
  },
  {
   "company": "Microsoft",
@@ -986,8 +986,8 @@
   "location": "India, Multiple Locations, Multiple Locations",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted": "2026-08-25",
-  "source": "Eightfold",
-  "id": "1970393556978896"
+  "source": "GitHub feed (Sarthzk)",
+  "id": "https://apply.careers.microsoft.com/careers/job/1970393556978896"
  },
  {
   "company": "Microsoft",
@@ -1108,12 +1108,12 @@
  },
  {
   "company": "Proofpoint",
-  "title": "AI Research Intern",
+  "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
   "location": "Hyderabad, India",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075",
-  "posted": "Posted 29 ",
+  "posted": "Posted 30 ",
   "source": "Workday",
-  "id": "/job/Hyderabad-India/AI-Research-Intern_R15075"
+  "title": "AI Research Intern",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
  },
  {
   "company": "Proximity Works",
@@ -1432,11 +1432,11 @@
  },
  {
   "company": "Walmart Global Tech",
-  "title": "(IND) Grad Intern - No Work Experience",
+  "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
   "location": "IN KA BANGALORE Home Office Building 10",
-  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
   "posted": "Posted 30+",
   "source": "Workday",
-  "id": "/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+  "title": "(IND) Grad Intern - No Work Experience",
+  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
  }
 ]
