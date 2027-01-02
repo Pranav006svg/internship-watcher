@@ -51,7 +51,7 @@
    "postings": []
   },
   "Comcast": {
-   "checked": "2027-01-02 12:42 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 5,
    "postings": []
   },
@@ -192,19 +192,19 @@
    "postings": []
   },
   "Postman": {
-   "checked": "2027-01-02 12:42 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 8,
    "postings": []
   },
   "Proofpoint": {
-   "checked": "2027-01-02 11:36 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 2,
    "postings": [
     {
      "company": "Proofpoint",
      "id": "/job/Hyderabad-India/AI-Research-Intern_R15075",
      "location": "Hyderabad, India",
-     "posted": "Posted 29 ",
+     "posted": "Posted 30 ",
      "source": "Workday",
      "title": "AI Research Intern",
      "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075"
@@ -222,7 +222,7 @@
    "postings": []
   },
   "Salesforce": {
-   "checked": "2027-01-02 12:42 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 20,
    "postings": []
   },
@@ -247,7 +247,7 @@
    "postings": []
   },
   "Uniphore": {
-   "checked": "2027-01-02 12:42 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 1,
    "postings": []
   },
@@ -276,7 +276,7 @@
    ]
   },
   "Visa": {
-   "checked": "2027-01-02 11:36 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 12,
    "postings": [
     {
@@ -336,7 +336,7 @@
    ]
   },
   "Walmart Global Tech": {
-   "checked": "2027-01-02 12:42 IST",
+   "checked": "2027-01-02 13:36 IST",
    "found": 20,
    "postings": [
     {
@@ -366,7 +366,7 @@
    "postings": []
   }
  },
- "checked": "2027-01-02 12:42 IST",
+ "checked": "2027-01-02 13:36 IST",
  "cursor": 12,
  "facets": {
   "Adobe": {
